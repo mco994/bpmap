@@ -1165,6 +1165,42 @@
     ]
   },
   {
+    "id": "super-discount-festival",
+    "slug": "super-discount-festival",
+    "name": "Super Discount Festival",
+    "description": "",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-19",
+    "lat": 48.89028,
+    "lng": 2.36853,
+    "city": "Paris",
+    "region": "Île-de-France",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2481537",
+    "status": "announced",
+    "eventType": "festival",
+    "lineup": [
+      "Etienne De Crecy",
+      "Felix Da Housecat",
+      "Tiga",
+      "Kenny Dope",
+      "Jayda G",
+      "Uffie",
+      "Perel"
+    ],
+    "sources": [
+      "https://ra.co/events/2481537"
+    ]
+  },
+  {
     "id": "the-unlimited-festival-10-years",
     "slug": "the-unlimited-festival-10-years",
     "name": "The Unlimited Festival — 10 Years",
