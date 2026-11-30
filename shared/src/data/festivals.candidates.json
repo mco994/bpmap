@@ -23,7 +23,7 @@
     "name": "Soirée hard techno - Road to Eskape",
     "city": "Bar-le-Duc",
     "region": null,
-    "description": "La Barroise passe en mode techno pour la première fois de son histoire !\n\nREGEN Productions et Be Real, en accord avec Hardcore France  et Eskape Festival, posent ROAD TO ESKAPE à Bar-le-Duc.\nEt pour une première, on ne fait pas les choses à moitié : neuf heures et demie de son non-stop, de 19h à 4h30, dans la plus grande salle du département\nJamais une nuit pareille n'avait eu lieu ici.\n\nOuverture des portes 18h30 · Premier set 19h00 · Dernier set jusqu'à 4h30 · Fermeture 5h00\n\nPrêt à vivre l'évasion ultime ?",
+    "description": "La Barroise passe en mode techno pour la première fois de son histoire !\n\nREGEN Productions et Be Real, en accord avec Hardcore France et Eskape Festival, posent ROAD TO ESKAPE à Bar-le-Duc.\nEt pour une première, on ne fait pas les choses à moitié : neuf heures et demie de son non-stop, de 19h à 4h30, dans la plus grande salle du département.\nJamais une nuit pareille n'avait eu lieu ici.\n\nOuverture des portes 18h30 · Premier set 19h00 · Dernier set jusqu'à 4h30 · Fermeture 5h00\n\nPrêt à vivre l'évasion ultime ?",
     "startDate": "2027-02-20",
     "endDate": "2027-02-20",
     "lat": 48.7644598,
@@ -475,6 +475,25 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "concert-show-quai-s-lola-g2-jeune-prodige-ash-cman-ziena-open-micc",
+    "name": "Concert - Show Quai's - Lola + G2 Jeune Prodige + Ash + CMan + Ziena + Open MicC",
+    "city": "La Rochelle",
+    "region": null,
+    "description": "Dernier Show Quai's de l’année, pour une soirée éclectique où se croisent électro, rap et nouvelles explorations musicales. Une belle occasion de découvrir les projets qui feront vibrer la scène de demain.",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "lat": 46.160208,
+    "lng": -1.215558,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/2b352e89-98d3-3e74-af26-06c2216680e5"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "ludivine-issambourg-theatre-d-angouleme-scene-nationale",
     "name": "Ludivine Issambourg -Théâtre d'Angoulême Scène Nationale",
     "city": "Angoulême",
@@ -848,6 +867,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/15/fb848579-3922-38fb-bcc9-cd3cad626970"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-a-l-arrosoir-figeac-wazo",
+    "name": "Concert à l'Arrosoir Figeac : Wazo",
+    "city": "Figeac",
+    "region": null,
+    "description": "<p>La Compagnie Scène et Lune vous invite à découvrir son nouveau show !</p><p>Wazo est un groupe électro-pop français",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "lat": 44.6100093,
+    "lng": 2.0322607,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/22/907d8785-48ae-3916-888e-d4ccf3b94488"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1732,6 +1770,25 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
+    "slug": "fanfare-electro",
+    "name": "Fanfare Electro",
+    "city": "Roquefort-sur-Soulzon",
+    "region": null,
+    "description": "Avant de chausser les baskets, place à la musique ! Venez déguster un vin chaud !",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-04",
+    "lat": 43.98103859,
+    "lng": 2.98225724,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/31/9e4d679a-4a17-345d-ae93-04d3ed74feb1"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "concert-de-sovaj",
     "name": "Concert de Sôvaj",
     "city": "Saint-Affrique",
@@ -2029,6 +2086,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/36/a8ac3f65-e038-3b00-9c2e-595780da9086"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "soiree-spectacles",
+    "name": "Soirée spectacles",
+    "city": "Riscle",
+    "region": null,
+    "description": "Le Théâtre Spirale vous donne rendez-vous pour une soirée culturelle en deux temps. \n\nÀ 18h, découvrez « Le Voyage du Temps », un spectacle de théâtre amateur gratuit présenté par les résidents du foyer de vie de Castelnau-Rivière-Basse. Mis en scène par David Conrad, ce spectacle réunit onze participants autour des quatre saisons, à travers des jeux, de l'improvisation, de la musique et beaucoup de joie de vivre. \nDurée : 30 minutes. Tout public.\n\nÀ 21h, place à « L’Art d’accommoder les restes », un concert marionnettique proposé par la compagnie Rocking Chair Théâtre. Deux marionnettes à taille humaine incarnent deux vieilles chanteuses siciliennes, mêlant chants, guitare, musique live et sonorités rock et électro. Un spectacle plein d'humour, d'émotion et d'insolence, qui célèbre l'amitié et la joie de vivre. \nDurée : 50 minutes. Tout public.\n\nRepas complet local, fait maison fait par les bénévoles de l'association avec amour et sourires\n• Soupe à l’ortie\n• Bourguigui Champi\n• Polenta crémeuse\n• Portokalopita",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "lat": 43.6550713,
+    "lng": -0.0947928,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/36/b6bd49d7-c7bf-3de9-b7ac-9cd13621405c"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2573,6 +2649,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "festival-electr-au-dub",
+    "name": "FESTIVAL ELECTR'AU DUB",
+    "city": "Montaigu-Vendée",
+    "region": null,
+    "description": "",
+    "startDate": "2027-07-23",
+    "endDate": "2027-07-24",
+    "lat": 46.94779,
+    "lng": -1.29668,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/49/59ba37bc-8fa1-3fd0-87d6-dce3567e6342"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
+  },
+  {
     "slug": "royal-ballet-opera-au-cinema-romeo-et-juliette",
     "name": "Royal Ballet & Opera au cinéma - ROMÉO ET JULIETTE",
     "city": "Pouzauges",
@@ -2858,6 +2953,25 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
+    "slug": "brewery-dub-session-apero-craft-beer",
+    "name": "BREWERY DUB SESSION : APERO CRAFT BEER",
+    "city": "Colmar",
+    "region": null,
+    "description": "Root Reggae & Dub 100% Vinyls : apéro, craft beers, handmade sound system",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "lat": 48.0752725476971,
+    "lng": 7.37065136432648,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/5/e93f3288-3a66-3d3b-a08c-ea1243d2f52d"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "concert-de-mme-doug",
     "name": "Concert de Mme Doug",
     "city": "Dorlisheim",
@@ -3003,6 +3117,44 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/6/742d7871-988f-30f2-aee0-b2612ccc8acf"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "electro-pop-du-japon-maia-barouh-dj-mask-dans-le-cadre-du-festival-tanabata-hana-matsuri",
+    "name": "Électro-pop du Japon : Maïa Barouh + DJ Mask, dans le cadre du festival Tanabata Hana Matsuri",
+    "city": "Nevers",
+    "region": null,
+    "description": "",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-06",
+    "lat": 46.99544,
+    "lng": 3.16888,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/6/ee7e6ea2-7a5c-3359-b323-51d994b13af2"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "soiree-reggae-dub-mister-gang-crete-moustache",
+    "name": "Soirée reggae dub : Mister Gang + Crête & Moustache",
+    "city": "Nevers",
+    "region": null,
+    "description": "",
+    "startDate": "2027-02-12",
+    "endDate": "2027-02-12",
+    "lat": 46.99544,
+    "lng": 3.16888,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/6/ef6a8b04-a064-3d05-beb7-61c88f98525a"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -3661,32 +3813,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "teknbass-x-kodz-w-creeds-dj-arne-l-ii-vilain-b2b-heavora-more",
-    "name": "TEKNBASS x Kodz w/Creeds, DJ Arne L II, VILAIN B2B Heavora & more",
-    "city": "Haubourdin",
-    "address": "Kodz, Route Nationale 352, 59320 Haubourdin, France",
-    "region": null,
-    "startDate": "2027-05-22",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2420561",
-    "lineup": [
-      "Creeds",
-      "DJ Arne L II",
-      "Hortense de Beauharnais",
-      "VILAIN",
-      "Heavora",
-      "Low E (2)"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2420561"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "face-2-face-adrian-mills-anl-lyon",
