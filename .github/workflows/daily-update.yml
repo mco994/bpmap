@@ -60,6 +60,11 @@ jobs:
         env:
           PREV_FESTIVALS_PATH: ${{ runner.temp }}/festivals-avant.json
 
+      - name: Vecteurs des événements (embeddings, fail-open sans clé)
+        run: npx tsx web/scripts/build-embeddings.mjs
+        env:
+          VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}
+
       - name: Lint (web)
         run: npm run lint --workspace web
 

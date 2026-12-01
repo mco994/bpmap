@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import Header from "@/components/Header";
+import { isSearchEnabled } from "@/lib/ia/availability";
 import AppStorePrompt from "@/components/AppStorePrompt";
 import { SITE_URL } from "@/lib/site";
 import { THEME_BOOTSTRAP_SCRIPT, THEME_COLORS } from "@/lib/theme";
@@ -78,7 +79,7 @@ export default function RootLayout({
         >
           Aller au contenu
         </a>
-        <Header />
+        <Header searchEnabled={isSearchEnabled()} />
         <main id="contenu" className="flex-1">
           {children}
         </main>

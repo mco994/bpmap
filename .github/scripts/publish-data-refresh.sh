@@ -8,6 +8,8 @@ DATA_FILES=(
   shared/src/data/prices.json
   shared/src/data/festivals.candidates.json
   shared/src/data/changes.json
+  shared/src/data/embeddings.json
+  shared/src/data/similarities.json
 )
 
 git config user.name "bpmap-bot"
