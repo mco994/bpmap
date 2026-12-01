@@ -14,10 +14,12 @@ export default function FestivalGridCard({
   festival,
   now,
   highlightGenre,
+  badge,
 }: {
   festival: Festival;
   now: Date | null;
   highlightGenre?: string;
+  badge?: string;
 }) {
   const status = now ? effectiveStatus(festival, now) : festival.status;
   const showStatus = status === "passed" || status === "cancelled";
@@ -66,9 +68,16 @@ export default function FestivalGridCard({
         <GenreChips genres={festival.genres} highlight={highlightGenre} />
       </div>
 
-      <p className="mt-3 text-sm font-medium tabular-nums text-zinc-700 dark:text-zinc-300">
-        {formatFromPrice(festival)}
-      </p>
+      <div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
+        <p className="text-sm font-medium tabular-nums text-zinc-700 dark:text-zinc-300">
+          {formatFromPrice(festival)}
+        </p>
+        {badge && (
+          <span className="rounded-full bg-fuchsia-100 px-2.5 py-0.5 text-xs font-semibold tabular-nums text-fuchsia-800 dark:bg-fuchsia-950 dark:text-fuchsia-200">
+            {badge}
+          </span>
+        )}
+      </div>
       </Link>
       <span className="absolute right-3 top-3">
         <FavoriteButton festivalId={festival.id} />

@@ -6,6 +6,8 @@ import ItineraryButton from "@/components/ItineraryButton";
 import AddToCalendar from "@/components/AddToCalendar";
 import ReportError from "@/components/ReportError";
 import ArtistLinks from "@/components/ArtistLinks";
+import AffinityBadge from "@/components/AffinityBadge";
+import SimilarEvents from "@/components/SimilarEvents";
 import Icon, { LogoMark, type IconName } from "@/components/Icon";
 import { affiliateUrl } from "@/lib/affiliate";
 import { SITE_URL, absoluteUrl, inlineJson } from "@/lib/site";
@@ -289,6 +291,8 @@ export default async function FestivalPage({
           </section>
         )}
 
+        <AffinityBadge festivalId={festival.id} />
+
         <div className="mt-8 flex flex-wrap gap-3">
           <FavoriteButton festivalId={festival.id} withLabel />
           <ItineraryButton festival={festival} />
@@ -316,6 +320,8 @@ export default async function FestivalPage({
             </a>
           )}
         </div>
+
+        <SimilarEvents festival={festival} />
 
         {festival.sources && festival.sources.length > 0 && (
           <p className="mt-8 text-xs text-zinc-500 dark:text-zinc-400">

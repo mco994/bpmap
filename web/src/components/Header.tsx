@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import Icon, { LogoMark } from "@/components/Icon";
 import ThemeToggle from "@/components/ThemeToggle";
 
-const NAV = [
+const BASE_NAV = [
   { href: "/", label: "Carte" },
   { href: "/festivals", label: "Événements" },
   { href: "/artistes", label: "Artistes" },
@@ -16,7 +16,12 @@ const NAV = [
   { href: "/suivis", label: "Suivis", icon: "heart" },
 ] as const;
 
-export default function Header() {
+const SEARCH_ITEM = { href: "/recherche", label: "Demander" } as const;
+
+export default function Header({ searchEnabled = false }: { searchEnabled?: boolean }) {
+  const NAV = searchEnabled
+    ? [...BASE_NAV.slice(0, 2), SEARCH_ITEM, ...BASE_NAV.slice(2)]
+    : BASE_NAV;
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const isActive = (href: string) =>

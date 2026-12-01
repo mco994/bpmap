@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { sortByDateThenName, type Festival } from "@bpmap/shared";
 import FestivalGridCard from "@/components/FestivalGridCard";
+import AffinityRecommendations from "@/components/AffinityRecommendations";
 import { useFavorites } from "@/lib/favorites";
 
 type LoadState = "loading" | "ready" | "error";
@@ -104,6 +105,7 @@ export default function SuivisList() {
           </li>
         ))}
       </ul>
+      <AffinityRecommendations festivals={festivals} favorites={favorites} now={now} />
     </>
   );
 }

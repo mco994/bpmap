@@ -14,3 +14,4 @@ export * from "./distance";
 export * from "./genre-colors";
 export * from "./map-theme";
 export * from "./validation";
+export * from "./embeddings";

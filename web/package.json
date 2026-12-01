@@ -19,10 +19,13 @@
     "dt:debug": "node --env-file-if-exists=.env.local scripts/datatourisme-debug.mjs",
     "build:genre-css": "tsx scripts/build-genre-css.mjs",
     "check:genre-css": "tsx scripts/build-genre-css.mjs --check",
+    "build:embeddings": "tsx --env-file-if-exists=.env.local scripts/build-embeddings.mjs",
+    "eval:recherche": "tsx --env-file-if-exists=.env.local scripts/eval-recherche.mjs",
     "smoke": "node scripts/smoke.mjs",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
     "@bpmap/shared": "*",
     "@vercel/firewall": "^1.2.1",
     "adm-zip": "^0.6.1",
