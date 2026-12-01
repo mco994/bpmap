@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-01:dream-nation:removed",
+    "festivalId": "dream-nation",
+    "festivalSlug": "dream-nation",
+    "festivalName": "Dream Nation",
+    "type": "removed",
+    "date": "2026-12-01",
+    "summary": "Retiré de la liste."
+  },
+  {
     "id": "2026-11-29:super-discount-festival:added",
     "festivalId": "super-discount-festival",
     "festivalSlug": "super-discount-festival",

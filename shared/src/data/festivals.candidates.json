@@ -1504,6 +1504,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "mix-dj-disco-doudoune",
+    "name": "Mix DJ Disco Doudoune",
+    "city": "Troyes",
+    "region": null,
+    "description": "",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-23",
+    "lat": 48.297264,
+    "lng": 4.074398,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/3/207858fd-b750-32f1-9cf2-8ef28ba853f7"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
     "slug": "parade-dansante-be-hop",
     "name": "Parade dansante « Be-Hop »",
     "city": "Ouistreham",
@@ -3903,7 +3922,8 @@
       "Pastel",
       "H2O",
       "Abn - P2z",
-      "Deep Tears On Clamart"
+      "Deep Tears On Clamart",
+      "P2z"
     ],
     "genreVerified": true,
     "isFestival": false,
@@ -4190,6 +4210,7 @@
     "endDate": null,
     "officialUrl": "https://ra.co/events/2581925",
     "lineup": [
+      "John '00' Fleming",
       "69DB",
       "Esteban Desigual",
       "Valise (FR)",
@@ -4340,36 +4361,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "imagine-family-x-resolute",
-    "name": "Imagine Family x ReSolute",
-    "city": "Paris",
-    "address": "Wanderlust, 32 quai d'Austerlitz, 75013 Paris",
-    "region": null,
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-19",
-    "officialUrl": "https://ra.co/events/2594089",
-    "lineup": [
-      "Aline Brooklyn",
-      "Krol",
-      "Aman Umber",
-      "Chez Damier",
-      "David Triana",
-      "Gabriel Belabbas",
-      "Mayell",
-      "Ricardo Villalobos",
-      "Rodrigue Darbon",
-      "Sibil (1)"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2594089"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "jingle-rave-moontrip-x-interference",
