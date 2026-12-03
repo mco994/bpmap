@@ -454,54 +454,6 @@
     ]
   },
   {
-    "id": "the-walking-bass",
-    "slug": "the-walking-bass",
-    "name": "The Walking Bass Festival",
-    "description": "Festival post-apocalyptique sur deux nuits à Marseille (Salle des Sucres, Parc Chanot) : hard techno, hard music, drum & bass, trance et tekno.",
-    "startDate": "2026-10-30",
-    "endDate": "2026-11-01",
-    "lat": 43.282,
-    "lng": 5.405,
-    "city": "Marseille",
-    "region": "Provence-Alpes-Côte d'Azur",
-    "organizer": "The Walking Bass",
-    "capacity": null,
-    "genres": [
-      "hard-techno",
-      "hardstyle",
-      "drum-n-bass",
-      "trance",
-      "techno"
-    ],
-    "priceDay": null,
-    "priceFull": null,
-    "currency": "EUR",
-    "ticketUrl": null,
-    "officialUrl": "https://www.thewalkingbass.fr/",
-    "status": "confirmed",
-    "lineup": [
-      "Vladimir Cauchemar",
-      "Lil Texas",
-      "Mandragora",
-      "Vortek's",
-      "Omaks",
-      "Samuel Moriero",
-      "Onlynumbers",
-      "Ajja",
-      "Creeds",
-      "Dual Damage",
-      "Gea",
-      "Gonzi",
-      "Lesss",
-      "Unicorn on K",
-      "Yoshiko",
-      "Technobus"
-    ],
-    "sources": [
-      "https://www.thewalkingbass.fr/"
-    ]
-  },
-  {
     "id": "error-festival-halloween-night",
     "slug": "error-festival-halloween-night",
     "name": "Error Festival / Halloween Night",
@@ -1060,6 +1012,40 @@
     ]
   },
   {
+    "id": "s-festival-club-vendredi",
+    "slug": "s-festival-club-vendredi",
+    "name": "S festival - club vendredi",
+    "description": "",
+    "startDate": "2026-12-11",
+    "endDate": null,
+    "lat": 45.73706,
+    "lng": 4.81527,
+    "city": "Lyon",
+    "region": "Auvergne-Rhône-Alpes",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2599198",
+    "status": "announced",
+    "eventType": "festival",
+    "lineup": [
+      "Salma Rosa",
+      "Shfoosja",
+      "Saku Sahara",
+      "Main Phase",
+      "Special Request"
+    ],
+    "sources": [
+      "https://ra.co/events/2599198"
+    ]
+  },
+  {
     "id": "divin0-take-over-i-nyokobop-festival",
     "slug": "divin0-take-over-i-nyokobop-festival",
     "name": "Divin0 take over I NYOKOBOP Festival",
@@ -1092,6 +1078,109 @@
     "sources": [
       "https://ra.co/events/2588426",
       "https://ra.co/events/2586159"
+    ]
+  },
+  {
+    "id": "s-festival-club-samedi",
+    "slug": "s-festival-club-samedi",
+    "name": "S festival - club samedi",
+    "description": "",
+    "startDate": "2026-12-12",
+    "endDate": null,
+    "lat": 45.73706,
+    "lng": 4.81527,
+    "city": "Lyon",
+    "region": "Auvergne-Rhône-Alpes",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2599183",
+    "status": "announced",
+    "eventType": "festival",
+    "lineup": [
+      "Ryota",
+      "Tatyana Jane",
+      "RAVL"
+    ],
+    "sources": [
+      "https://ra.co/events/2599183"
+    ]
+  },
+  {
+    "id": "s-festival-saturday-society",
+    "slug": "s-festival-saturday-society",
+    "name": "S festival - Saturday society",
+    "description": "",
+    "startDate": "2026-12-12",
+    "endDate": null,
+    "lat": 45.73715,
+    "lng": 4.81525,
+    "city": "Lyon",
+    "region": "Auvergne-Rhône-Alpes",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2599178",
+    "status": "announced",
+    "eventType": "festival",
+    "lineup": [
+      "Loulou Ferrari",
+      "SDS (2)",
+      "Cassius",
+      "Dj Babatr",
+      "Teki Latex",
+      "MALUGI",
+      "P errine",
+      "Warum"
+    ],
+    "sources": [
+      "https://ra.co/events/2599178"
+    ]
+  },
+  {
+    "id": "s-festival-sunday-society",
+    "slug": "s-festival-sunday-society",
+    "name": "S festival - Sunday society",
+    "description": "",
+    "startDate": "2026-12-13",
+    "endDate": null,
+    "lat": 45.73715,
+    "lng": 4.81525,
+    "city": "Lyon",
+    "region": "Auvergne-Rhône-Alpes",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2599197",
+    "status": "announced",
+    "eventType": "festival",
+    "lineup": [
+      "Ellen Allien",
+      "Quelza",
+      "Krimska",
+      "Stef Mendesidis",
+      "UFO95"
+    ],
+    "sources": [
+      "https://ra.co/events/2599197"
     ]
   },
   {

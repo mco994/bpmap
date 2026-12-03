@@ -1,5 +1,50 @@
 [
   {
+    "id": "2026-12-03:s-festival-club-vendredi:added",
+    "festivalId": "s-festival-club-vendredi",
+    "festivalSlug": "s-festival-club-vendredi",
+    "festivalName": "S festival - club vendredi",
+    "type": "added",
+    "date": "2026-12-03",
+    "summary": "Ajouté à Lyon — Dates à confirmer."
+  },
+  {
+    "id": "2026-12-03:s-festival-club-samedi:added",
+    "festivalId": "s-festival-club-samedi",
+    "festivalSlug": "s-festival-club-samedi",
+    "festivalName": "S festival - club samedi",
+    "type": "added",
+    "date": "2026-12-03",
+    "summary": "Ajouté à Lyon — Dates à confirmer."
+  },
+  {
+    "id": "2026-12-03:s-festival-saturday-society:added",
+    "festivalId": "s-festival-saturday-society",
+    "festivalSlug": "s-festival-saturday-society",
+    "festivalName": "S festival - Saturday society",
+    "type": "added",
+    "date": "2026-12-03",
+    "summary": "Ajouté à Lyon — Dates à confirmer."
+  },
+  {
+    "id": "2026-12-03:s-festival-sunday-society:added",
+    "festivalId": "s-festival-sunday-society",
+    "festivalSlug": "s-festival-sunday-society",
+    "festivalName": "S festival - Sunday society",
+    "type": "added",
+    "date": "2026-12-03",
+    "summary": "Ajouté à Lyon — Dates à confirmer."
+  },
+  {
+    "id": "2026-12-03:the-walking-bass:removed",
+    "festivalId": "the-walking-bass",
+    "festivalSlug": "the-walking-bass",
+    "festivalName": "The Walking Bass Festival",
+    "type": "removed",
+    "date": "2026-12-03",
+    "summary": "Retiré de la liste."
+  },
+  {
     "id": "2026-12-01:dream-nation:removed",
     "festivalId": "dream-nation",
     "festivalSlug": "dream-nation",

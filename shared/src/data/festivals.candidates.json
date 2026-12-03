@@ -627,25 +627,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "concert-zaza-fournier-melissmell",
-    "name": "Concert : Zaza Fournier & Melissmell",
-    "city": "Portes-lès-Valence",
-    "region": null,
-    "description": "Zaza Fournier : Plus qu’un concert, \"Fièvre Humaine\" est un objet pluriel, à la croisée de la chanson, de la poésie et de l’electro.\r\n\r\nMelissmell, c’est une voix poignante, abrasive et intensément libre. C’est un rock’n’roll dense qui frappe, qui claque",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-01",
-    "lat": 44.875206,
-    "lng": 4.883435,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/ae13b835-8082-3b09-bdd9-19fce40d6f17"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "le-pere-noel-est-un-dubber-8-soiree-caritative-reggae-dub-sound-system",
     "name": "Le Père Noël est un Dubber #8 : soirée caritative reggae, dub & sound system",
     "city": "Saintes",
@@ -701,25 +682,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "cine-opera-ou-ballet-representation-sur-grand-ecran",
-    "name": "Ciné-Opéra ou Ballet - Représentation sur grand écran",
-    "city": "Jonzac",
-    "region": null,
-    "description": "Retransmission du Royal Opera House de Londres. Le cinéma Le Familia projette, parfois en direct, les plus beaux ballets ou opéras joués en Europe.",
-    "startDate": "2026-02-03",
-    "endDate": "2026-12-01",
-    "lat": 45.44529,
-    "lng": -0.434858,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/d5d2c5d0-0c27-3537-afba-7009fad31908"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "genre électro non confirmé"
   },
   {
     "slug": "les-feeries-d-hiver-concert-gayane-koninyan",
@@ -1029,25 +991,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "guappecarto-seb-martel-et-natale-la-riccia",
-    "name": "Guappecartó, Seb Martel et Natale La Riccia",
-    "city": "Thouars",
-    "region": null,
-    "description": "Concert de Guappecartó, Natale La Riccia et Seb Martel, mercredi 2 décembre 2026 à 20h au conservatoire Tyndo. Une soirée musicale autour de l’album « D-Segni », mêlant improvisation instrumentale et sonorités électro-acoustiques.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "lat": 46.9761276,
-    "lng": -0.2124335,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/98ff6248-6f6c-3aac-ac89-3b57a536324e"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "electro-pop-world-emel-mathlouthi",
     "name": "Electro pop world - Emel (Mathlouthi)",
     "city": "Bressuire",
@@ -1160,6 +1103,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "halles-de-pau-nocturne-disco-christmas",
+    "name": "Halles de Pau: Nocturne Disco Christmas",
+    "city": "Pau",
+    "region": null,
+    "description": "",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "lat": 43.2995047,
+    "lng": -0.3691335,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/ca774b5d-9cac-3979-a3a6-b0db2663fb63"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "reveillon-electro-a-villeneuve-de-duras",
@@ -1464,25 +1426,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "genre électro non confirmé"
-  },
-  {
-    "slug": "programme-seniors-2026",
-    "name": "Programme Seniors 2026",
-    "city": "Roubaix",
-    "region": null,
-    "description": "Du thé dansant aux années 1960, en passant par le disco et le music hall, il y en a pour tous les goûts dans la programmation seniors concoctée par le service Animation de la Ville de Roubaix.\n\n*   [So Chic](https://www.ville-roubaix.fr/agenda/so-chic), le 10 mars\n*   [Benoît Juillet Trio](https://www.ville-roubaix.fr/agenda/benoit-juillet-trio) (thé dansant), le 9 avril\n*   [Paris by Night](https://www.ville-roubaix.fr/agenda/paris-by-night-7523457), le 26 mai\n*   [Disco](https://www.ville-roubaix.fr/agenda/disco-2642023), le 22 septembre\n*   [Caliente](https://www.ville-roubaix.fr/agenda/caliente) (repas dansant), le 10 octobre\n*   [Les Stars du Cabaret](https://www.ville-roubaix.fr/agenda/les-stars-du-cabaret), le 1er décembre",
-    "startDate": "2026-03-10",
-    "endDate": "2026-12-01",
-    "lat": 50.692166,
-    "lng": 3.170431,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/28/d415ec6d-bc32-388d-b3db-884d5f7581f5"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "concert-oasis-boom",
@@ -1877,6 +1820,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/33/2d074a77-d3fc-3aeb-b167-979b30a9744e"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "soiree-dansante-disco-annee-80",
+    "name": "SOIRÉE DANSANTE DISCO  ANNÉE 80",
+    "city": "Baziège",
+    "region": null,
+    "description": "CASA BELLA REMONTE LE TEMPS… DIRECTION LES ANNÉES DISCO ! 🎶 Sortez les pattes d'eph, les paillettes et les tenues qui brillent !CASA BELLA REMONTE LE TEMPS… DIRECTION LES ANNÉES DISCO ! ✨🪩",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "lat": 43.457098,
+    "lng": 1.607903,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/42b7e7a4-d94a-3394-9460-97094af57a0b"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2744,25 +2706,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "royal-ballet-opera-au-cinema-casse-noisette",
-    "name": "Royal Ballet & Opera au cinéma - CASSE-NOISETTE",
-    "city": "Pouzauges",
-    "region": null,
-    "description": "Le Royal Ballet et Le Royal Opera House de Londres vous donne rendez-vous pour la diffusion de spectacles en direct au cinéma !",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-01",
-    "lat": 46.773482,
-    "lng": -0.8498618,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/49/744f68ea-1ec6-3e4f-b679-3cd2aa768940"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "zin-a-dub-is-back-concerts",
     "name": "ZIN A DUB IS BACK - Concerts",
     "city": "Montaigu-Vendée",
@@ -3017,8 +2960,8 @@
     "description": "Music, ride & cool attitude!\nGarosnow a 15 ans, et pour son anniversaire les équipes de Garorock vont mettre le paquet ! Des têtes d’affi che de la scène électro, des talents prometteurs prêts à tout retourner, et la montagne comme dance floor. Ride ...",
     "startDate": "2027-01-08",
     "endDate": "2027-01-10",
-    "lat": 42.5775833,
-    "lng": 2.0726913,
+    "lat": 42.576651,
+    "lng": 2.07115707,
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/56/22541633-7aa0-3a3b-82f6-75db0b08150c"
@@ -3564,6 +3507,25 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
+    "slug": "fightclub-invite-vortek-s",
+    "name": "FIGHTCLUB INVITE : VORTEK'S",
+    "city": "Brest",
+    "region": "Bretagne",
+    "description": "# FIGHTCLUB INVITE : VORTEK’S Pour sa première édition à Brest, FIGHTCLUB TECHNO investit La Suite et invite VORTEK’S, figure incontournable de la scène hard techno, accompagné de ses résidents…",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31",
+    "lat": 48.383193,
+    "lng": -4.484562,
+    "officialUrl": "https://openagenda.com/shotgun/events/fightclub-invite-vorteks",
+    "sources": [
+      "https://openagenda.com/shotgun/events/fightclub-invite-vorteks"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "zone303-berlin-spirit-french-underground",
     "name": "ZONE303 (Berlin spirit, French underground)",
     "city": "Rennes",
@@ -3783,6 +3745,33 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "nye-nyd-matisa-sepehr-katatonic-silentio-twiena-angelboy-maemm",
+    "name": "NYE+NYD [Matisa • Sepehr • Katatonic Silentio • TWIENA • angelboy • Maemm &+]",
+    "city": "Strasbourg",
+    "address": "Karmen Camina, 4 cour des Cigarières 67000 Strasbourg",
+    "region": null,
+    "startDate": "2026-12-31",
+    "endDate": "2027-01-01",
+    "officialUrl": "https://ra.co/events/2563046",
+    "lineup": [
+      "Matisa",
+      "Sepehr",
+      "Katatonic Silentio",
+      "TWIENA",
+      "angelboy",
+      "Maemm",
+      "Itaho"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2563046"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "eyeland-festival-guadeloupe",
@@ -4082,35 +4071,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "j-zbel-release-party",
-    "name": "J-Zbel Release Party",
-    "city": "Paris",
-    "address": "La Station - Gare des Mines, 29 avenue de la Porte d’Aubervilliers Paris",
-    "region": null,
-    "startDate": "2026-12-02",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2586952",
-    "lineup": [
-      "J-Zbel",
-      "Eiger Drums Propaganda",
-      "Fatale Furylax",
-      "Jonquera",
-      "Joseph",
-      "Lia Catreux",
-      "Lisa More",
-      "Lux18",
-      "Modern Collapse"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2586952"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "a4-pedro-present-olympe4000-g-eg-laze-lisa-more-notinbed-roni-pureblast-erna",
     "name": "A4 & Pedro present: Olympe4000, GЯEG, Laze, Lisa More, notinbed, RONI, Pureblast & Erna",
     "city": "Paris",
@@ -4363,6 +4323,31 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "la-ch-ck-grinch-rave",
+    "name": "LA CH!CK: GRINCH RAVE",
+    "city": "Paris",
+    "address": "Badaboum, 2 bis rue des Taillandiers; 75011; Paris; France",
+    "region": "Île-de-France",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-18",
+    "officialUrl": "https://ra.co/events/2599701",
+    "lineup": [],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2599701",
+      "https://dice.fm/event/6b1041acb05ab40001e0f168"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "description": "",
+    "lat": null,
+    "lng": null,
+    "source": "dice",
+    "eventType": null,
+    "_reason": "soirée : hors périmètre"
+  },
+  {
     "slug": "jingle-rave-moontrip-x-interference",
     "name": "Jingle RAVE: Moontrip x Interference",
     "city": "BALMA",
@@ -4430,8 +4415,7 @@
       "https://dice.fm/event/6ae86a23b9e4680001fe3e5f",
       "https://dice.fm/event/6ae86bc7f108f60001433099",
       "https://dice.fm/event/6ae86a4ae636cd00012eda07",
-      "https://dice.fm/event/6ae86bf3858b0e000111f1db",
-      "https://dice.fm/event/6ae86c17858b0e0001ad9c2e"
+      "https://dice.fm/event/6ae86bf3858b0e000111f1db"
     ],
     "status": "announced",
     "needsReview": true,
