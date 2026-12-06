@@ -38,25 +38,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "electronest-festival",
-    "name": "Electronest Festival",
-    "city": "Metz",
-    "region": null,
-    "description": "Une première à Metz ! Une seule nuit. Dix heures de musique électronique. Electronest signe l'arrivée du premier grand festival de musiques électroniques à Metz.\n\nDe 20h à 5h, artistes émergents du Grand Est, talents locaux et têtes d'affiche internationales se succèdent pour une nuit où l'intimité de la culture club rencontre la puissance d'une grande salle.Pensé comme un voyage musical all night long, Electronest fait monter la tension heure après heure jusqu'au dernier morceau. Une nuit pour découvrir, danser, vibrer et partager une même énergie. Parce que certaines émotions ne se racontent pas : elles se vivent.\n\nDepuis plus d'une décennie, @fjaak duo venu de Berlin, s'est imposé sur les plus grandes scènes électroniques du monde, du Berghain aux plus grands festivals techno et électroniques internationaux. Leur réputation est simple : des sets intenses, physiques et sans temps mort, pensés pour faire monter un dancefloor jusqu'au bout de la nuit.\nIls seront à Metz pour la première fois.\nEt FJAAK n'est que le début. D'autres noms arrivent très bientôt.",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 49.108322,
-    "lng": 6.18355,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/20af72ba-b57c-3260-a5df-71c1561b90a9"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "doublon (déjà en base)"
-  },
-  {
     "slug": "christmas-party",
     "name": "Christmas Party",
     "city": "Rustroff",
@@ -321,25 +302,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "concert-mad-professor-massive-dub-corporation-wanty-faya",
-    "name": "Concert Mad Professor + Massive Dub Corporation + Wanty Faya",
-    "city": "Épinal",
-    "region": null,
-    "description": "Sonorisé par Wanty Faya (sono 6 scoop)\nWarm Up et Closing by Wanty Faya\nNeil Fraser, alias Mad Professor, est une légende vivante du Dub britannique. Génie de l’électronique, il forge son propre matériel dès ses débuts et lance dans les années 80 le label Ariwa et la série culte Dub Me Crazy. Avec plus de 200 albums à son actif, il collabore avec Lee Scratch Perry, Horace Andy, Jah Shaka, et réinvente le son de Massive Attack avec No Protection (1995). Ses sets de Live Dub en perpétuelle métamorphose en font une référence mondiale. Dernière sortie : Armageddon ft. Sister Nancy — septembre 2025. La preuve qu’il reste une pierre angulaire de la Bass music.\nMassive Dub propose un dub moderne et hybride, mêlant groove, improvisation et influences jazz, électro, reggae et soul. Toujours en quête de nouvelles sonorités, le groupe façonne des compositions riches et évolutives. Avec Iridescence, leur troisième album, et des lives puissants, ils insufflent une vraie fraîcheur à la scène dub française.\n\nWanty Faya, c’est ton crew vosgien composé de 3 amis d’enfance. Ils se démènent pour faire vibrer ton cœur et transmettre les valeurs de la culture Sound System. Sans renier les origines culturelles, ils apportent une touche authentique puisée directement dans leur identité afin de créer cette Faya Vibes si unique.\nIls débarquent avec leur sono 6scoops construite de leurs mains afin de réveiller la bête en toi.\nEt si vous avez besoin de covoiturer, ça se passe ici :\nhttps://www.covievent.org/covoiturage/mad-professor-massive-dub-corporation-wanty-faya/fac523d976214c505a42baebff038ae1?fbclid=IwY2xjawUrJCxleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR560J2BXeVHPSlY4RLDpTAjOcU_NL1-UqrPjXhnEzk6IWDbQFg3KOy2DmuLvQ_aem_-WsC0Eg8bNF8RdSjlk4pTQ\n\nDUB",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 48.1755592616936,
-    "lng": 6.44403398036957,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/e15c3b57-085e-360c-bb66-0703d70dab8f"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "soiree-techno-mikrokosmos-3",
@@ -665,25 +627,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "festival-de-la-sainte-barbe-soiree-electro",
-    "name": "Festival de la Sainte Barbe - Soirée électro",
-    "city": "Oignies",
-    "region": null,
-    "description": "Concerts.",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 50.461448,
-    "lng": 2.987943,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/14/4a75bcc7-47a2-39b8-abd3-fad82ee1708a"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
-  },
-  {
     "slug": "animations-enfants-magic-momes-fun-house",
     "name": "Animations Enfants - Magic Mômes - Fun House",
     "city": "Neufchâtel-Hardelot",
@@ -741,25 +684,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "poolidor",
-    "name": "Poolidor",
-    "city": "Rochecorbon",
-    "region": null,
-    "description": "Poolidor est un groupe de musique électronique qui marie les musiques traditionnelles berrichonnes et nord-africaines. \nIl produit un son brut et hypnotique en associant des timbres et des percussions organiques aux ondes rutilantes de l'électro.",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 47.4152013,
-    "lng": 0.75786559,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/15/74463a79-adec-32df-adbd-49b882b69b89"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "disco-soupe-2026-au-pole-xxl",
     "name": "Disco soupe 2026 au pôle XXL",
     "city": "Lussault-sur-Loire",
@@ -772,25 +696,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/15/c5da99ba-8e16-3b63-acd3-b5847fad0cef"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "nirmata-chill-live",
-    "name": "Nirmata • “CHILL & LIVE”",
-    "city": "Tours",
-    "region": null,
-    "description": "Habituellement tourné vers la psytrance, le collectif hyperactif Nirmata explore ici une autre facette de son univers avec Chill & Live.",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 47.3844669,
-    "lng": 0.7013784,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/15/fb848579-3922-38fb-bcc9-cd3cad626970"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -915,25 +820,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "concert-reggae-dub-vibes",
-    "name": "Concert - Reggae Dub Vibes",
-    "city": "Bressuire",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 46.84885,
-    "lng": -0.47511,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/8f1a9bbe-a2af-3b4a-8fa9-60d9d207e849"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "electro-pop-world-emel-mathlouthi",
     "name": "Electro pop world - Emel (Mathlouthi)",
     "city": "Bressuire",
@@ -984,25 +870,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/23/c285b1ac-0c2c-36d3-816a-b101839aef51"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "concert-amsha-musique-du-monde",
-    "name": "Concert Amsha: Musique du monde",
-    "city": "Thiviers",
-    "region": null,
-    "description": "AMSHA propose un voyage musical immersif où les chants du monde rencontrent les percussions tribales et les sonorités électro. Entre traditions, mélodies nomades et créations contemporaines, voix, guitares et rythmes entraînants se mêlent pour offrir un concert vibrant et festif, invitant au partage",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 45.4181459,
-    "lng": 0.92055737,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/c3f64beb-dd76-3178-bf3e-c4683092a791"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1084,25 +951,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "concert-soiree-dub",
-    "name": "Concert | Soirée Dub",
-    "city": "Bergerac",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 44.8599003,
-    "lng": 0.4860208,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/f52269b5-64a9-3fa0-9963-22a954600373"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "gravity-other-myths",
@@ -1326,6 +1174,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/28/c13d2f7a-f965-3c9d-8533-69bc2883aa64"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "tournee-d-ete-summer-break",
+    "name": "Tournée d'été Summer Break",
+    "city": "Fort-Mahon-Plage",
+    "region": null,
+    "description": "Ambiance de festival électro garantie avec trois heures de show depuis un combi-scène !  \nVintage, fun, « jamais vu » et cadeaux seront les ingrédients de cette soirée qui fait partie d’une tournée organisée en partenariat avec Fun Radio.\n\nLe front de mer sera transformé en Dancefloor pour divertir le public.\n\nC'est un spectacle gratuit qui séduira les jeunes mais également les familles.",
+    "startDate": "2027-07-10",
+    "endDate": "2027-07-10",
+    "lat": 50.3390647,
+    "lng": 1.54995224,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/c6c94262-18c9-3775-9dec-0efbb74ff2fa"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1630,25 +1497,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/30/c36cb88f-e8f1-38e7-b501-135dd5b47e37"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "disco-roller-du-rodez-roller-hockey",
-    "name": "DISCO ROLLER du Rodez Roller Hockey",
-    "city": "Rodez",
-    "region": null,
-    "description": "Le Club de Rodez Roller Hockey organise sa traditionnelle disco-roller au profit du Téléthon. Viens déguisé !",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 44.35328364,
-    "lng": 2.56814408,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/31/2a6b0cb3-c954-3765-8399-90def5bee522"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2017,25 +1865,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "soiree-spectacles",
-    "name": "Soirée spectacles",
-    "city": "Riscle",
-    "region": null,
-    "description": "Le Théâtre Spirale vous donne rendez-vous pour une soirée culturelle en deux temps. \n\nÀ 18h, découvrez « Le Voyage du Temps », un spectacle de théâtre amateur gratuit présenté par les résidents du foyer de vie de Castelnau-Rivière-Basse. Mis en scène par David Conrad, ce spectacle réunit onze participants autour des quatre saisons, à travers des jeux, de l'improvisation, de la musique et beaucoup de joie de vivre. \nDurée : 30 minutes. Tout public.\n\nÀ 21h, place à « L’Art d’accommoder les restes », un concert marionnettique proposé par la compagnie Rocking Chair Théâtre. Deux marionnettes à taille humaine incarnent deux vieilles chanteuses siciliennes, mêlant chants, guitare, musique live et sonorités rock et électro. Un spectacle plein d'humour, d'émotion et d'insolence, qui célèbre l'amitié et la joie de vivre. \nDurée : 50 minutes. Tout public.\n\nRepas complet local, fait maison fait par les bénévoles de l'association avec amour et sourires\n• Soupe à l’ortie\n• Bourguigui Champi\n• Polenta crémeuse\n• Portokalopita",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 43.6550713,
-    "lng": -0.0947928,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/36/b6bd49d7-c7bf-3de9-b7ac-9cd13621405c"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "cultur-bus-ballet-helikopter-litch",
     "name": "Cultur'bus : ballet \"Helikopter/Litch\"",
     "city": "Pierrefitte-Nestalas",
@@ -2124,44 +1953,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/38/28068b41-9212-3b51-81fc-13ec987f078c"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "soiree-dub-au-garaj-duro",
-    "name": "Soirée Dub au garaj Duro",
-    "city": "Rostrenen",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 48.23665,
-    "lng": -3.31335,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/38/a08cf386-7b5a-3a63-a00e-d3f78f37eb93"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "telethon-soiree-disco",
-    "name": "Téléthon : soirée disco",
-    "city": "Plancoët",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 48.5232038,
-    "lng": -2.2420541,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/38/baad3768-7458-38de-a375-b55f354c50e8"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2323,25 +2114,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "happy-bass-day-4",
-    "name": "Happy BASS DAY #4",
-    "city": "Sedan",
-    "region": null,
-    "description": "L'Annexe / événementiel passe en mode sound system ! Viens avec ton crew, repars avec la tête plein de souvenir. Cette année, on met les bouchées doubles ! Pour fêter nos 4 ans, on revient plus fort que jamais dans notre club fétiche : plus de son, plus de déco, plus de lights, plus de show, et surtout encore plus d’artistes prêts à retourner les Ardennes ! Ici, les vraies soirées tekno se font rares… alors prends ta place vite et viens célébrer avec nous comme il se doit.Aux platines et en live : Dj sets : Théo Chauveau, Tinus L'aktivist, Alphonse Déssuila et Brandon ChapletLive : Shmirlap et INSOMNIAK (Tekno & Rap)Équipements : Sonorisation : Infraktion SonoreJeux de lumière sur placeSHMIRLAP : Acteur incontournable de la scène électronique underground depuis plus de 20 ans, Shmirlap fait vibrer aussi bien les clubs que les free parties avec des lives intenses, précis et chargés d’énergie. Membre de la famille Oblyk Dfroke et co-fondateur du label ūɴᴠøʟᴅ, il développe un univers sonore singulier où l’héritage tribe rencontre des sonorités toujours plus mentales, acides et percutantes. Entre Acidcore et Acid Techno, ses productions ont trouvé leur place sur de nombreux labels de référence : Neoacid, Playskull, ZAD, Narcosis, Neurotrope, Tekno Sucks Records, Wojtek et bien d’autres.INSOMNIAK : Duo de producteurs et performeurs bretons formé par les cousins Jesse et Papri-K, Insomniak façonne un Tekno/Rap hybride et percutant, né de la fusion de leurs deux univers. Portées par des kicks incisifs et des textes engagés, leurs compositions bousculent les codes et font vibrer les sound systems tout en délivrant un message fort. Sortez vos meilleures lunettes de ski : Insomniak vous embarque dans une autre dimension, où la réalité s’efface pour laisser place à la fête. Billetterie",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 49.6965,
-    "lng": 4.935662,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/42/fbbd8cda-e52d-35ea-bb84-79e587e4dc96"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "courts-circuits-d-a-anomaly-red-cosmic-orchestra",
     "name": "COURTS CIRCUITS - D.A ANOMALY & RED COSMIC ORCHESTRA",
     "city": "Langogne",
@@ -2354,6 +2126,44 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/45/382cd7fb-8935-3c8d-968e-4fb31772de0b"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "boom-speciale-foyers-de-vie",
+    "name": "BOOM - SPÉCIALE FOYERS DE VIE",
+    "city": "Langogne",
+    "region": null,
+    "description": "Décembre s'annonce festif aux Délices de la Tour. \nBoom spéciale foyers de vie du secteur,  après-midi festive au programme :\nMusique des années 80 à aujourd'hui, piste de danse et ambiance disco, petite surprise de noël.\nFormule goûter (sodas, bonbons à volonté, 1 crêpe).\nSur réservation uniquement jusqu'au 10/12, places limitées.",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-15",
+    "lat": 44.7267993,
+    "lng": 3.854752,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/45/5eaf5d1d-e415-3b54-8e80-453374ee4980"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "fabasstone-et-miam-miam-en-soutien-a-gaza",
+    "name": "FABASSTONE ET MIAM MIAM EN SOUTIEN À GAZA",
+    "city": "Florac Trois Rivières",
+    "region": null,
+    "description": "Pionnier du DUB en France (1998) et bassiste du mythique groupe HIGH TONE, FABASSTONE vous embarque pour un vol Lyon/London/Kingstone. \nRepas en soutien en soutien aux gens de Gaza à partir de 19h.",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "lat": 44.3263879,
+    "lng": 3.5948809,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/45/b01b1150-adc0-30d7-86d1-a89b87e6c348"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2471,25 +2281,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/49/1ab9e2fa-2691-30f3-bdeb-ea4f3fac4b7c"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "betes-rave-party-teknotrokids",
-    "name": "\"Bêtes-Rave-Party\", Teknotrokids",
-    "city": "Le Mans",
-    "region": null,
-    "description": "Dans le cadre de Le Mans Fête Noël, Spectacles Jeune Public. Teknotrokids, c’est un duo électro-percussif qui invite les enfants à un concert festif et dansant ! Dès 6 ans. Réservation : https://www.billetweb.fr/betes-rave-party",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 48.0147395,
-    "lng": 0.225377,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/49/285f503d-9eb4-3108-98f9-eebbf5830088"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2628,25 +2419,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "zin-a-dub-is-back-concerts",
-    "name": "ZIN A DUB IS BACK - Concerts",
-    "city": "Montaigu-Vendée",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "lat": 46.983028,
-    "lng": -1.324578,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/49/74c1141c-5457-3ccb-aa19-4372bc51bb86"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "royal-ballet-opera-au-cinema-le-crepuscule-des-dieux",
@@ -3046,25 +2818,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "stellar-xxl-2026",
-    "name": "STELLAR XXL 2026",
-    "city": "Poitiers",
-    "region": "Nouvelle-Aquitaine",
-    "description": "TECHNO - WAREHOUSE - PARC DES EXPOSITIONS DE POITIERS - 5 décembre - 20:00 - 06:00 😈 Stellar XXL IS BACK 😈 🚀 10 heures de techno non stop 💫 Line-up WTF 🏭 Warehouse 4.000 m2 ✨️ Stands Paillettes…",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-06",
-    "lat": 46.582783,
-    "lng": 0.375634,
-    "officialUrl": "https://openagenda.com/shotgun/events/stellar-xxl-2026",
-    "sources": [
-      "https://openagenda.com/shotgun/events/stellar-xxl-2026"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "electrodocks-2026",
@@ -3642,25 +3395,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "eyeland-festival-guadeloupe",
-    "name": "Eyeland Festival_Guadeloupe",
-    "city": null,
-    "address": "Zion Park Guadeloupe, 2 route de pliane, Le gosier, Guadeloupe",
-    "region": null,
-    "startDate": "2026-12-04",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2532230",
-    "lineup": [],
-    "genreVerified": true,
-    "isFestival": true,
-    "sources": [
-      "https://ra.co/events/2532230"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "localisation manquante"
-  },
-  {
     "slug": "le-jardin-d-automne-2026",
     "name": "Le Jardin d'Automne 2026",
     "city": "LILLE",
@@ -4014,112 +3748,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "get-in-step-x-critical-mefjus-simula-enei-b2b-kasra",
-    "name": "Get In Step X Critical: Mefjus, Simula, Enei B2b Kasra…",
-    "city": "Paris",
-    "address": "Mia Mao, 12a rue Ella Fitzgerald, 75019, Paris, FRANCE",
-    "region": null,
-    "startDate": "2026-12-05",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2553192",
-    "lineup": [
-      "Mefjus",
-      "Simula",
-      "Enei",
-      "Kasra",
-      "Waeys",
-      "SMG (UK)"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2553192"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "disorder-x-ethereal-decibel-festival-support-party",
-    "name": "Disorder x Ethereal Decibel Festival: Support Party",
-    "city": "Paris",
-    "address": "Le 211, 211 Av. Jean Jaurès, 75019",
-    "region": null,
-    "startDate": "2026-12-05",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2581925",
-    "lineup": [
-      "John '00' Fleming",
-      "69DB",
-      "Esteban Desigual",
-      "Valise (FR)",
-      "Vegan Cake",
-      "6thFloor",
-      "Corbeille Dallas"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2581925"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "pygments-release-party",
-    "name": "Pygments: Release Party",
-    "city": "Paris",
-    "address": "La Rotonde Stalingrad, 6-8 Place de la Bataille de Stalingrad - 75019 Paris",
-    "region": null,
-    "startDate": "2026-12-05",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2585675",
-    "lineup": [
-      "Cattoni",
-      "Kelbail",
-      "In-Tan",
-      "Christie",
-      "Terminal Trax",
-      "Artifak",
-      "Concordia",
-      "Sam Ama",
-      "aerodynamisme",
-      "H2O",
-      "Tom Ciliée"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2585675"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "tweak-soundsystem-x-south-of-north-mini-festival-at-mains-d-oeuvres",
-    "name": "Tweak Soundsystem x South of North Mini-Festival at Mains d'Oeuvres",
-    "city": "Saint-Ouen",
-    "address": "Mains D'œuvres, 1 Rue Charles Garnier, 93400 Saint-Ouen, France",
-    "region": null,
-    "startDate": "2026-12-05",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2579234",
-    "lineup": [
-      "Maria Bertel",
-      "HOCHIWAH"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2579234"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "ragapop-aili-orson-arsenal-mikebe-nyokobop-festival",
     "name": "ragapop + Aili & Orson + Arsenal Mikebe - NYOKOBOP Festival",
     "city": "Paris",
@@ -4316,6 +3944,101 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "we-are-rave-nivk-mez-ennemi-nyx",
+    "name": "We Are Rave: Nivk, Mez, Ennemi, Nyx",
+    "city": "Paris",
+    "address": "Rex Club, 5 boulevard Poissonnière; 75002; Paris; France",
+    "region": null,
+    "startDate": "2026-12-23",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2584872",
+    "lineup": [
+      "Mez (US)",
+      "Nyx"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2584872"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "thunder-999999999-enfan-flkn",
+    "name": "THUNDER: 999999999, ENFAN, FLKN, ",
+    "city": "Paris",
+    "address": "Mia Mao, 12a rue Ella Fitzgerald, 75019, Paris, FRANCE",
+    "region": null,
+    "startDate": "2026-12-26",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2580343",
+    "lineup": [
+      "999999999",
+      "ENFAN",
+      "FLKN",
+      "Miza",
+      "Avenir",
+      "Westfall"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2580343"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "illusion-nye-xxl-rave-creeds-vieze-asbak-rooler-sant-s-dikke-baap",
+    "name": "Illusion Nye XXL Rave: Creeds Vieze Asbak  Rooler SANTØS Dikke Baap",
+    "city": "Villebon-sur-Yvette",
+    "address": "Le Grand Dome, 91140 Villebon-sur-Yvette",
+    "region": null,
+    "startDate": "2026-12-31",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2526015",
+    "lineup": [
+      "SANTØS",
+      "Creeds",
+      "Vieze Asbak"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2526015"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "illusion-nye-xxl-rave-vieze-asbak-creeds-rooler-schlasherz",
+    "name": "Illusion Nye Xxl Rave: Vieze Asbak Creeds Rooler Schlasherz",
+    "city": "Paris",
+    "address": null,
+    "region": null,
+    "startDate": "2026-12-31",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2600311",
+    "lineup": [
+      "Vieze Asbak",
+      "Creeds",
+      "SANTØS",
+      "Geerson"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2600311"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "jingle-rave-moontrip-x-interference",
     "name": "Jingle RAVE: Moontrip x Interference",
     "city": "BALMA",
@@ -4368,17 +4091,16 @@
     "city": "Paris",
     "region": "Île-de-France",
     "description": "",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-06",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-12",
     "lat": null,
     "lng": null,
-    "officialUrl": "https://dice.fm/event/6ae86b90e636cd0001fa1e7b",
+    "officialUrl": "https://dice.fm/event/6ae86a23b9e4680001fe3e5f",
     "lineup": [],
     "source": "dice",
     "eventType": null,
     "genreVerified": true,
     "sources": [
-      "https://dice.fm/event/6ae86b90e636cd0001fa1e7b",
       "https://dice.fm/event/6ae86a23b9e4680001fe3e5f",
       "https://dice.fm/event/6ae86bc7f108f60001433099",
       "https://dice.fm/event/6ae86a4ae636cd00012eda07",
