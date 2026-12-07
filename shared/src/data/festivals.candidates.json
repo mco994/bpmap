@@ -38,6 +38,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "noel-avant-noel",
+    "name": "Noël avant Noël",
+    "city": "Rochesson",
+    "region": null,
+    "description": "Après le marché de Noël, venez partager un moment convivial autour de plateaux d’huîtres fraîches ou gratinées accompagnés de soupe et de tartines chaudes. Au bar, nous vous proposerons une sélection de vins natures, de bières et de softs particuliers pour l’occasion.\nVenez profiter entre amis, en famille ou solo de ce moment en musique avec le DJ Inspecteur Gonzo. afro, funk, house, hip- hop !!! ambiance assurée !",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "lat": 48.0220955,
+    "lng": 6.7866407,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/21a6852a-b76c-3ba6-b0d1-bbd58d46dc2f"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "christmas-party",
     "name": "Christmas Party",
     "city": "Rustroff",
@@ -665,44 +684,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "concert-aymeric-simon-howling-house-band",
-    "name": "Concert Aymeric Simon & Howling House Band",
-    "city": "Beaumont-en-Véron",
-    "region": null,
-    "description": "Aymeric Simon & Howling House Band (blues, hommage aux grands maîtres du genre)",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "lat": 47.2011636,
-    "lng": 0.1848686,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/15/1cd94700-b527-351e-9349-2252a2731cc8"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "disco-soupe-2026-au-pole-xxl",
-    "name": "Disco soupe 2026 au pôle XXL",
-    "city": "Lussault-sur-Loire",
-    "region": null,
-    "description": "Le  6 décembre 2026, l'association Bul' de mômes organise au PôleXXI une disco soupe ! Venez vous réchauffer en dégustant une bonne soupe à prix libre.",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "lat": 47.398272,
-    "lng": 0.924621,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/15/c5da99ba-8e16-3b63-acd3-b5847fad0cef"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-a-l-arrosoir-figeac-wazo",
     "name": "Concert à l'Arrosoir Figeac : Wazo",
     "city": "Figeac",
@@ -760,25 +741,6 @@
     "status": "announced",
     "needsReview": true,
     "isFestival": false,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "theatre-cirque-autour-de-minimal-circus",
-    "name": "Théâtre-Cirque : \"Autour de Minimal Circus\"",
-    "city": "Saint-Sever",
-    "region": null,
-    "description": "Atelier de cirque en famille avec l'association Française de cirque adapté.\nLe plus petit des cirques cache parfois les plus grandes surprises ! Avec un grand, explore des numéros de cirque revisités : équilibre, jonglage et imagination seront au rendez-vous. \nDès 4 ans. sur inscription",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "lat": 43.75871,
-    "lng": -0.57216,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/4aea811f-753e-3f93-b581-438822a20287"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
@@ -1364,6 +1326,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/30/497c6acd-1143-335e-9c5e-46e6cb28f2d6"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-decius-froid-dub",
+    "name": "Concert : Decius + Froid Dub",
+    "city": "Le Havre",
+    "region": null,
+    "description": "",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "lat": 49.5038294,
+    "lng": 0.12076702,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/30/524ec34a-a249-38a8-9c75-0f506494a9ea"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2190,25 +2171,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "blue-dog-origins",
-    "name": "Blue Dog : Origins",
-    "city": "Le Mans",
-    "region": null,
-    "description": "BLUE DOG : ORIGINS Techno all night long",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-06",
-    "lat": 47.9597531,
-    "lng": 0.2022793,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/49/015a0fcb-03d1-360c-a054-1b3dfe28013c"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "ballet-de-lorraine-l-age-d-or-et-rave",
     "name": "Ballet de Lorraine : L'âge d'or et Rave",
     "city": "Le Mans",
@@ -2585,25 +2547,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/5/e93f3288-3a66-3d3b-a08c-ea1243d2f52d"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "concert-de-mme-doug",
-    "name": "Concert de Mme Doug",
-    "city": "Dorlisheim",
-    "region": null,
-    "description": "Ce duo basse-trombone revisite des standards avec autant d’aplomb que d’autodérision. Entre électro artisanale, lyrisme mutant et blind tests malicieux, les 2 comparses livrent une forme de jazz qui a pris l’apéro avant de monter sur scène.",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "lat": 48.5268763,
-    "lng": 7.4868922,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/5/ed4c5c80-7e62-30d4-a543-951bd0e07e14"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -3524,6 +3467,7 @@
       "Murthovic",
       "Eris Drew",
       "Octo Octa",
+      "Alchemical Sisters",
       "KI/KI",
       "Lorenzo Senni",
       "Malesa",
@@ -3803,33 +3747,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "kluster-s-unkristmas-3",
-    "name": "Kluster'S UNKRISTMAS #3",
-    "city": "Paris",
-    "address": "Chateau Ephémère, 2 Chemin des Grandes Terres, 78955, Carrières-sous-Poissy, France",
-    "region": null,
-    "startDate": "2026-12-12",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2561768",
-    "lineup": [
-      "Albane",
-      "egoh",
-      "Aurian",
-      "Benouze",
-      "Elona Prime",
-      "MNBOO",
-      "SelecTal"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2561768"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "la-ch-ck-grinch-rave",
     "name": "LA CH!CK: GRINCH RAVE",
     "city": "Paris",
@@ -4104,7 +4021,10 @@
       "https://dice.fm/event/6ae86a23b9e4680001fe3e5f",
       "https://dice.fm/event/6ae86bc7f108f60001433099",
       "https://dice.fm/event/6ae86a4ae636cd00012eda07",
-      "https://dice.fm/event/6ae86c17858b0e0001ad9c2e"
+      "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
+      "https://dice.fm/event/6b16c9017d5b1a0001a25785",
+      "https://dice.fm/event/6b16ca8745e8810001e936e7",
+      "https://dice.fm/event/6b16c9017d5b1a0001a25786"
     ],
     "status": "announced",
     "needsReview": true,
@@ -4128,6 +4048,28 @@
     "genreVerified": true,
     "sources": [
       "https://dice.fm/event/6ae86bf3858b0e000111f1db"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "boilerboat-techno-trance-bounce-en-format-360",
+    "name": "BOILERBOAT : TECHNO, TRANCE & BOUNCE EN FORMAT 360",
+    "city": "Paris",
+    "region": "Île-de-France",
+    "description": "",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-12",
+    "lat": null,
+    "lng": null,
+    "officialUrl": "https://dice.fm/event/6afc60add93ee100018107c6",
+    "lineup": [],
+    "source": "dice",
+    "eventType": null,
+    "genreVerified": true,
+    "sources": [
+      "https://dice.fm/event/6afc60add93ee100018107c6"
     ],
     "status": "announced",
     "needsReview": true,
