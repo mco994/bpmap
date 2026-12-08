@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-08:super-discount-festival:lineup",
+    "festivalId": "super-discount-festival",
+    "festivalSlug": "super-discount-festival",
+    "festivalName": "Super Discount Festival",
+    "type": "lineup",
+    "date": "2026-12-08",
+    "summary": "Le line-up a été mis à jour."
+  },
+  {
     "id": "2026-12-03:s-festival-club-vendredi:added",
     "festivalId": "s-festival-club-vendredi",
     "festivalSlug": "s-festival-club-vendredi",
