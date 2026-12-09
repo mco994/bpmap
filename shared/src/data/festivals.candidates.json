@@ -556,7 +556,7 @@
     "endDate": "2027-01-01",
     "officialUrl": "https://ra.co/events/2563046",
     "lineup": [
-      "Matisa",
+      "MATISA",
       "Sepehr",
       "Katatonic Silentio",
       "TWIENA",
@@ -742,7 +742,6 @@
       "UFO95",
       "Nastia",
       "Nastya Vogan",
-      "Moodymann",
       "Stones Taro"
     ],
     "genreVerified": true,
@@ -982,6 +981,33 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "fip-360-grandes-serres-de-pantin",
+    "name": "Fip 360 Grandes Serres De Pantin",
+    "city": "Paris",
+    "address": null,
+    "region": null,
+    "startDate": "2026-12-12",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2604821",
+    "lineup": [
+      "Lastvuska",
+      "Jacky Jeane",
+      "OLGA B.",
+      "Miss Kittin",
+      "marta (2)",
+      "YENKOV",
+      "HAAi"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2604821"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "la-ch-ck-grinch-rave",
