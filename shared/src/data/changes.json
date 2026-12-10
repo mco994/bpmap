@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-10:guadeloupe-electronik-groove:removed",
+    "festivalId": "guadeloupe-electronik-groove",
+    "festivalSlug": "guadeloupe-electronik-groove",
+    "festivalName": "Guadeloupe Electronik Groove",
+    "type": "removed",
+    "date": "2026-12-10",
+    "summary": "Retiré de la liste."
+  },
+  {
     "id": "2026-12-08:super-discount-festival:lineup",
     "festivalId": "super-discount-festival",
     "festivalSlug": "super-discount-festival",

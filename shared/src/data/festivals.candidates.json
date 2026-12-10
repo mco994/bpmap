@@ -1238,8 +1238,7 @@
       "https://dice.fm/event/6ae86bc7f108f60001433099",
       "https://dice.fm/event/6ae86a4ae636cd00012eda07",
       "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25785",
-      "https://dice.fm/event/6b16ca8745e8810001e936e7"
+      "https://dice.fm/event/6b16c9017d5b1a0001a25785"
     ],
     "status": "announced",
     "needsReview": true,
@@ -1269,28 +1268,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "virage-winter-rave-x-galop-galop",
-    "name": "VIRAGE WINTER RAVE x GALOP GALOP",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-09",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6b16dcfc38a327000133b81d",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6b16dcfc38a327000133b81d"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "boilerboat-techno-trance-bounce-en-format-360",
     "name": "BOILERBOAT : TECHNO, TRANCE & BOUNCE EN FORMAT 360",
     "city": "Paris",
@@ -1311,5 +1288,27 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "arketyp-x-211-full-psytrance-polaris-more",
+    "name": "Arketyp x 211: Full psytrance / Polaris & more",
+    "city": "Paris",
+    "region": "Île-de-France",
+    "description": "",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
+    "lat": null,
+    "lng": null,
+    "officialUrl": "https://dice.fm/event/6b05b0cf598f9e000150edad",
+    "lineup": [],
+    "source": "dice",
+    "eventType": null,
+    "genreVerified": true,
+    "sources": [
+      "https://dice.fm/event/6b05b0cf598f9e000150edad"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
   }
 ]
