@@ -625,46 +625,6 @@
     ]
   },
   {
-    "id": "guadeloupe-electronik-groove",
-    "slug": "guadeloupe-electronik-groove",
-    "name": "Guadeloupe Electronik Groove",
-    "description": "Festival guadeloupéen unique fondé sur la fusion entre le Gwo-ka traditionnel (patrimoine UNESCO) et les musiques électroniques. La soirée principale se tient au Site de Duval à Petit-Canal, précédée d'une résidence Electro Ka Lab.",
-    "startDate": "2026-11-08",
-    "endDate": "2026-11-09",
-    "lat": 16.3783,
-    "lng": -61.4914,
-    "city": "Petit-Canal",
-    "region": "Guadeloupe",
-    "organizer": null,
-    "capacity": null,
-    "genres": [
-      "electro",
-      "house",
-      "techno"
-    ],
-    "priceDay": 25,
-    "priceFull": null,
-    "currency": "EUR",
-    "ticketUrl": null,
-    "officialUrl": null,
-    "status": "announced",
-    "lineup": [
-      "Gardy Girault",
-      "Poté",
-      "Frédéric Caracas",
-      "Borispercus",
-      "Queen Ci",
-      "House An Nou",
-      "Wakanda Etni",
-      "Wiiking",
-      "Dominik Anzala",
-      "Arashkha"
-    ],
-    "sources": [
-      "https://travelart.fr/festival-guadeloupe-electronik-groove-entre-electro-et-gwoka/"
-    ]
-  },
-  {
     "id": "positive-education",
     "slug": "positive-education",
     "name": "Positive Education Festival",
