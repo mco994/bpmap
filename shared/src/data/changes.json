@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-11:13-festival-ambient-de-paris:added",
+    "festivalId": "13-festival-ambient-de-paris",
+    "festivalSlug": "13-festival-ambient-de-paris",
+    "festivalName": "13° Festival Ambient de PAris",
+    "type": "added",
+    "date": "2026-12-11",
+    "summary": "Ajouté à Paris — Dates à confirmer."
+  },
+  {
     "id": "2026-12-10:guadeloupe-electronik-groove:removed",
     "festivalId": "guadeloupe-electronik-groove",
     "festivalSlug": "guadeloupe-electronik-groove",
