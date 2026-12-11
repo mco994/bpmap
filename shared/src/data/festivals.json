@@ -1110,6 +1110,33 @@
     ]
   },
   {
+    "id": "13-festival-ambient-de-paris",
+    "slug": "13-festival-ambient-de-paris",
+    "name": "13° Festival Ambient de PAris",
+    "description": "",
+    "startDate": "2026-12-12",
+    "endDate": null,
+    "lat": 48.859,
+    "lng": 2.347,
+    "city": "Paris",
+    "region": "Île-de-France",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "ambient"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2606339",
+    "status": "announced",
+    "eventType": "festival",
+    "sources": [
+      "https://ra.co/events/2606339"
+    ]
+  },
+  {
     "id": "s-festival-sunday-society",
     "slug": "s-festival-sunday-society",
     "name": "S festival - Sunday society",
