@@ -380,25 +380,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "concert-daoud-mounam-eleves-de-jazz-action-valence",
-    "name": "Concert : Daoud + Mounam + élèves de Jazz Action Valence",
-    "city": "Romans-sur-Isère",
-    "region": null,
-    "description": "Un jazz teinté de groove, d’électro et de hip-hop. Concert programmé en partenariat avec Jazz Action Valence. Fermeture de la billetterie en ligne 30 minutes avant le début du concert. \r\n\r\nBar et restauration sur place dès 19h.",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "lat": 45.043415,
-    "lng": 5.043912,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/2709df66-0d55-3f5c-bf29-106842a2f1d2"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "ludivine-issambourg-theatre-d-angouleme-scene-nationale",
     "name": "Ludivine Issambourg -Théâtre d'Angoulême Scène Nationale",
     "city": "Angoulême",
@@ -589,6 +570,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "moscow-death-brigade-veuves",
+    "name": "Moscow Death Brigade + Veuves",
+    "city": "Tours",
+    "region": null,
+    "description": "Les furieux Moscow Death Brigade débarquent de Russie avec leur cocktail explosif de rap, techno et punk hardcore.",
+    "startDate": "2027-04-29",
+    "endDate": "2027-04-29",
+    "lat": 47.3844669,
+    "lng": 0.7013784,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/15/a1a5e1d6-ac57-3da9-b5cd-0f366601cfb8"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "soiree-techno-a-l-antre-peaux",
     "name": "Soirée techno à l'Antre Peaux",
     "city": "Bourges",
@@ -601,25 +601,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/15/bbe6cdf6-6ceb-3abd-b4e6-0d17cb099e48"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "concert-a-l-arrosoir-figeac-wazo",
-    "name": "Concert à l'Arrosoir Figeac : Wazo",
-    "city": "Figeac",
-    "region": null,
-    "description": "<p>La Compagnie Scène et Lune vous invite à découvrir son nouveau show !</p><p>Wazo est un groupe électro-pop français",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "lat": 44.6100093,
-    "lng": 2.0322607,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/22/907d8785-48ae-3916-888e-d4ccf3b94488"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -820,6 +801,44 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
+    "slug": "the-dansant-repas-soiree-disco",
+    "name": "Thé Dansant / Repas / Soirée Disco",
+    "city": "Montrol-Sénard",
+    "region": null,
+    "description": "",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-20",
+    "lat": 46.032088,
+    "lng": 0.959582,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/ea529f7c-0a89-376c-bb98-440a8385fe8d"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "soiree-disco-funk-a-la-canopee",
+    "name": "Soirée disco Funk, à La Canopée",
+    "city": "Serres-Castet",
+    "region": null,
+    "description": "",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "lat": 43.368421,
+    "lng": -0.383465,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/f097a1b4-682e-3d3c-8072-fa419045fd11"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "gravity-other-myths",
     "name": "Gravity & Other Myths",
     "city": "Roubaix",
@@ -856,6 +875,30 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "visite-guidee-thomas-devaux-a-la-piscine",
+    "name": "Visite guidée - Thomas Devaux à La Piscine",
+    "city": "Roubaix",
+    "region": null,
+    "description": "**Chaque samedi de 16h15 à 17h15, La Piscine vous propose une visite guidée de l'exposition temporaires en cours.**\n\n**Du 5 juin au 19 septembre 2027 venez découvrir l'exposition**\n\n### [_**Thomas Devaux à La Piscine**_](https://www.roubaix-lapiscine.com/exposition/thomas-devaux-a-la-piscine/)\n\nÀ l’été 2027 en lien avec le bicentenaire de la photographie, La Piscine accueille pour une carte blanche à la jeune création contemporaine, l’artiste Thomas Devaux. Né dans le Nord à Marcq-en-Barœul, le photographe qui vit et travaille désormais à Paris, se définit comme un photographeplasticien. Dans son travail, la photographie crée la confusion sur sa nature véritable, jusqu’à se confondre parfois avec une peinture abstraite, un objet de design, ou même une installation d’art minimal.  \nL’image photographique brouille ainsi les repères et se situe à la lisière de différents arts. Ses œuvres trouveront donc une place toute naturelle au Musée d’art et d’industrie de Roubaix qui, depuis son ouverture en 2001, n’a de cesse à travers ses collections et sa programmation, d’interroger les hiérarchies entre les arts.\n\nCommissariat : Adèle Taillefait, conservatrice chargée des collections et de la programmation Beaux-Arts à La Piscine.",
+    "startDate": "2027-07-31",
+    "endDate": "2027-07-31",
+    "lat": 50.692168,
+    "lng": 3.167645,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/0bae12c7-4a7c-3ea7-b389-dbac26770024",
+      "https://data.datatourisme.fr/28/157dadd9-03f6-3cb7-8195-7c627a59dfec",
+      "https://data.datatourisme.fr/28/48f0ef50-c1ad-35d6-98a4-3186c8d3f2bc",
+      "https://data.datatourisme.fr/28/deb92723-88dd-389f-b5b1-7c912ecde534",
+      "https://data.datatourisme.fr/28/e6a34ac9-ab53-38cd-b37e-0ff6aed0d141"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "isFestival": false,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "concert-soiree-new-jazz-club-oasis-boom-la-lune-des-pirates",
@@ -972,6 +1015,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "promenade-en-catamaran-solaire-croisiere-repas-au-fil-de-l-eau",
+    "name": "Promenade en catamaran solaire | Croisière repas au fil de l'eau",
+    "city": "Compiègne",
+    "region": null,
+    "description": "Le rendez-vous est fixé Cours Guynemer, près du restaurant Le Daisuki, à Compiègne.\n\nÀ bord d’un catamaran électro-solaire, embarquez pour une croisière gourmande sur l’Oise et l’Aisne. Le temps d’un déjeuner ou d’une sortie en fin de journée, profitez d’un apéritif dînatoire tout en admirant les paysages fluviaux qui défilent au fil de l’eau.\n\nEntre plaisirs gustatifs, navigation paisible et découverte des paysages, vivez un moment convivial à partager en couple, en famille ou entre amis.\n\nLe nombre de places étant limité à 12 passagers, chaque sortie se déroule dans un cadre privilégié et chaleureux.\n\nBon à savoir : pour connaître la thématique et le menu de la prochaine croisière, contactez directement le capitaine.\n\nInformations pratiques :\n- À partir de 18 ans\n- Arrivée 15 minutes avant le départ \n- Les animaux ne sont pas acceptés à bord \n\nRéservations obligatoires 72h avant.\n\nAttention ! :  L'activité peut être adaptée ou reportée selon les conditions météorologiques.",
+    "startDate": "2026-11-18",
+    "endDate": "2027-01-01",
+    "lat": 49.4222229,
+    "lng": 2.828364,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/75ceef59-3d77-3100-8632-dedb2bcaae6d"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "winter-groove-electro-deluxe-vaudou-game",
     "name": "Winter Groove - Electro Deluxe / Vaudou Game",
     "city": "Abbeville",
@@ -984,6 +1046,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/28/77ab2583-296c-3245-94b4-8a46cefd39eb"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "visite-surprenante-thomas-devaux-a-la-piscine",
+    "name": "Visite surprenante -  Thomas Devaux à La Piscine",
+    "city": "Roubaix",
+    "region": null,
+    "description": "**Quoi de plus traditionnel qu’une visite guidée ? Jusqu’au moment où elle ne l’est plus ! Testez ce format de visite original qui propose un dialogue entre un guide et un invité mystère.**\n\n**Vendredi 18 juin 2027 à 18h30 découvrez l'exposition** [_**Thomas Devaux à La Piscine**_](https://www.roubaix-lapiscine.com/exposition/thomas-devaux-a-la-piscine/)\n\nÀ l’été 2027 en lien avec le bicentenaire de la photographie, La Piscine accueille pour une carte blanche à la jeune création contemporaine, l’artiste Thomas Devaux. Né dans le Nord à Marcq-en-Barœul, le photographe qui vit et travaille désormais à Paris, se définit comme un photographeplasticien. Dans son travail, la photographie crée la confusion sur sa nature véritable, jusqu’à se confondre parfois avec une peinture abstraite, un objet de design, ou même une installation d’art minimal. L’image photographique brouille ainsi les repères et se situe à la lisière de différents arts. Ses œuvres trouveront donc une place toute naturelle au Musée d’art et d’industrie de Roubaix qui, depuis son ouverture en 2001, n’a de cesse à travers ses collections et sa programmation, d’interroger les hiérarchies entre les arts.\n\nLe reflet, le miroir et la lumière sont aussi au cœur de l’œuvre de l’artiste qui poursuit une recherche sur le profane et le sacré à l’heure de la société de consommation. Depuis quelques années, celui-ci transfigure ses photographies en les mêlant à du verre dichroïque. Usant de la lumière comme d’un matériau artistique à part entière, les œuvres au sein du musée dialogueront avec les reflets et les verrières du bassin ainsi qu’avec les collections, dans une installation inédite au cœur de l’ancienne piscine et au sein du parcours permanent.\n\nUne exposition à découvrir du 6 juin au 19 septembre 2027",
+    "startDate": "2027-06-18",
+    "endDate": "2027-06-18",
+    "lat": 50.692168,
+    "lng": 3.167645,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/958000ce-5ad0-3257-98c5-06f4247d77ac"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1122,25 +1203,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "soiree-disco",
-    "name": "SOIREE DISCO",
-    "city": "Bayeux",
-    "region": null,
-    "description": "Soirée Disco, avec DJ et tenue dans le thème fortement appréciée !-)",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "lat": 49.2856383,
-    "lng": -0.7019345,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/30/082ae306-5141-34ff-afea-bb501bb41329"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "parade-dansante-be-hop",
@@ -1478,25 +1540,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/33/1777098d-428f-31ad-817e-c1d04545df92"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-de-l-opera-carmen",
-    "name": "RETRANSMISSION DE L'OPÉRA \"CARMEN\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/2d074a77-d3fc-3aeb-b167-979b30a9744e"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2000,25 +2043,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "club-razorback",
-    "name": "Club Razorback",
-    "city": "Charleville-Mézières",
-    "region": null,
-    "description": "Pour la 4e année consécutive, la Ville collabore avec le Cabaret Vert et Sapristi !! qui unissent leurs forces et font revivre la scène mythique du festival le temps d’une soirée électrique au Forum avec Pamela et M.A.O Cormontreuil.Pamela (électro-rock). Ce duo formé par Sam Sprent et Simon Quénéa mélange rock, pop et électro. Inspiré par The Cure, LCD Soundsystem ou The Strokes, il a déjà fait la première partie de Zaho de Sagazan.M.A.O. Cormontreuil (électro). Ce trio rémois, formé de Marianne Mérillon, Anthonin Ternant et Odilon Horman, mélange pop, indie house et électro. Inspiré par l’esprit DIY des débuts de la musique assistée par ordinateur (M.A.O.), le groupe a déjà sorti plus de quinze titres depuis 2023.Billetterie",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "lat": 49.77027,
-    "lng": 4.721084,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/42/fb4fbb83-6066-3178-9698-2af333b4cd87"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "courts-circuits-d-a-anomaly-red-cosmic-orchestra",
     "name": "COURTS CIRCUITS - D.A ANOMALY & RED COSMIC ORCHESTRA",
     "city": "Langogne",
@@ -2057,25 +2081,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "fabasstone-et-miam-miam-en-soutien-a-gaza",
-    "name": "FABASSTONE ET MIAM MIAM EN SOUTIEN À GAZA",
-    "city": "Florac Trois Rivières",
-    "region": null,
-    "description": "Pionnier du DUB en France (1998) et bassiste du mythique groupe HIGH TONE, FABASSTONE vous embarque pour un vol Lyon/London/Kingstone. \nRepas en soutien en soutien aux gens de Gaza à partir de 19h.",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "lat": 44.3263879,
-    "lng": 3.5948809,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/45/b01b1150-adc0-30d7-86d1-a89b87e6c348"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "auxsons-10",
     "name": "#AUXSONS 10",
     "city": "Chanac",
@@ -2093,6 +2098,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "blue-dog-origins",
+    "name": "Blue Dog : Origins",
+    "city": "Le Mans",
+    "region": null,
+    "description": "BLUE DOG : ORIGINS Techno all night long",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-17",
+    "lat": 47.9597531,
+    "lng": 0.2022793,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/49/015a0fcb-03d1-360c-a054-1b3dfe28013c"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "ballet-de-lorraine-l-age-d-or-et-rave",
@@ -2687,25 +2711,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "electrodocks-2026",
-    "name": "ElectroDocks 2026",
-    "city": "Le Havre",
-    "region": "Normandie",
-    "description": "ELECTRODOCKS REVIENT LE 12 DÉCEMBRE 2026 ! LE HAVRE T’ATTEND POUR UNE NUIT 100 % ÉLECTRO. 🪩 2 SCÈNES MAIN STAGE 900 m² au cœur de la salle de concert du Carré des Docks, pensée pour offrir une…",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "lat": 49.488176,
-    "lng": 0.13003,
-    "officialUrl": "https://openagenda.com/shotgun/events/electrodocks-2026",
-    "sources": [
-      "https://openagenda.com/shotgun/events/electrodocks-2026"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "etienne-de-crecy-super-discount-festival",
     "name": "Etienne de Crécy — Super Discount Festival",
     "city": "Paris",
@@ -3297,32 +3302,6 @@
     "isFestival": false,
     "sources": [
       "https://ra.co/events/2561319"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "face-2-face-adrian-mills-anl-lyon",
-    "name": "FACE 2 FACE: ADRIÁN MILLS ANL LYON",
-    "city": "Lyon cedex O",
-    "address": "Halle Tony Garnier, 20 pl. Charles et Christophe Mérieux 69363 Lyon cedex O7",
-    "region": null,
-    "startDate": "2026-12-11",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2495767",
-    "lineup": [
-      "Adrian Mills",
-      "fumi (DE)",
-      "KUKO",
-      "Noise Mafia",
-      "relajadita",
-      "ARPL"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2495767"
     ],
     "status": "announced",
     "needsReview": true,
@@ -3925,6 +3904,82 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "illusion-nye-xxl-rave-vieze-asbak-creeds-rooler-schlasherz",
+    "name": "Illusion Nye Xxl Rave: Vieze Asbak Creeds Rooler Schlasherz",
+    "city": "Paris",
+    "address": null,
+    "region": null,
+    "startDate": "2026-12-31",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2600311",
+    "lineup": [
+      "Vieze Asbak",
+      "Creeds",
+      "SANTØS",
+      "Geerson"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2600311"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "virage-winter-rave-x-galop-galop",
+    "name": "Virage Winter Rave x Galop Galop",
+    "city": "Paris",
+    "address": "Virage, 26 rue Hélène-et-François Missoffe",
+    "region": "Île-de-France",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-09",
+    "officialUrl": "https://ra.co/events/2603142",
+    "lineup": [
+      "Annie",
+      "Niotech",
+      "two girls one mom",
+      "Westfall"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2603142",
+      "https://dice.fm/event/6b16dcfc38a327000133b81d"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "description": "",
+    "lat": null,
+    "lng": null,
+    "source": "dice",
+    "eventType": null,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "sacre-presente-crazy-p-dj-fleur-de-mur",
+    "name": "Sacré présente: Crazy P Dj & Fleur De Mur",
+    "city": "Paris",
+    "address": "Sacré, 142 rue montmartre 75002 Paris",
+    "region": null,
+    "startDate": "2027-01-09",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2584724",
+    "lineup": [
+      "Crazy P",
+      "Fleur De Mur"
+    ],
+    "genreVerified": true,
+    "isFestival": true,
+    "sources": [
+      "https://ra.co/events/2584724"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "jingle-rave-moontrip-x-interference",
     "name": "Jingle RAVE: Moontrip x Interference",
     "city": "BALMA",
@@ -3977,21 +4032,22 @@
     "city": "Paris",
     "region": "Île-de-France",
     "description": "",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-12",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
     "lat": null,
     "lng": null,
-    "officialUrl": "https://dice.fm/event/6ae86a23b9e4680001fe3e5f",
+    "officialUrl": "https://dice.fm/event/6ae86bc7f108f60001433099",
     "lineup": [],
     "source": "dice",
     "eventType": null,
     "genreVerified": true,
     "sources": [
-      "https://dice.fm/event/6ae86a23b9e4680001fe3e5f",
       "https://dice.fm/event/6ae86bc7f108f60001433099",
       "https://dice.fm/event/6ae86a4ae636cd00012eda07",
       "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25785"
+      "https://dice.fm/event/6b16c9017d5b1a0001a25785",
+      "https://dice.fm/event/6b16ca8745e8810001e936e7",
+      "https://dice.fm/event/6b16c9017d5b1a0001a25786"
     ],
     "status": "announced",
     "needsReview": true,
@@ -4015,50 +4071,6 @@
     "genreVerified": true,
     "sources": [
       "https://dice.fm/event/6ae86bf3858b0e000111f1db"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "virage-winter-rave-x-galop-galop",
-    "name": "VIRAGE WINTER RAVE x GALOP GALOP",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-09",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6b16dcfc38a327000133b81d",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6b16dcfc38a327000133b81d"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "boilerboat-techno-trance-bounce-en-format-360",
-    "name": "BOILERBOAT : TECHNO, TRANCE & BOUNCE EN FORMAT 360",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-12",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6afc60add93ee100018107c6",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6afc60add93ee100018107c6"
     ],
     "status": "announced",
     "needsReview": true,
