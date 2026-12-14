@@ -826,7 +826,7 @@
     "region": null,
     "description": "",
     "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
+    "endDate": "2026-12-19",
     "lat": 46.032088,
     "lng": 0.959582,
     "officialUrl": null,
@@ -836,7 +836,7 @@
     "genreVerified": false,
     "status": "announced",
     "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "gravity-other-myths",
@@ -1224,44 +1224,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "ndk-nights-mac-declos-all-night-long",
-    "name": "NDK Nights - Mac Declos : All Night Long",
-    "city": "Caen",
-    "region": null,
-    "description": "Mac Declos est un artiste, DJ et producteur basé à Paris. Avec un son brillant qui défie les attentes, Mac Declos s’est rapidement fait connaître pour ses sets techno intenses, précis et techniques : c’est inné chez lui.",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "lat": 49.1809954,
-    "lng": -0.3471791,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/30/0b109ff3-7738-3a00-b1dc-eef4e53a4e07"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "village-de-noel-a-vire-normandie",
-    "name": "Village de noël à Vire Normandie",
-    "city": "Vire Normandie",
-    "region": null,
-    "description": "Un village de noël prendra place à Vire sur la place du château avec un marché de l'artisanat, des baptêmes à moto et à poney, chorale, balade en calèche, présence du père noël, disco roller et restauration sur place. Venez vivre la magie de noël ! Spectacle \"Horloges Célestes\"par la Cie Elixir à18H",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "lat": 48.8359182,
-    "lng": -0.8920648,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/30/12135852-0f08-307c-9e5b-8d7573e0b941"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-boulevard-des-airs",
     "name": "Concert : Boulevard des Airs",
     "city": "Deauville",
@@ -1528,25 +1490,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "bazr-festival-2026-festival-pop-et-marche-de-noel",
-    "name": "BAZR FESTIVAL 2026 : FESTIVAL POP ET MARCHÉ DE NOËL",
-    "city": "Sète",
-    "region": null,
-    "description": "Vivez le BAZR Festival, festival pop et marché de Noël, les 11, 12 et 13 décembre 2026 au Chai des Moulins à Sète : concerts et DJ sets électro-pop-rock au Dancing, marché de Noël de créateurs et artisans, fête foraine déjantée, ateliers céramique pour les enfants et Grand Repas des Familles italien le dimanche. Une édition spéciale avant un an de travaux. Billetterie en ligne.",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-13",
-    "lat": 43.4154916,
-    "lng": 3.7177742,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/32/078a5c8d-1ae5-3369-9de6-a909bbbd6d4a"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
     "slug": "reveillon-du-nouvel-an-au-bikini",
@@ -3214,6 +3157,30 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
+    "slug": "the-holy-rave-38-besancon",
+    "name": "The Holy Rave #38 - Besançon",
+    "city": "Chalezeule",
+    "address": "Teasing Club, 2A Rue du Gay, 25220 Chalezeule, France",
+    "region": null,
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2608289",
+    "lineup": [
+      "Gouzz",
+      "Kingsmo",
+      "ZENA (KR)",
+      "Zeyvers"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2608289"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "krom-matrakk-ktk-fenrick",
     "name": "KROM:  MATRAKK, KTK, Fenrick ",
     "city": "Strasbourg",
@@ -3241,17 +3208,17 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "nye-weekender-matisa-sepehr-katatonic-silentio-twiena-angelboy-maemm",
-    "name": "NYE WEEKENDER [MATISA • Sepehr • Katatonic Silentio • TWIENA • angelboy • Maemm &+]",
+    "slug": "new-year-weekender-matisa-sepehr-katatonic-silentio-twiena-angelboy-maemm",
+    "name": "NEW YEAR WEEKENDER [MATISA • Sepehr • Katatonic Silentio • TWIENA • angelboy • Maemm &+]",
     "city": "Strasbourg",
     "address": "Karmen Camina, 4 cour des Cigarières 67000 Strasbourg",
     "region": null,
     "startDate": "2026-12-31",
-    "endDate": "2027-01-01",
+    "endDate": null,
     "officialUrl": "https://ra.co/events/2563046",
     "lineup": [
       "angelboy",
-      "Jelena (2)",
+      "Jelena",
       "Katatonic Silentio",
       "Maemm",
       "MATISA",
@@ -3850,6 +3817,32 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "virage-winter-rave-x-halfpipe-records",
+    "name": "Virage Winter Rave x Halfpipe Records",
+    "city": "Paris",
+    "address": "Virage, 26 rue Hélène-et-François Missoffe",
+    "region": null,
+    "startDate": "2027-01-09",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2608674",
+    "lineup": [
+      "G33 (UK)",
+      "Dr Dubplate",
+      "Tatyana Jane",
+      "msft",
+      "b3bz",
+      "Halfpipe Records"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2608674"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "chevry-x-dox-art-anthea-giammarco-orsini-iambp-dc-salas",
     "name": "Chevry x Dox'Art: Anthea, Giammarco Orsini, IAMBP, DC Salas",
     "city": "Paris",
@@ -3925,6 +3918,43 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "astropolis-l-hiver-2027",
+    "name": "Astropolis l'Hiver 2027",
+    "city": null,
+    "address": null,
+    "region": null,
+    "startDate": "2027-02-18",
+    "endDate": "2027-02-21",
+    "officialUrl": "https://ra.co/events/2608345",
+    "lineup": [
+      "Alex Wilcox",
+      "amne",
+      "Antilogic",
+      "BRAVA",
+      "Camille Doe",
+      "Ceephax Acid Crew",
+      "DICA (FR)",
+      "FCKG MOOD",
+      "IAMBP",
+      "JakoJako",
+      "Wata Igarashi",
+      "Kamen (FR)",
+      "Kevin Saunderson",
+      "Kode9",
+      "Nikki Nair",
+      "VEL (MA)",
+      "Zebulon"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2608345"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "localisation manquante"
+  },
+  {
     "slug": "your-local-house-club",
     "name": "YOUR LOCAL HOUSE CLUB",
     "city": "Paris",
@@ -3945,8 +3975,7 @@
       "https://dice.fm/event/6b16c9017d5b1a0001a25785",
       "https://dice.fm/event/6b16ca8745e8810001e936e7",
       "https://dice.fm/event/6b16c9017d5b1a0001a25786",
-      "https://dice.fm/event/6b16ca875b0b0e00014c725e",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25787"
+      "https://dice.fm/event/6b16ca875b0b0e00014c725e"
     ],
     "status": "announced",
     "needsReview": true,
@@ -3976,22 +4005,22 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "house-o-drome-invite-ced-what-selecta-natty-more",
-    "name": "House O'Drome invite Ced What??,Selecta Natty&More",
+    "slug": "winter-rave-x-halfpipe-records",
+    "name": "Winter Rave x Halfpipe Records",
     "city": "Paris",
     "region": "Île-de-France",
     "description": "",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-10",
     "lat": null,
     "lng": null,
-    "officialUrl": "https://dice.fm/event/6aff1de1baf8e1000175bac0",
+    "officialUrl": "https://dice.fm/event/6b2009554a50510001f81967",
     "lineup": [],
     "source": "dice",
     "eventType": null,
     "genreVerified": true,
     "sources": [
-      "https://dice.fm/event/6aff1de1baf8e1000175bac0"
+      "https://dice.fm/event/6b2009554a50510001f81967"
     ],
     "status": "announced",
     "needsReview": true,
