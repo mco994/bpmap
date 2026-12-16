@@ -399,6 +399,25 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "concert-hiphop-dub-hiphop-ragga-hiphop",
+    "name": "Concert HipHop - Dub HipHop - Ragga HipHop",
+    "city": "Laroque-d'Olmes",
+    "region": null,
+    "description": "Concert du mois à l’ancienne gare de Laroque-d’Olmes !\r\nConcert Rurban - 10Vers - La boutique look dub meets - One blood sound",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "lat": 42.960156,
+    "lng": 1.878697,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/434cb39f-58f7-30a8-be2f-18b9755c35ae"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "dica-live-trance-telecom-jearz",
     "name": "Dica Live & Trance Telecom & Jearz",
     "city": "Bourg-lès-Valence",
@@ -1473,6 +1492,196 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "reveillon-du-nouvel-an-au-bikini",
+    "name": "RÉVEILLON DU NOUVEL AN AU BIKINI",
+    "city": "Toulouse",
+    "region": null,
+    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
+    "startDate": "2026-12-31",
+    "endDate": "2026-12-31",
+    "lat": 43.5482529,
+    "lng": 1.48537968,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/1777098d-428f-31ad-817e-c1d04545df92"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-hybrid-techno-happy-new-year-party-obolocal",
+    "name": "CONCERT HYBRID TECHNO HAPPY NEW YEAR PARTY - OBOLOCAL",
+    "city": "Carbonne",
+    "region": null,
+    "description": "Venez célébrer la nouvelle année lors d'une soirée techno placée sous le signe du groove, de l'énergie et du partage, avec les univers électro de M.RoD et de Midilink.",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "lat": 43.2965844,
+    "lng": 1.2090427,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/258f4a1d-4446-34a7-97af-7e8dc562e099"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "retransmission-de-tosca",
+    "name": "RETRANSMISSION DE \"TOSCA\"",
+    "city": "Bagnères-de-Luchon",
+    "region": null,
+    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
+    "startDate": "2027-06-15",
+    "endDate": "2027-06-15",
+    "lat": 42.7890302,
+    "lng": 0.59146312,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/47b9b6f7-148b-31a0-b48f-5fd9b1731e77"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "retransmission-de-l-opera-le-crepuscule-des-dieux",
+    "name": "RETRANSMISSION DE L'OPÉRA \"LE CRÉPUSCULE DES DIEUX\"",
+    "city": "Bagnères-de-Luchon",
+    "region": null,
+    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
+    "startDate": "2027-03-14",
+    "endDate": "2027-03-14",
+    "lat": 42.7890302,
+    "lng": 0.59146312,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/7716fff1-d85e-39a5-b683-4589500d4733"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "retransmission-du-ballet-casse-noisette",
+    "name": "RETRANSMISSION DU BALLET \"CASSE-NOISETTE\"",
+    "city": "Bagnères-de-Luchon",
+    "region": null,
+    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
+    "startDate": "2027-01-26",
+    "endDate": "2027-01-26",
+    "lat": 42.7890302,
+    "lng": 0.59146312,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/88b66c8e-0a0c-33b8-9729-8647d9eec967"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "retransmission-du-ballet-le-lac-des-cygnes",
+    "name": "RETRANSMISSION DU BALLET \"LE LAC DES CYGNES\"",
+    "city": "Bagnères-de-Luchon",
+    "region": null,
+    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
+    "startDate": "2027-06-01",
+    "endDate": "2027-06-01",
+    "lat": 42.7890302,
+    "lng": 0.59146312,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/88cc9544-9385-317e-9b3c-7caa317a524e"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "retransmission-de-alice-au-pays-des-merveilles",
+    "name": "RETRANSMISSION DE \"ALICE AU PAYS DES MERVEILLES\"",
+    "city": "Bagnères-de-Luchon",
+    "region": null,
+    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
+    "startDate": "2027-05-11",
+    "endDate": "2027-05-11",
+    "lat": 42.7890302,
+    "lng": 0.59146312,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/8bbcbe8e-2779-37d2-aa53-699680296ce8"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "retransmission-de-romeo-et-juliette",
+    "name": "RETRANSMISSION DE \"ROMÉO ET JULIETTE\"",
+    "city": "Bagnères-de-Luchon",
+    "region": null,
+    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
+    "startDate": "2027-07-06",
+    "endDate": "2027-07-06",
+    "lat": 42.7890302,
+    "lng": 0.59146312,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/ac315543-c12d-3371-8e29-10639546b8e2"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "cinema-forain-turbo-niglo",
+    "name": "CINÉMA FORAIN • TURBO NIGLO",
+    "city": "Ramonville-Saint-Agne",
+    "region": null,
+    "description": "Concert au Kawa - Power Manouche Electro",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "lat": 43.549121,
+    "lng": 1.477318,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/b5270c98-3ac3-3d93-8307-4452eab55691"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "retransmission-de-l-opera-cosi-fan-tutte",
+    "name": "RETRANSMISSION DE L'OPÉRA \"COSI FAN TUTTE\"",
+    "city": "Bagnères-de-Luchon",
+    "region": null,
+    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
+    "startDate": "2027-04-20",
+    "endDate": "2027-04-20",
+    "lat": 42.7890302,
+    "lng": 0.59146312,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/33/cdec153b-0c73-3602-851b-24ca76240144"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "exposition-photographique-97-26-par-mattieu-lamotte",
     "name": "Exposition photographique \"97/26\" par Mattieu Lamotte",
     "city": "Tarbes",
@@ -2200,6 +2409,25 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
+    "slug": "bra-v-electro-sessions-decembre-dj-set-electro-house-groove",
+    "name": "Bra'V Electro Sessions décembre : DJ set Electro House / Groove",
+    "city": "Ribeauvillé",
+    "region": null,
+    "description": "Une soirée électro placée sous le signe du groove avec Ben Brown, Cam et Aftrpltz aux platines pour des sets House, Techno et Funk !",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-20",
+    "lat": 48.1891234,
+    "lng": 7.3391764,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/5/c805c4d4-da84-393f-a995-096d3845c1a4"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "brewery-dub-session-apero-craft-beer",
     "name": "BREWERY DUB SESSION : APERO CRAFT BEER",
     "city": "Colmar",
@@ -2307,6 +2535,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/58/8d3d2af4-601b-31ae-9d4d-d8a4af282177"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "soul-train",
+    "name": "Soul train",
+    "city": "Marseille 5e Arrondissement",
+    "region": null,
+    "description": "The soirée mensuelle SOUL, FUNK, HIPHOP, DISCO, HOUSE et autres grooveries au Makeda… revient en décembre !",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "lat": 43.293233,
+    "lng": 5.39175,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/58/927ddeb9-aeb9-3336-8618-16f17f94c9f3"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -3271,7 +3518,6 @@
       "Propolys",
       "carrà",
       "Combe",
-      "Heidy Fly",
       "Ottäkam",
       "Somoine",
       "Théo Muller"
