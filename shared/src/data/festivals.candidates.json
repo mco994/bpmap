@@ -494,25 +494,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "rave-lucid-cie-mazelfreten",
-    "name": "Rave Lucid - Cie Mazelfreten",
-    "city": "Lens",
-    "region": null,
-    "description": "La danse électro est la première danse urbaine française. Fondée sur des mouvements atypiques de jeux de bras adaptés au rythme de la musique «électro/house et techno», elle est pratiquée depuis les années 2000 lors des soirées dans certaines boîtes de nuit parisiennes, cette danse s'est rapidement popularisée par bouche-à-oreille grâce à des vidéos postées sur Youtube et notamment lors de la Techno Parade 2007 de Paris.",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
-    "lat": 50.428554,
-    "lng": 2.830739,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/14/422000f6-d540-3805-9a6c-effdb383a39f"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "animations-enfants-magic-momes-fun-house",
     "name": "Animations Enfants - Magic Mômes - Fun House",
     "city": "Neufchâtel-Hardelot",
@@ -1492,158 +1473,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "reveillon-du-nouvel-an-au-bikini",
-    "name": "RÉVEILLON DU NOUVEL AN AU BIKINI",
-    "city": "Toulouse",
-    "region": null,
-    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 43.5482529,
-    "lng": 1.48537968,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/1777098d-428f-31ad-817e-c1d04545df92"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-de-tosca",
-    "name": "RETRANSMISSION DE \"TOSCA\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2027-06-15",
-    "endDate": "2027-06-15",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/47b9b6f7-148b-31a0-b48f-5fd9b1731e77"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-de-l-opera-le-crepuscule-des-dieux",
-    "name": "RETRANSMISSION DE L'OPÉRA \"LE CRÉPUSCULE DES DIEUX\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2027-03-14",
-    "endDate": "2027-03-14",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/7716fff1-d85e-39a5-b683-4589500d4733"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-du-ballet-casse-noisette",
-    "name": "RETRANSMISSION DU BALLET \"CASSE-NOISETTE\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2027-01-26",
-    "endDate": "2027-01-26",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/88b66c8e-0a0c-33b8-9729-8647d9eec967"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-du-ballet-le-lac-des-cygnes",
-    "name": "RETRANSMISSION DU BALLET \"LE LAC DES CYGNES\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2027-06-01",
-    "endDate": "2027-06-01",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/88cc9544-9385-317e-9b3c-7caa317a524e"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-de-alice-au-pays-des-merveilles",
-    "name": "RETRANSMISSION DE \"ALICE AU PAYS DES MERVEILLES\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2027-05-11",
-    "endDate": "2027-05-11",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/8bbcbe8e-2779-37d2-aa53-699680296ce8"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-de-romeo-et-juliette",
-    "name": "RETRANSMISSION DE \"ROMÉO ET JULIETTE\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2027-07-06",
-    "endDate": "2027-07-06",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/ac315543-c12d-3371-8e29-10639546b8e2"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "retransmission-de-l-opera-cosi-fan-tutte",
-    "name": "RETRANSMISSION DE L'OPÉRA \"COSI FAN TUTTE\"",
-    "city": "Bagnères-de-Luchon",
-    "region": null,
-    "description": "Venez assister à la retransmission en direct du Royal Opera House. Prolongez le plaisir à l’entracte : une coupe de vin pétillant et quelques douceurs vous seront offertes par Bio des Lys.",
-    "startDate": "2027-04-20",
-    "endDate": "2027-04-20",
-    "lat": 42.7890302,
-    "lng": 0.59146312,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/cdec153b-0c73-3602-851b-24ca76240144"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "exposition-photographique-97-26-par-mattieu-lamotte",
     "name": "Exposition photographique \"97/26\" par Mattieu Lamotte",
     "city": "Tarbes",
@@ -1943,25 +1772,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/45/382cd7fb-8935-3c8d-968e-4fb31772de0b"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "boom-speciale-foyers-de-vie",
-    "name": "BOOM - SPÉCIALE FOYERS DE VIE",
-    "city": "Langogne",
-    "region": null,
-    "description": "Décembre s'annonce festif aux Délices de la Tour. \nBoom spéciale foyers de vie du secteur,  après-midi festive au programme :\nMusique des années 80 à aujourd'hui, piste de danse et ambiance disco, petite surprise de noël.\nFormule goûter (sodas, bonbons à volonté, 1 crêpe).\nSur réservation uniquement jusqu'au 10/12, places limitées.",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
-    "lat": 44.7267993,
-    "lng": 3.854752,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/45/5eaf5d1d-e415-3b54-8e80-453374ee4980"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2811,6 +2621,25 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
+    "slug": "nklz-at-timber-bar",
+    "name": "NKLZ AT TIMBER bar",
+    "city": "Muzillac",
+    "region": "Bretagne",
+    "description": "🔥 TECHNO NIGHT AU TIMBER BAR 🔥 Préparez-vous à faire trembler le Timber Bar ! 🖤 Une soirée placée sous le signe de la techno, de la hard techno et Schranz avec NKLZ aux platines pour un DJ set…",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-19",
+    "lat": 47.55298,
+    "lng": -2.482145,
+    "officialUrl": "https://openagenda.com/shotgun/events/nklz-at-timber-bar",
+    "sources": [
+      "https://openagenda.com/shotgun/events/nklz-at-timber-bar"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
     "slug": "raw-tech-x-antx-cervoiserie-dinan",
     "name": "RAW TECH x ANTX . CERVOISERIE DINAN",
     "city": "Quévert",
@@ -3218,6 +3047,8 @@
     "officialUrl": "https://ra.co/events/2563046",
     "lineup": [
       "angelboy",
+      "François X",
+      "Elise Massoni",
       "Jelena",
       "Katatonic Silentio",
       "Maemm",
@@ -3553,6 +3384,25 @@
     "_reason": "soirée : hors périmètre"
   },
   {
+    "slug": "rooftop-christmas-party",
+    "name": "Rooftop Christmas Party",
+    "city": "Paris",
+    "address": "Bonnie Club, 17 Bd Morland, 75004 Paris",
+    "region": null,
+    "startDate": "2026-12-17",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2609196",
+    "lineup": [],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2609196"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "t7-yasmin-regisford-invites-len-faki-laure-croft-vel",
     "name": "T7: Yasmin Regisford Invites Len Faki, Laure Croft, Vel",
     "city": "Paris",
@@ -3636,6 +3486,25 @@
     "isFestival": false,
     "sources": [
       "https://ra.co/events/2521013"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "saturday-night-rooftop-party",
+    "name": "Saturday Night Rooftop Party",
+    "city": "Paris",
+    "address": "Skybar Paris Rooftop, 19 Rue du Commandant René Mouchotte",
+    "region": null,
+    "startDate": "2026-12-19",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2609210",
+    "lineup": [],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2609210"
     ],
     "status": "announced",
     "needsReview": true,
@@ -3765,6 +3634,35 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "ma-soeur-j-ai-rate-les-douze-bisous-de-minuit",
+    "name": "Ma Soeur, J'ai Raté Les Douze Bisous De Minuit !",
+    "city": "Paris",
+    "address": "à la Folie Paris, 26 Avenue Corentin Cariou, 75019 Paris",
+    "region": null,
+    "startDate": "2026-12-31",
+    "endDate": "2027-01-01",
+    "officialUrl": "https://ra.co/events/2610241",
+    "lineup": [
+      "Aubry",
+      "Akey",
+      "Diane",
+      "Want One ?",
+      "angel flesh",
+      "Ixpé",
+      "A-440",
+      "Paulina",
+      "Mars O10C"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2610241"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
     "slug": "virage-winter-rave-x-galop-galop",
     "name": "Virage Winter Rave x Galop Galop",
     "city": "Paris",
@@ -3868,35 +3766,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "useless-seconds-at-magasins-generaux",
-    "name": "useless seconds at Magasins Généraux",
-    "city": "Pantin",
-    "address": "Magasins Généraux, 1 Rue de l'Ancien Canal, 93500 Pantin",
-    "region": null,
-    "startDate": "2027-01-23",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2547262",
-    "lineup": [
-      "Carrier",
-      "Forest Drive West",
-      "DJ Fart in the Club",
-      "Forest",
-      "basic chanel",
-      "Konduku",
-      "OLGA B.",
-      "Souzo",
-      "Vladimir Ivkovic"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2547262"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "jingle-rave-moontrip-x-interference",

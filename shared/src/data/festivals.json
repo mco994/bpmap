@@ -625,62 +625,6 @@
     ]
   },
   {
-    "id": "positive-education",
-    "slug": "positive-education",
-    "name": "Positive Education Festival",
-    "description": "Festival pointu à Saint-Étienne (Le Clapier, Parc Expo) : exploration sonore entre deep, bass music, house, trance et techno, dans un esprit de découverte et d'inclusivité.",
-    "startDate": "2026-11-12",
-    "endDate": "2026-11-15",
-    "lat": 45.43019,
-    "lng": 4.37005,
-    "city": "Saint-Étienne",
-    "region": "Auvergne-Rhône-Alpes",
-    "organizer": "Positive Education",
-    "capacity": null,
-    "genres": [
-      "techno",
-      "house",
-      "ambient",
-      "electro",
-      "minimal"
-    ],
-    "priceDay": null,
-    "priceFull": null,
-    "currency": "EUR",
-    "ticketUrl": null,
-    "officialUrl": "https://www.positiveeducation.fr/",
-    "status": "confirmed",
-    "lineup": [
-      "Overmono",
-      "Goldie",
-      "I Hate Models",
-      "Dax J",
-      "Anetha",
-      "Oklou",
-      "Hudson Mohawke",
-      "Nikki Nair",
-      "The Bug",
-      "Flowdan",
-      "DJ Gigola",
-      "Planetary Assault Systems",
-      "Eris Drew",
-      "Octo Octa",
-      "Objekt",
-      "Mama Snake",
-      "Nastia",
-      "Aïsha Devi",
-      "Simo Cell",
-      "Quelza",
-      "LB aka Labat",
-      "Bitter Babe",
-      "HiTech",
-      "Lala &ce"
-    ],
-    "sources": [
-      "https://www.positiveeducation.fr/"
-    ]
-  },
-  {
     "id": "dreamachine-festival",
     "slug": "dreamachine-festival",
     "name": "Dreamachine Festival",
@@ -1211,6 +1155,33 @@
     ],
     "sources": [
       "https://ra.co/events/2481537"
+    ]
+  },
+  {
+    "id": "festival-parallele-2027",
+    "slug": "festival-parallele-2027",
+    "name": "Festival Parallèle 2027",
+    "description": "",
+    "startDate": "2027-01-30",
+    "endDate": null,
+    "lat": 43.30959,
+    "lng": 5.39037,
+    "city": "MARSEILLE",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2610009",
+    "status": "announced",
+    "eventType": "festival",
+    "sources": [
+      "https://ra.co/events/2610009"
     ]
   },
   {
