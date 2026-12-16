@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-16:festival-parallele-2027:added",
+    "festivalId": "festival-parallele-2027",
+    "festivalSlug": "festival-parallele-2027",
+    "festivalName": "Festival Parallèle 2027",
+    "type": "added",
+    "date": "2026-12-16",
+    "summary": "Ajouté à MARSEILLE — Dates à confirmer."
+  },
+  {
+    "id": "2026-12-16:positive-education:removed",
+    "festivalId": "positive-education",
+    "festivalSlug": "positive-education",
+    "festivalName": "Positive Education Festival",
+    "type": "removed",
+    "date": "2026-12-16",
+    "summary": "Retiré de la liste."
+  },
+  {
     "id": "2026-12-11:13-festival-ambient-de-paris:added",
     "festivalId": "13-festival-ambient-de-paris",
     "festivalSlug": "13-festival-ambient-de-paris",
