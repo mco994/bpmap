@@ -513,6 +513,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "complet-danse-prelude-saison-romans-scenes-26-27",
+    "name": "COMPLET / Danse : Prélude - Saison Romans Scènes 26-27",
+    "city": "Romans-sur-Isère",
+    "region": null,
+    "description": "Dans le cadre de Danse au Fil d'avril !\r\n\r\nKader Attou I Cie Accrorap\r\nPièce chorégraphique pour 9 danseur.seuses\r\n\r\nAprès Danser Casa, Kader Attou revient aux Cordeliers avec Prélude : une rencontre entre la musique électro et l'énergie brute de 9 danseurs.",
+    "startDate": "2027-04-30",
+    "endDate": "2027-04-30",
+    "lat": 45.044276,
+    "lng": 5.053122,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/fd4c7365-b832-3993-b955-f1cf7f9ff259"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "animations-enfants-magic-momes-fun-house",
     "name": "Animations Enfants - Magic Mômes - Fun House",
     "city": "Neufchâtel-Hardelot",
@@ -601,6 +620,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/15/bbe6cdf6-6ceb-3abd-b4e6-0d17cb099e48"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-avec-lescop-et-angine",
+    "name": "Concert avec Lescop et Angine",
+    "city": "Saubrigues",
+    "region": null,
+    "description": "Un rendez-vous techno pop cold wave et pop alternative à ne pas manquer !",
+    "startDate": "2027-05-15",
+    "endDate": "2027-05-15",
+    "lat": 43.6107435,
+    "lng": -1.3147105,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/144bf406-bcad-3e71-b233-b3769614c5ab"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -699,6 +737,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/23/7a3189e3-3f90-39e4-b3ca-d68648f7a645"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-avec-david-walters-et-frikun",
+    "name": "Concert avec David Walters et Frikun",
+    "city": "Saubrigues",
+    "region": null,
+    "description": "Un rendez-vous électro folk à ne pas manquer !",
+    "startDate": "2027-03-19",
+    "endDate": "2027-03-19",
+    "lat": 43.6107435,
+    "lng": -1.3147105,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/7b1941ca-e18e-37bc-87db-334ab53c4ffd"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -920,6 +977,44 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "les-freres-jacquard-au-theatre-monsigny",
+    "name": "Les freres jacquard au théâtre monsigny",
+    "city": "Boulogne-sur-Mer",
+    "region": null,
+    "description": "Apéro-spectacle // Humour musical > Spectacle hors les murs = au Théâtre Monsigny\nDe 19h00 à 20h30\n\nComme chaque année, le Carré Sam s'exporte au Théâtre Monsigny pour l'apéro-spectacle de Février.\n———————–\nAprès S.M.E.T et Mike et Riké, cette année, ce sont les Frères Jacquard qui s'y collent !\nAh les Frères Jacquard… Un poil ringard, à la fois chansonniers, humoristes, saltimbanques, ils sont un peu les Frères Jacques nouvelle génération.\nLeur répertoire est aussi vaste que leur humour, allant du rock au disco en passant par le slow, le funk…\nIls reprennent, détournent et mélangent des chansons de tous styles dans un spectacle d’humour musical façon « rois de la bamboche ».\nAvec leur look improbable, leurs chorégraphies tout aussi improbables, leur talent indéniable, ils vont vous faire taper des pieds, frapper dans les mains, remuer le popotin.\nParce que s’il y a une chose qu’ils savent vraiment bien faire, c’est mettre l’ambiance. Rien ne les arrête. Ils sont totalement dingues !\n\nInformations :\nTout public, A partir de 6 ans\nAccueil handicap moteur\nAssis Numéroté\nTarifs : 6/5€ - Apéritif offert à l'issue \n\nRéservations: \nEn vente en ligne + à la Boutique Billetterie du Théâtre Monsigny – Tel : 03.21.87.37.15 – Du ma. au ven. 14h/18h et le sam. 10h/13h et 14h/18h.",
+    "startDate": "2027-02-04",
+    "endDate": "2027-02-04",
+    "lat": 50.7247404,
+    "lng": 1.6057226,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/39906a3a-4cf7-34b1-a484-89d94eb82344"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "touquet-music-beach-festival",
+    "name": "Touquet music beach festival",
+    "city": "Le Touquet-Paris-Plage",
+    "region": null,
+    "description": "Du vendredi 27 août au dimanche 29 août 2027\n\n10 ans de musique, de soleil et d'émotions… et une première historique : le TMB passe à trois jours ! Les 27, 28 & 29 août 2027, l'Orangerie de la Baie se transformera en terrain de jeu géant pour célébrer notre dixième anniversaire.\n\nLe grand retour de Martin Garrix, le très attendu Paul Kalkbrenner (que vous avez été si nombreux.ses à réclamer), et une légende de l'électro comme Tiësto : on ne pouvait pas rêver mieux pour souffler nos 10 bougies.\n\nCoucher de soleil sur la baie, basses qui résonnent et nuits qui s'étirent : prépare-toi à vivre l'édition la plus folle de notre histoire.\n\nVibrer. Danser. Rêver.\n\nRendez-vous fin août pour une célébration hors du commun !\n\nInfos & réservation sur touquetmusicbeach.com.",
+    "startDate": "2027-08-27",
+    "endDate": "2027-08-29",
+    "lat": 50.530989,
+    "lng": 1.603412,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/42533ae0-dc2a-3c49-b4c0-f3873153e590"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "doublon (déjà en base)"
+  },
+  {
     "slug": "soiree-bass-impakt-a-la-manufacture",
     "name": "Soirée Bass Impakt à La Manufacture",
     "city": "Saint-Quentin",
@@ -958,25 +1053,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "nocturnes-1000-morceaux",
-    "name": "Nocturnes « 1000 Morceaux »",
-    "city": "Villeneuve-d'Ascq",
-    "region": null,
-    "description": "\"1000 Morceaux\" est le nouveau rendez-vous nocturne du LaM.  \n  \nPensé comme un format vivant et participatif entièrement gratuit, de 19h à 23h, \"1000 Morceaux\" invite à découvrir le LaM autrement. \n\nChaque soirée compose un nouvel assemblage : une scène ouverte, une performance contemporaine et un DJ set se succèdent pour faire du musée un lieu d’expériences, de rencontres et de création, en résonance avec sa collection.  \nUn format artistique et festif qui mêle participation du public, découverte des collections autrement et moment convivial, avec bar et petite restauration sur place. Les trois premières éditions sont organisées en partenariat avec l’Aéronef, qui en assure la programmation musicale.\n\n**Programmation** \n\n**02.12.26**\n\n*   Scène ouverte par les étudiant.es du **Centre de Formation des Musiciens Intervenants de l'Université de Lille**, avec des créations collectives inédites en dialogue avec les œuvres (19h10, 20h et 21h10)\n*   Performances _Flags Parade_ et _100 looks_ de **Darius Dolatyari-Doladoust**, conçue lors de sa résidence au LaM et mêlant arts visuels, textile et chorégraphie (19h30 et 20h20)\n*   Set de la DJ et productrice iranienne **Nesa Azadikhah**, entre house, techno et trance (21h45)\n\nDes visites \"flash\" du musée sont proposées entre 19h15 et 21h30\n\nFood & drinks sont proposés par _Pigments Café_\n\n_En partenariat avec L'Aéronef_  \n \n\n**03.02.27** \n\n*   Scène ouverte par le collectif de danse hip-hop lillois **La Bâtisse** \n*   Performances de :\n    *   **Nogass**, duo de danse contemporaine,\n    *   **Rojej** mêlant danse et gestuelle martiale,\n    *   **Kanti** qui transforme la danse hip-hop en acte pictural,\n    *   **Vogue in Lille** \n    *   **Sacha Bandidas**\n*   DJ set de **DJ T-Sia**\n\n_En partenariat avec le Flow, Centre Eurorégional des Cultures Urbaines de Lille dans le cadre du festival Hip Open Dance et de l'exposition \"Signatures\"._  \n \n\nLes étudiant.es du master Management des Institutions Culturelles de Sciences Po Lille investissent les salles du musée pour faire découvrir aux visiteurs une sélection d'œuvres de la collection.  \n\nPhoto : F.Iovino",
-    "startDate": "2026-12-02",
-    "endDate": "2027-06-02",
-    "lat": 50.637583,
-    "lng": 3.148595,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/28/4bd520d3-5f3f-3d06-9e91-2154909a1df7"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "nocturne-1000-morceaux",
     "name": "Nocturne « 1000 Morceaux »",
     "city": "Villeneuve-d'Ascq",
@@ -994,6 +1070,27 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "fetez-noel-lors-du-jingle-bal-de-l-embarcadere",
+    "name": "Fêtez noël lors du jingle bal de l’embarcadère !",
+    "city": "Boulogne-sur-Mer",
+    "region": null,
+    "description": "Venez fêter Noël et la fin d’année en musique à l’Embarcadère ! Après le succès rencontré l’année dernière, le Jingle bal est de retour !\nA partir de 20H.\nCélébrez les vacances dans la joie et la bonne humeur avec un karaoké qui proposera aux artistes en herbe de monter sur scène pour pousser la chansonnette entouré de vrais musiciens. Il sera suivi du Fonky Bal avec musiciens et danseurs qui interprèteront les plus grands titres disco et funk pour ambiancer le public.",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "lat": 50.725319,
+    "lng": 1.597362,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/56ab0ade-83a0-3a77-a337-ad85202e096a",
+      "https://data.datatourisme.fr/28/7412e5c0-26f0-3b60-a40b-8d2ff4769bf8"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "isFestival": false,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "mentissa",
@@ -1072,6 +1169,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "l-embarcadere-concert-helikopter-licht-cie-preljocaj",
+    "name": "L'embarcadère concert : helikopter + licht - cie preljocaj",
+    "city": "Boulogne-sur-Mer",
+    "region": null,
+    "description": "Dans un diptyque électrisant, le chorégraphe à la tête du Pavillon Noir à Aix-en-Provence orchestre une rencontre saisissante entre une pièce créée en 2001 sur le vertige sonore de Stockhausen, et une nouvelle création portée par la partition techno du DJ Laurent Garnier",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-03",
+    "lat": 50.724952,
+    "lng": 1.597877,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/9bb51086-0dfc-3cb4-a7e3-f6388c280bc8"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "winter-groove-l-ultrabal",
     "name": "Winter Groove - L’Ultrabal",
     "city": "Abbeville",
@@ -1089,6 +1205,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "la-bringue-fanfare-electro-carre-sam",
+    "name": "La bringue / fanfare electro - carré sam",
+    "city": "Boulogne-sur-Mer",
+    "region": null,
+    "description": "Boum pour petits et grands – Clôture de la Saison 26/27 – En partenariat avec le Nautilus\nDe 18h30 à 20h00\n\n————————\nC’est avec une boum en mode fanfare électro pour petits et grands que s’achèvera la saison 26/27 du Carré Sam.\nLa Bringue est une fanfare de 7 musiciens qui s’approprie les grands titres de la musique électronique en les réinterprétant avec des instruments acoustiques.\nLe groupe se compose d’un violon, d’un accordéon, d’une trompette, d’un soubassophone, d’un trombone et de deux percussionnistes et, avec tout ça, reprend les tubes électros de la French Touch de Cerrone à The Blaze, en passant par Woodkid, Stardust, Alan Braxe , Mr Oizo, Birdy Nam Nam et bien d’autres.\nL’esprit fanfare mêlé à la musique de club, c’est ça la Bringue, c’est hyper festif et ça fait danser les foules !\n—————————–\n\nInformations :\nTout public\n\nInformations :\nTout public, à partir de 4 ans\nLes enfants doivent être accompagnés d'un adulte\nDebout\nGratuit - Boissons / grignotage offerts – Réservation conseillée à partir de début mai – En ligne + à la Boutique Billetterie du Théâtre Monsigny – Tel : 03.21.87.37.15 – Du ma. au ven. 14h/18h et le sam. 10h/13h et 14h/18h.\n\nRéservations :\nRéservations conseillées - à partir de début mai – En ligne + à la Boutique Billetterie du Théâtre Monsigny – Tel : 03.21.87.37.15 – Du ma. au ven. 14h/18h et le sam. 10h/13h et 14h/18h.",
+    "startDate": "2027-06-09",
+    "endDate": "2028-06-09",
+    "lat": 50.7352437,
+    "lng": 1.602966,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/c5be0548-4231-30c8-8bbc-689ee152acc0"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "tournee-d-ete-summer-break",
@@ -1146,6 +1281,63 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "genre électro non confirmé"
+  },
+  {
+    "slug": "l-electro-de-quat-sous",
+    "name": "L'Électro de Quat'sous",
+    "city": "Calais",
+    "region": null,
+    "description": "Version modernisée de L'Opéra de Quat'sous de Brecht et Weill. Un électropéra qui conserve le texte original avec une musique réarrangée. Cie Les Anonymes TP.",
+    "startDate": "2027-03-09",
+    "endDate": "2027-03-09",
+    "lat": 50.9472763,
+    "lng": 1.8530629,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/dbe3a47a-1d91-3862-ac1a-c785c7efda9e"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "homo-deus-cie-une-poignee-d-images",
+    "name": "Homo Deus – Cie Une Poignée d'Images",
+    "city": "Calais",
+    "region": null,
+    "description": "Spectacle de marionnettes à partir de 12 ans. Dans un futur dominé par l'IA, corps et mémoires vacillent. Mêlant marionnettes, vidéo et univers électro-rap. Durée : 60 min.",
+    "startDate": "2027-02-03",
+    "endDate": "2027-02-03",
+    "lat": 50.9472763,
+    "lng": 1.8530629,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/dcbf351d-741e-3cad-89aa-749108e92896"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "boulevard-des-airs",
+    "name": "Boulevard des airs",
+    "city": "Le Touquet-Paris-Plage",
+    "region": null,
+    "description": "Samedi 13 mars 2027 à 20h30\n\nÀ 20h30 - Palais des Congrès – Salle Ravel\n\nBoulevard des Airs (BDA) est un groupe de musique français aux sonorités éclectiques mêlant pop, électro, chanson, musiques du monde… Les divers albums, tous autoproduits, rencontrent un succès notoire, portés par des collaborations et des titres phares tels qu’  « Emmène-moi », «  Je me dis que toi aussi », « Bruxelles », « Demain de bon matin » ou encore « Allez reste » en duo avec Vianney. \n\nDeux fois consécutivement nommés aux Victoires de la musique pour leur album « Je me dis que toi aussi » (2019 et 2020), le groupe a terminé sa dernière tournée en passant par les Zéniths et les scènes des plus grands festivals français, parfaits témoins de son amour pour le live et le partage avec le public. \n\nBDA écrit et compose toutes ses chansons et signe également des titres pour et avec de nombreux artistes : « C’est pas si facile » avec Carbonne « Allez reste » avec Vianney « A côté de toi » pour le single des Enfoirés « Et toi » pour Claudio Capéo « Tous les deux » pour Patrick Bruel « Viens » pour Yannick Noah « Demain de bon matin » avec Zaz.\n\nÀ partir de 39 €",
+    "startDate": "2027-03-13",
+    "endDate": "2027-03-13",
+    "lat": 50.518643,
+    "lng": 1.593159,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/df78ddb1-79ec-3589-9702-14c5581f9b4c"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "concert-oasis-boom",
@@ -1739,6 +1931,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "winter-is-clubbing-techno-moonboots",
+    "name": "Winter is Clubbing : Techno Moonboots",
+    "city": "Campan",
+    "region": null,
+    "description": "Rendez-vous dans la forêt de la Baleine Blanche à votre retour des pistes pour vous détendre, danser, écouter de la musique, boire du vin chaud mais aussi manger du kebab maison. Un after ski comme ça, ça ne se refuse pas !",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-29",
+    "lat": 42.9999297,
+    "lng": 0.1682271,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/36/c6edafad-617e-32cc-9fc8-e6749c364f1e"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
     "slug": "luz-winter-fest",
     "name": "Luz Winter Fest",
     "city": "Luz-Saint-Sauveur",
@@ -1832,6 +2043,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "soiree-disco-electro-vincho",
+    "name": "Soirée disco-électro-vincho !",
+    "city": "Tréguier",
+    "region": null,
+    "description": "",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-23",
+    "lat": 48.78708,
+    "lng": -3.22667,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/38/c52416e8-a723-3c62-b3a6-ef7c7df884cb"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "nuit-electro-du-mezo-yuksek",
@@ -2447,25 +2677,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "garosnow",
-    "name": "GAROSNOW",
-    "city": "Les Angles",
-    "region": null,
-    "description": "Music, ride & cool attitude!\nGarosnow a 15 ans, et pour son anniversaire les équipes de Garorock vont mettre le paquet ! Des têtes d’affi che de la scène électro, des talents prometteurs prêts à tout retourner, et la montagne comme dance floor. Ride ...",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-10",
-    "lat": 42.576651,
-    "lng": 2.07115707,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/56/22541633-7aa0-3a3b-82f6-75db0b08150c"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "hofesh-schechter",
     "name": "HOFESH SCHECHTER",
     "city": "Perpignan",
@@ -2694,6 +2905,26 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
+    "slug": "l-entourloop-sound-system-sinai-soundsystem-omega-nebula",
+    "name": "L'ENTOURLOOP SOUND SYSTEM + SINAI SOUNDSYSTEM + OMEGA NEBULA",
+    "city": "VILLEURBANNE",
+    "region": "Auvergne-Rhône-Alpes",
+    "description": "L'ENTOURLOOP SOUNDSYSTEM feat EEASAH & BLABBERMOUF FR - Dub Né à Saint-Étienne en 2013, L'Entourloop s'est imposée comme l'un des projets les plus originaux et fédérateurs de la scène indépendante…",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-20",
+    "lat": 45.756661,
+    "lng": 4.914617,
+    "officialUrl": "https://openagenda.com/seeticket/events/lentourloop-sound-system-sinai-soundsystem-omega-nebula",
+    "sources": [
+      "https://openagenda.com/seeticket/events/lentourloop-sound-system-sinai-soundsystem-omega-nebula"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "isFestival": false,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "disconnect-festival-val-thorens-9-to-14-january",
     "name": "DISCONNECT FESTIVAL - VAL THORENS - 9 TO 14 JANUARY",
     "city": "Les Belleville",
@@ -2725,6 +2956,46 @@
     "officialUrl": "https://openagenda.com/shotgun/events/club-in-europe-2027-festival",
     "sources": [
       "https://openagenda.com/shotgun/events/club-in-europe-2027-festival"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
+  },
+  {
+    "slug": "memento",
+    "name": "Memento",
+    "city": "MEUDON",
+    "region": "Île-de-France",
+    "description": ".Après Rave Lucid qui les a projetés sur le devant de la scène comme une compagnie électro, Brandon Masele et Laura Defretin souhaitent réaffirmer leur identité de compagnie mêlant leurs deux styles…",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "lat": 48.813909,
+    "lng": 2.236007,
+    "officialUrl": "https://openagenda.com/fnac-spectacles/events/memento-7977614",
+    "sources": [
+      "https://openagenda.com/fnac-spectacles/events/memento-7977614",
+      "https://openagenda.com/fnac-spectacles/events/memento-9363255"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "isFestival": false,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "festival-club-in-europe",
+    "name": "Festival Club in Europe",
+    "city": "STRASBOURG",
+    "region": "Grand Est",
+    "description": "Présenté par la Compagnie Watt. FESTIVAL : Club in Europe, c’est le premier rendez-vous européen annuel qui met la culture house à l’honneur. Rejoins-nous pour la 6eme édition !",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-31",
+    "lat": 48.575395,
+    "lng": 7.787431,
+    "officialUrl": "https://openagenda.com/fnac-spectacles/events/festival-club-in-europe",
+    "sources": [
+      "https://openagenda.com/fnac-spectacles/events/festival-club-in-europe"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2764,6 +3035,26 @@
     "officialUrl": "https://openagenda.com/shotgun/events/dystopia-2027-rennes",
     "sources": [
       "https://openagenda.com/shotgun/events/dystopia-2027-rennes"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "isFestival": false,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "onde-de-choc-5",
+    "name": "Onde de Choc 5",
+    "city": "ALENÇON",
+    "region": "Normandie",
+    "description": "Présenté par La Luciole en accord avec Hole Right, Ladacore et BariKadeHouse / UK garage / Acid / Techno / Jungle / Hard bounceLe grand rendez-vous électronique de La Luciole fête sa 5e édition !",
+    "startDate": "2027-02-19",
+    "endDate": "2027-02-20",
+    "lat": 48.432289,
+    "lng": 0.067244,
+    "officialUrl": "https://openagenda.com/fnac-spectacles/events/onde-de-choc-5",
+    "sources": [
+      "https://openagenda.com/fnac-spectacles/events/onde-de-choc-5"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2860,6 +3151,27 @@
     "officialUrl": "https://openagenda.com/shotgun/events/izon-summer-festival-3",
     "sources": [
       "https://openagenda.com/shotgun/events/izon-summer-festival-3"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "isFestival": false,
+    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
+  },
+  {
+    "slug": "festival-terres-du-son",
+    "name": "Festival Terres du Son",
+    "city": "MONTS",
+    "region": "Centre-Val de Loire",
+    "description": "Terres du Son est un festival éthique et engagé, mêlant musique (pop, hip-hop, électro…), écologie et solidarité.",
+    "startDate": "2027-07-09",
+    "endDate": "2027-07-11",
+    "lat": 47.295774,
+    "lng": 0.681102,
+    "officialUrl": "https://openagenda.com/fnac-spectacles/events/festival-terres-du-son-617716",
+    "sources": [
+      "https://openagenda.com/fnac-spectacles/events/festival-terres-du-son-617716",
+      "https://openagenda.com/fnac-spectacles/events/festival-terres-du-son-9165222"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -3001,6 +3313,25 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "jersey",
+    "name": "JERSEY",
+    "city": "Strasbourg",
+    "region": "Grand Est",
+    "description": "Electro House Rave Rock Ouverture des portes: 19h30 / début 1ère partie: 20h00",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "lat": 48.576031,
+    "lng": 7.729874,
+    "officialUrl": "https://openagenda.com/seeticket/events/jersey-5670588",
+    "sources": [
+      "https://openagenda.com/seeticket/events/jersey-5670588"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "fightclub-invite-vortek-s",
     "name": "FIGHTCLUB INVITE : VORTEK'S",
     "city": "Brest",
@@ -3056,6 +3387,44 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "element-we-rave-together-electronic-nation",
+    "name": "Element - We Rave Together, Electronic Nation",
+    "city": "MARSEILLE",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "description": "Présenté par Rafale L-3-030304",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-06",
+    "lat": 43.272859,
+    "lng": 5.391381,
+    "officialUrl": "https://openagenda.com/fnac-spectacles/events/element-we-rave-together-electronic-nation",
+    "sources": [
+      "https://openagenda.com/fnac-spectacles/events/element-we-rave-together-electronic-nation"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "rave-lucid-cie-mazelfreten",
+    "name": "Rave Lucid - CIE Mazelfreten",
+    "city": "CARQUEFOU",
+    "region": "Pays de la Loire",
+    "description": "Révélée à la cérémonie d’ouverture des Jeux Olympiques de Paris, la compagnie Mazelfreten électrise la scène avec ce spectacle de danse électro suivi d’un DJ set fédérateur.",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-06",
+    "lat": 47.299829,
+    "lng": -1.500781,
+    "officialUrl": "https://openagenda.com/fnac-spectacles/events/rave-lucid-cie-mazelfreten",
+    "sources": [
+      "https://openagenda.com/fnac-spectacles/events/rave-lucid-cie-mazelfreten"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "illusion-rave-orleans-restricted-eczodia-vortek-s-creeds",
@@ -3132,6 +3501,44 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "thea",
+    "name": "THÉA",
+    "city": "Strasbourg",
+    "region": "Grand Est",
+    "description": "Hyperpop Emo-core Rave-punk électrorock",
+    "startDate": "2027-03-25",
+    "endDate": "2027-03-25",
+    "lat": 48.576031,
+    "lng": 7.729874,
+    "officialUrl": "https://openagenda.com/seeticket/events/thea-8659456",
+    "sources": [
+      "https://openagenda.com/seeticket/events/thea-8659456"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "l-ultrabal",
+    "name": "L'Ultrabal",
+    "city": "EAUBONNE",
+    "region": "Île-de-France",
+    "description": "Entre fiestas des bienheureux et rave des enragés, la troupe de L’Ultrabal revisite le bal, entre chanson et dub, séga et hip-hop, musette et électro.",
+    "startDate": "2027-05-21",
+    "endDate": "2027-05-21",
+    "lat": 48.992689,
+    "lng": 2.277944,
+    "officialUrl": "https://openagenda.com/fnac-spectacles/events/lultrabal-8675329",
+    "sources": [
+      "https://openagenda.com/fnac-spectacles/events/lultrabal-8675329"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "illusion-rave-rennes",
@@ -4089,8 +4496,7 @@
       "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
       "https://dice.fm/event/6b16c9017d5b1a0001a25785",
       "https://dice.fm/event/6b16ca8745e8810001e936e7",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25786",
-      "https://dice.fm/event/6b16ca875b0b0e00014c725e"
+      "https://dice.fm/event/6b16c9017d5b1a0001a25786"
     ],
     "status": "announced",
     "needsReview": true,
@@ -4136,6 +4542,28 @@
     "genreVerified": true,
     "sources": [
       "https://dice.fm/event/6b2009554a50510001f81967"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "la-grande-fete-du-bingo-disco-unt-tout-doit-disparaitre",
+    "name": "LA GRANDE FÊTE DU BINGO DISCO(UNT) : tout doit disparaitre",
+    "city": "Paris",
+    "region": "Île-de-France",
+    "description": "",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-20",
+    "lat": null,
+    "lng": null,
+    "officialUrl": "https://dice.fm/event/6afdd0360c31f70001f7a822",
+    "lineup": [],
+    "source": "dice",
+    "eventType": null,
+    "genreVerified": true,
+    "sources": [
+      "https://dice.fm/event/6afdd0360c31f70001f7a822"
     ],
     "status": "announced",
     "needsReview": true,
