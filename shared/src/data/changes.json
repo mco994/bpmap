@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-18:basses-frequences-festival-2027-unite-22:added",
+    "festivalId": "basses-frequences-festival-2027-unite-22",
+    "festivalSlug": "basses-frequences-festival-2027-unite-22",
+    "festivalName": "Basses Fréquences Festival 2027 · Unité.22",
+    "type": "added",
+    "date": "2026-12-18",
+    "summary": "Ajouté à Marseille — Dates à confirmer."
+  },
+  {
+    "id": "2026-12-18:basses-frequences-festival-2027-stadium-de-vitrolles:added",
+    "festivalId": "basses-frequences-festival-2027-stadium-de-vitrolles",
+    "festivalSlug": "basses-frequences-festival-2027-stadium-de-vitrolles",
+    "festivalName": "Basses Fréquences Festival 2027 · Stadium de Vitrolles",
+    "type": "added",
+    "date": "2026-12-18",
+    "summary": "Ajouté à Vitrolles — Dates à confirmer."
+  },
+  {
+    "id": "2026-12-18:eyeland-festival-tarn:added",
+    "festivalId": "eyeland-festival-tarn",
+    "festivalSlug": "eyeland-festival-tarn",
+    "festivalName": "Eyeland Festival_Tarn",
+    "type": "added",
+    "date": "2026-12-18",
+    "summary": "Ajouté à Albi — 18 – 21 juin 2027."
+  },
+  {
     "id": "2026-12-16:festival-parallele-2027:added",
     "festivalId": "festival-parallele-2027",
     "festivalSlug": "festival-parallele-2027",

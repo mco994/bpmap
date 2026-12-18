@@ -19,6 +19,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "concert-tom-chaize",
+    "name": "Concert Tom Chaize",
+    "city": "Senones",
+    "region": null,
+    "description": "Les concerts reprennent en 2027 !\nAvec Tom Chaize en quartet et son électro-jazz pour notre première date.\nEn vous souhaitant une excellente soirée !",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "lat": 48.396151,
+    "lng": 6.98251,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/0f34d9aa-6f57-3df2-b4f7-32ce9cd5eb13"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "soiree-hard-techno-road-to-eskape",
     "name": "Soirée hard techno - Road to Eskape",
     "city": "Bar-le-Duc",
@@ -164,44 +183,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/10/7be8f1c5-33ea-38cd-b108-c95f06cc1a2b"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "cabaret-madame-ose-bashung",
-    "name": "Cabaret : Madame Ose Bashung",
-    "city": "Forbach",
-    "region": null,
-    "description": "Osez Alain en paillettes et sequins\nQuand les icônes de la nuit parisienne Corrine, Patachtouille et Brenda Mour – des créatures flamboyantes bardées de cuir et juchées sur talons aiguilles – revisitent le répertoire d’Alain Bashung, cela donne un excellent cabaret électro-rock fantasque et poétique. Accompagnés par six musiciennes et musiciens hors pair, les artistes nous embarquent dans un voyage initiatique qui nous balade du rire aux larmes, entre succès populaires et morceaux plus confidentiels du chanteur et poète. Sous les strass et les paillettes, sous les costumes faits de\nboas en plumes et sous les palettes de fards à paupières – non sans oublier le perfecto iconique du rockeur, soudain, la poésie des textes d’Alain Bashung prend une teinte queer jusqu’alors imperceptible. Dans ce numéro survolté, c’est alors toute l’épaisseur des émotions qui s’invite volontiers. Une soirée incontournable où l’heure est à la fête. Et quant au vertige de l’amour, il vient nous cueillir droit au cœur !\nA partir de 12 ans.",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "lat": 49.1850537,
-    "lng": 6.8930543,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/86fabf96-a45e-3b86-819e-c3e3606898ad"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "spectacle-ballet-de-lorraine",
-    "name": "Spectacle - Ballet de Lorraine",
-    "city": "Bar-le-Duc",
-    "region": null,
-    "description": "Danse électro / 1h10 / tout public\n\nQuel plaisir de retrouver le Ballet de Lorraine sur le grand plateau de l’acb, sous la direction de Maud Le Pladec !\nAu programme : \"L’âge d’or\" de MazelFreten et \"Rave +/-\", la pièce mythique de Karole Armitage. Deux chorégraphies qui font vibrer les corps au rythme de musiques puissantes et électrisantes.\nÉnergie brute, précision, intensité : une véritable fête de la danse, portée par les magnifiques danseur·euse·s du Ballet de Lorraine.\n\nUn feu d’artifice à ne pas manquer !",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "lat": 48.7734941,
-    "lng": 5.1648052,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/b214f598-dda9-334f-8047-fee84696c6b8"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -380,25 +361,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "ludivine-issambourg-theatre-d-angouleme-scene-nationale",
-    "name": "Ludivine Issambourg -Théâtre d'Angoulême Scène Nationale",
-    "city": "Angoulême",
-    "region": null,
-    "description": "Mêlant en un tourbillon volcanique jazz, électro, funk et hip-hop, Ludivine Issambourg, fabuleuse aventurière de la flûte, vient apporter son groove solaire à Angoulême",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "lat": 45.647533,
-    "lng": 0.154404,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/37fbb2b4-96c5-3ead-858e-4a9a3dd2b793"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "concert-hiphop-dub-hiphop-ragga-hiphop",
     "name": "Concert HipHop - Dub HipHop - Ragga HipHop",
     "city": "Laroque-d'Olmes",
@@ -430,44 +392,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/13/70eebb48-8e11-3b1b-afb6-39b8fbf9158b"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "danse-vertige",
-    "name": "Danse \"Vertige\"",
-    "city": "Ruffec",
-    "region": null,
-    "description": "Vertige transcende les frontières de la danse contemporaine et du cirque. Les mouvements fluides de la roue Cyr se mêlent à l’énergie percussive de l’électro, créant une symbiose inattendue, audacieuse et moderne.",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "lat": 46.030033,
-    "lng": 0.199845,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/7e800335-87de-3361-a4ad-d530848b9b52"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "concert-faut-qu-ca-groove-1",
-    "name": "Concert : Faut qu’ça groove ! # 1",
-    "city": "Bourg-lès-Valence",
-    "region": null,
-    "description": "Le Département Musiques Actuelles Amplifiées fait vivre les musiques sur le territoire à travers ses nombreux ateliers pop, rock, Groove, électro.",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "lat": 44.938993,
-    "lng": 4.890156,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/810a42fc-21f6-39c1-acba-7b402a431804"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1245,25 +1169,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "same-but-different",
-    "name": "Same But Different",
-    "city": "Roubaix",
-    "region": null,
-    "description": "Révélés lors des JO de Paris 2024, ils présentent leur première création : LET’S GO !.  \nRéunissant neuf danseurs aux identités fortes, ce spectacle célèbre la différence comme une force collective. La chorégraphie mêle électro, danse de salon et contemporain, portée par une musique live et des projections vidéo immersives. Entre rage de vivre et quête de liberté, les artistes transforment la scène en un espace de métamorphose où la danse devient un langage universel.  \nAprès Paris et Bruxelles, le Colisée accueille cette œuvre audacieuse. Une expérience sensorielle puissante qui nous rappelle une évidence : nous sommes tous liés. Same but different.",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "lat": 50.69069,
-    "lng": 3.163479,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/28/d29f9ff6-6ce5-38fd-aca3-594aec67cec0"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "festival-le-blues-autour-du-zinc",
     "name": "Festival le blues autour du zinc",
     "city": "Beauvais",
@@ -1472,25 +1377,6 @@
     "status": "announced",
     "needsReview": true,
     "isFestival": false,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "concert-decius-froid-dub",
-    "name": "Concert : Decius + Froid Dub",
-    "city": "Le Havre",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-17",
-    "lat": 49.5038294,
-    "lng": 0.12076702,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/30/524ec34a-a249-38a8-9c75-0f506494a9ea"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
@@ -2912,8 +2798,8 @@
     "description": "L'ENTOURLOOP SOUNDSYSTEM feat EEASAH & BLABBERMOUF FR - Dub Né à Saint-Étienne en 2013, L'Entourloop s'est imposée comme l'un des projets les plus originaux et fédérateurs de la scène indépendante…",
     "startDate": "2026-12-19",
     "endDate": "2026-12-20",
-    "lat": 45.756661,
-    "lng": 4.914617,
+    "lat": 43.3,
+    "lng": 5.36,
     "officialUrl": "https://openagenda.com/seeticket/events/lentourloop-sound-system-sinai-soundsystem-omega-nebula",
     "sources": [
       "https://openagenda.com/seeticket/events/lentourloop-sound-system-sinai-soundsystem-omega-nebula"
@@ -3118,25 +3004,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
-  },
-  {
-    "slug": "eyeland-festival-tarn",
-    "name": "Eyeland Festival_Tarn",
-    "city": "Albi",
-    "region": "Occitanie",
-    "description": "Eyeland Festival_002 18_21 juin 2027 Secret Spot Tarn Location ---- Soundsystem Festival Dub - Techno - Drum N Bass Scéno - Visual art - Structures - Vjing Camping Piscine Forest ----- programmation…",
-    "startDate": "2027-06-18",
-    "endDate": "2027-06-21",
-    "lat": 43.924869,
-    "lng": 2.148679,
-    "officialUrl": "https://openagenda.com/shotgun/events/eyeland-festivaltarn",
-    "sources": [
-      "https://openagenda.com/shotgun/events/eyeland-festivaltarn"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "izon-summer-festival-3",
@@ -3732,6 +3599,37 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "club-in-europe-2027",
+    "name": "CLUB'IN EUROPE 2027",
+    "city": "Strasbourg",
+    "address": "Les Ateliers Éclairés, 4 Rue de la Coopérative, 67000 Strasbourg",
+    "region": null,
+    "startDate": "2027-01-28",
+    "endDate": "2027-02-01",
+    "officialUrl": "https://ra.co/events/2611884",
+    "lineup": [
+      "Karlainthemix",
+      "Nick V",
+      "Leroy Rey",
+      "Manoo",
+      "Jus-Ed",
+      "Young Pulse",
+      "JOKI",
+      "Emile Londonien",
+      "INTUIT",
+      "David Montoya",
+      "Wolves (1)"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2611884"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
     "slug": "le-jardin-d-automne-2026",
     "name": "Le Jardin d'Automne 2026",
     "city": "LILLE",
@@ -4006,50 +3904,6 @@
     "isFestival": false,
     "sources": [
       "https://ra.co/events/2589448"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "la-ch-ck-grinch-rave",
-    "name": "LA CH!CK: GRINCH RAVE",
-    "city": "Paris",
-    "address": "Badaboum, 2 bis rue des Taillandiers; 75011; Paris; France",
-    "region": "Île-de-France",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-18",
-    "officialUrl": "https://ra.co/events/2599701",
-    "lineup": [],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2599701",
-      "https://dice.fm/event/6b1041acb05ab40001e0f168"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "description": "",
-    "lat": null,
-    "lng": null,
-    "source": "dice",
-    "eventType": null,
-    "_reason": "soirée : hors périmètre"
-  },
-  {
-    "slug": "rooftop-christmas-party",
-    "name": "Rooftop Christmas Party",
-    "city": "Paris",
-    "address": "Bonnie Club, 17 Bd Morland, 75004 Paris",
-    "region": null,
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2609196",
-    "lineup": [],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2609196"
     ],
     "status": "announced",
     "needsReview": true,
@@ -4496,7 +4350,8 @@
       "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
       "https://dice.fm/event/6b16c9017d5b1a0001a25785",
       "https://dice.fm/event/6b16ca8745e8810001e936e7",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25786"
+      "https://dice.fm/event/6b16c9017d5b1a0001a25786",
+      "https://dice.fm/event/6b16ca875b0b0e00014c725e"
     ],
     "status": "announced",
     "needsReview": true,

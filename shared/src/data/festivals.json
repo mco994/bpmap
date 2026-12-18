@@ -1212,6 +1212,60 @@
     ]
   },
   {
+    "id": "basses-frequences-festival-2027-unite-22",
+    "slug": "basses-frequences-festival-2027-unite-22",
+    "name": "Basses Fréquences Festival 2027 · Unité.22",
+    "description": "",
+    "startDate": "2027-04-09",
+    "endDate": null,
+    "lat": 43.31047,
+    "lng": 5.38925,
+    "city": "Marseille",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2610575",
+    "status": "announced",
+    "eventType": "festival",
+    "sources": [
+      "https://ra.co/events/2610575"
+    ]
+  },
+  {
+    "id": "basses-frequences-festival-2027-stadium-de-vitrolles",
+    "slug": "basses-frequences-festival-2027-stadium-de-vitrolles",
+    "name": "Basses Fréquences Festival 2027 · Stadium de Vitrolles",
+    "description": "",
+    "startDate": "2027-04-10",
+    "endDate": null,
+    "lat": 43.43062,
+    "lng": 5.28127,
+    "city": "Vitrolles",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2609930",
+    "status": "announced",
+    "eventType": "festival",
+    "sources": [
+      "https://ra.co/events/2609930"
+    ]
+  },
+  {
     "id": "ref-festival-2027",
     "slug": "ref-festival-2027",
     "name": "REF Festival 2027",
@@ -1268,6 +1322,36 @@
     ],
     "sources": [
       "https://ra.co/events/2591597"
+    ]
+  },
+  {
+    "id": "eyeland-festival-tarn",
+    "slug": "eyeland-festival-tarn",
+    "name": "Eyeland Festival_Tarn",
+    "description": "Eyeland Festival_002 18_21 juin 2027 Secret Spot Tarn Location ---- Soundsystem Festival Dub - Techno - Drum N Bass Scéno - Visual art - Structures - Vjing Camping Piscine Forest ----- programmation…",
+    "startDate": "2027-06-18",
+    "endDate": "2027-06-21",
+    "lat": 43.92487,
+    "lng": 2.14868,
+    "city": "Albi",
+    "region": "Occitanie",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "techno",
+      "drum-n-bass",
+      "dub"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://openagenda.com/shotgun/events/eyeland-festivaltarn",
+    "status": "announced",
+    "eventType": "festival",
+    "sources": [
+      "https://openagenda.com/shotgun/events/eyeland-festivaltarn",
+      "https://ra.co/events/2541078"
     ]
   },
   {
