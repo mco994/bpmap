@@ -361,25 +361,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "concert-hiphop-dub-hiphop-ragga-hiphop",
-    "name": "Concert HipHop - Dub HipHop - Ragga HipHop",
-    "city": "Laroque-d'Olmes",
-    "region": null,
-    "description": "Concert du mois à l’ancienne gare de Laroque-d’Olmes !\r\nConcert Rurban - 10Vers - La boutique look dub meets - One blood sound",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 42.960156,
-    "lng": 1.878697,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/434cb39f-58f7-30a8-be2f-18b9755c35ae"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "dica-live-trance-telecom-jearz",
     "name": "Dica Live & Trance Telecom & Jearz",
     "city": "Bourg-lès-Valence",
@@ -404,8 +385,8 @@
     "city": "Sainte-Lheurine",
     "region": null,
     "description": "Programme riche en évènements au Domaine de la Laigne à Ste Lheurine : avec déjeuners spectacle, dîners spectacle, soirées disco et déjeuners musette dansants.",
-    "startDate": "2026-01-01",
-    "endDate": "2026-12-31",
+    "startDate": "2026-11-06",
+    "endDate": "2027-01-01",
     "lat": 45.533366,
     "lng": -0.342097,
     "officialUrl": null,
@@ -418,18 +399,18 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "les-feeries-d-hiver-concert-gayane-koninyan",
-    "name": "Les Féeries d’hiver: Concert : Gayané Koninyan",
-    "city": "Valence",
+    "slug": "french-touch-made-in-germany-par-immo",
+    "name": "French touch, made in Germany par IMMO",
+    "city": "Saujon",
     "region": null,
-    "description": "Violon entre thèmes classiques et rythmes électro avec Gayané Koninyan.",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 44.930716,
-    "lng": 4.892638,
+    "description": "Spectacle \"French touch, made in germany\" par l'artiste IMMO, Spectacle tout public, humour et arts du cirque avec un artiste allemand mettant en scène les clichés de la culture franco-allemande avec beaucoup de dérision.",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "lat": 45.681827,
+    "lng": -0.932313,
     "officialUrl": null,
     "sources": [
-      "https://data.datatourisme.fr/13/fceb2a89-d490-3663-9d73-5f7739c0e7ea"
+      "https://data.datatourisme.fr/13/d75a4029-76a8-3392-9846-1ae23e37ab99"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -532,25 +513,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "soiree-techno-a-l-antre-peaux",
-    "name": "Soirée techno à l'Antre Peaux",
-    "city": "Bourges",
-    "region": null,
-    "description": "L’Antre Peaux à Bourges vous donne rendez-vous pour une soirée dédiée à la musique techno.",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 47.0758545,
-    "lng": 2.3825083,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/15/bbe6cdf6-6ceb-3abd-b4e6-0d17cb099e48"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-avec-lescop-et-angine",
     "name": "Concert avec Lescop et Angine",
     "city": "Saubrigues",
@@ -589,6 +551,25 @@
     "status": "announced",
     "needsReview": true,
     "isFestival": false,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-jazz-mystere-trio-quartet",
+    "name": "Concert Jazz - Mystère Trio Quartet",
+    "city": "Montignac-Lascaux",
+    "region": null,
+    "description": "21h. Jazz swing contemporain, énergique et inventif, mêlant sonorités électro-acoustiques, influences exotiques, complicité musicale et improvisation. sur réservation. 6€ à 12€",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-05",
+    "lat": 45.0648163,
+    "lng": 1.16389632,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/4c4738a1-380b-35e5-9467-c2836d83594b"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
@@ -712,7 +693,7 @@
     "region": null,
     "description": "",
     "startDate": "2026-12-31",
-    "endDate": "2027-01-01",
+    "endDate": "2026-12-31",
     "lat": 44.3837708,
     "lng": -0.089517,
     "officialUrl": null,
@@ -722,7 +703,7 @@
     "genreVerified": false,
     "status": "announced",
     "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "born-to-be-disco-soiree-reveillon",
@@ -761,25 +742,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "halles-de-pau-nocturne-disco-christmas",
-    "name": "Halles de Pau: Nocturne Disco Christmas",
-    "city": "Pau",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 43.2995047,
-    "lng": -0.3691335,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/ca774b5d-9cac-3979-a3a6-b0db2663fb63"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "reveillon-electro-a-villeneuve-de-duras",
@@ -1380,25 +1342,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "musique-soiree-disco-en-famille",
-    "name": "[Musique] Soirée disco en famille",
-    "city": "Dieppe",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 49.9163852,
-    "lng": 1.070615,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/30/691fc8ae-642e-3b24-86c3-b33346fac232"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "after-show-concert-de-rougir",
     "name": "After Show : concert de Rougir",
     "city": "Caen",
@@ -1530,25 +1473,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
-  },
-  {
-    "slug": "concert-de-sovaj",
-    "name": "Concert de Sôvaj",
-    "city": "Saint-Affrique",
-    "region": null,
-    "description": "À la croisée du post-rock et des musiques électroniques, Sôvaj explore les territoires où les guitares rencontrent les textures synthétiques aux accents jungle, Dub et D&B.",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 43.9588313,
-    "lng": 2.8857622,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/31/b9ebaec2-6aeb-3171-9a21-0aaeca2d159c"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "soiree-mix",
@@ -1722,25 +1646,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "cinema-forain-turbo-niglo",
-    "name": "CINÉMA FORAIN • TURBO NIGLO",
-    "city": "Ramonville-Saint-Agne",
-    "region": null,
-    "description": "Concert au Kawa - Power Manouche Electro",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 43.549121,
-    "lng": 1.477318,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/b5270c98-3ac3-3d93-8307-4452eab55691"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "retransmission-de-l-opera-cosi-fan-tutte",
     "name": "RETRANSMISSION DE L'OPÉRA \"COSI FAN TUTTE\"",
     "city": "Bagnères-de-Luchon",
@@ -1791,25 +1696,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/36/a8ac3f65-e038-3b00-9c2e-595780da9086"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "soiree-de-l-association-la-croix-d-ourout-du-rock",
-    "name": "Soirée de l'association La Croix d'Ourout du Rock",
-    "city": "Argelès-Gazost",
-    "region": null,
-    "description": "L'association la Croix d'Ourout du Rock vous invite le vendredi 18 décembre à Argeles GAZOST pour Eclektiktiktik boom Party !\n\"Nous avons le plaisir d'accueillir :\n- L'orchestre Jérôme Sage, anti Yèyè garage 60's de Toulouse.\n- Foggy Tapes, garage psyché 60's de Toulouse.\n- No Flûte, Electro Clash punk indus de B. Gore\n- Xomo, indus des montagnes ! Avec Gilles la tête pensante de nos amis Merry Crisis.\"\nOuverture des portes à 19h.\nAdhésion à l'association, restauration (plat à 5€) et buvette sur place.",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 43.0040192,
-    "lng": -0.1026809,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/36/abda48b9-598d-38f6-80c0-72dacb9fdcf4"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2002,25 +1888,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/41/b687ff4d-6ac7-3740-99e5-03cd0cbce113"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "flrsn-peace-and-lobe",
-    "name": "FLRSN - Peace and Lobe",
-    "city": "Givet",
-    "region": null,
-    "description": "FLRSN a pour objectif de sensibiliser le public à l’importance de protéger son audition, au cours d’un concert pop-électro émaillé d’interventions des artistes, de leur technicien et d’invité.e.s lors de séquences audio et vidéo. Au travers de démonstrations interactives, le groupe détaillera les aspects techniques et la nature du son, les risques liés à l’exposition au bruit et l’importance de protéger son audition. Il donnera également des explications sur les vibrations, les fréquences et les décibels, en combinant musique et vidéo, tout en favorisant les échanges avec le public, pour leur offrir un spectacle pédagogique ludique et engageant, encourageant chacun à adopter des pratiques d’écoute responsables. Durée : 1h20 À partir de 10 ans",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 50.14516,
-    "lng": 4.839093,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/42/3eac7c16-f535-3c43-bc25-0091f3758127"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2639,25 +2506,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "soul-train",
-    "name": "Soul train",
-    "city": "Marseille 5e Arrondissement",
-    "region": null,
-    "description": "The soirée mensuelle SOUL, FUNK, HIPHOP, DISCO, HOUSE et autres grooveries au Makeda… revient en décembre !",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "lat": 43.293233,
-    "lng": 5.39175,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/58/927ddeb9-aeb9-3336-8618-16f17f94c9f3"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "la-responsabilite-des-reves",
     "name": "La responsabilité des rêves",
     "city": "Aix-en-Provence",
@@ -2770,25 +2618,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "etienne-de-crecy-super-discount-festival",
-    "name": "Etienne de Crécy — Super Discount Festival",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "Allo Floride et Etienne de Crécy présentent le Super Discount Festival les 18 &19 décembre 2026. À l’occasion des 30 ans de Super Discount, album fondateur de la French Touch, Étienne de Crécy…",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-19",
-    "lat": 48.889982,
-    "lng": 2.371434,
-    "officialUrl": "https://openagenda.com/shotgun/events/etienne-de-crecy-super-discount-festival",
-    "sources": [
-      "https://openagenda.com/shotgun/events/etienne-de-crecy-super-discount-festival"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
     "slug": "l-entourloop-sound-system-sinai-soundsystem-omega-nebula",
@@ -3045,25 +2874,6 @@
     "needsReview": true,
     "isFestival": false,
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
-  },
-  {
-    "slug": "nklz-at-timber-bar",
-    "name": "NKLZ AT TIMBER bar",
-    "city": "Muzillac",
-    "region": "Bretagne",
-    "description": "🔥 TECHNO NIGHT AU TIMBER BAR 🔥 Préparez-vous à faire trembler le Timber Bar ! 🖤 Une soirée placée sous le signe de la techno, de la hard techno et Schranz avec NKLZ aux platines pour un DJ set…",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-19",
-    "lat": 47.55298,
-    "lng": -2.482145,
-    "officialUrl": "https://openagenda.com/shotgun/events/nklz-at-timber-bar",
-    "sources": [
-      "https://openagenda.com/shotgun/events/nklz-at-timber-bar"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "raw-tech-x-antx-cervoiserie-dinan",
@@ -3507,30 +3317,6 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
-    "slug": "the-holy-rave-38-besancon",
-    "name": "The Holy Rave #38 - Besançon",
-    "city": "Chalezeule",
-    "address": "Teasing Club, 2A Rue du Gay, 25220 Chalezeule, France",
-    "region": null,
-    "startDate": "2026-12-18",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2608289",
-    "lineup": [
-      "Gouzz",
-      "Kingsmo",
-      "ZENA (KR)",
-      "Zeyvers"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2608289"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "krom-matrakk-ktk-fenrick",
     "name": "KROM:  MATRAKK, KTK, Fenrick ",
     "city": "Strasbourg",
@@ -3568,8 +3354,6 @@
     "officialUrl": "https://ra.co/events/2563046",
     "lineup": [
       "angelboy",
-      "François X",
-      "Elise Massoni",
       "Jelena",
       "Katatonic Silentio",
       "Maemm",
@@ -3783,6 +3567,33 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
+    "slug": "p2z-hame-live-tibi-dabo-laura-brk-saiph-live-metshka-live",
+    "name": "P2Z: Hame (live), Tibi Dabo, Laura BRK, Saïph (live), Metshka (live)",
+    "city": "Marseille",
+    "address": "La Cômerie, 174 rue Breteuil, 13006 Marseille",
+    "region": null,
+    "startDate": "2027-02-13",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2613143",
+    "lineup": [
+      "Hame (1)",
+      "Tibi Dabo",
+      "Laura BRK",
+      "Saïph",
+      "Metshka",
+      "Deep Tears On Clamart",
+      "Abn - P2z"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2613143"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "gloria-jane-fitz-theo-muller-aasana-gti-b2b-combe-youl-lamoureux-taytay-b2b-l-i",
     "name": "Gloria • Jane Fitz ~ Théo Muller ~ Aasana ~ GTI B2B Combe ~ Youl ~ Lamoureux ~ Taytay B2B L.I",
     "city": "Nantes",
@@ -3908,32 +3719,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "t7-yasmin-regisford-invites-len-faki-laure-croft-vel",
-    "name": "T7: Yasmin Regisford Invites Len Faki, Laure Croft, Vel",
-    "city": "Paris",
-    "address": "T7 Paris, Place des Insurgés de Varsovie, 75015 Paris",
-    "region": null,
-    "startDate": "2026-12-18",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2600368",
-    "lineup": [
-      "Yasmin Regisford",
-      "Len Faki",
-      "Laure Croft",
-      "VEL (MA)",
-      "KTK (DE)",
-      "Iman Janes"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2600368"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "imagine-family-x-resolute",
@@ -4331,34 +4116,6 @@
     "_reason": "localisation manquante"
   },
   {
-    "slug": "your-local-house-club",
-    "name": "YOUR LOCAL HOUSE CLUB",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-19",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6ae86a4ae636cd00012eda07",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6ae86a4ae636cd00012eda07",
-      "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25785",
-      "https://dice.fm/event/6b16ca8745e8810001e936e7",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25786",
-      "https://dice.fm/event/6b16ca875b0b0e00014c725e"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "isFestival": false,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "superb-at-your-local-house-club",
     "name": "SUPERB AT YOUR LOCAL HOUSE CLUB",
     "city": "Paris",
@@ -4378,6 +4135,34 @@
     ],
     "status": "announced",
     "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "your-local-house-club",
+    "name": "YOUR LOCAL HOUSE CLUB",
+    "city": "Paris",
+    "region": "Île-de-France",
+    "description": "",
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-27",
+    "lat": null,
+    "lng": null,
+    "officialUrl": "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
+    "lineup": [],
+    "source": "dice",
+    "eventType": null,
+    "genreVerified": true,
+    "sources": [
+      "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
+      "https://dice.fm/event/6b16c9017d5b1a0001a25785",
+      "https://dice.fm/event/6b16ca8745e8810001e936e7",
+      "https://dice.fm/event/6b16c9017d5b1a0001a25786",
+      "https://dice.fm/event/6b16ca875b0b0e00014c725e",
+      "https://dice.fm/event/6b16c9017d5b1a0001a25787"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "isFestival": false,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
