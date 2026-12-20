@@ -57,44 +57,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "noel-avant-noel",
-    "name": "Noël avant Noël",
-    "city": "Rochesson",
-    "region": null,
-    "description": "Après le marché de Noël, venez partager un moment convivial autour de plateaux d’huîtres fraîches ou gratinées accompagnés de soupe et de tartines chaudes. Au bar, nous vous proposerons une sélection de vins natures, de bières et de softs particuliers pour l’occasion.\nVenez profiter entre amis, en famille ou solo de ce moment en musique avec le DJ Inspecteur Gonzo. afro, funk, house, hip- hop !!! ambiance assurée !",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 48.0220955,
-    "lng": 6.7866407,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/21a6852a-b76c-3ba6-b0d1-bbd58d46dc2f"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "christmas-party",
-    "name": "Christmas Party",
-    "city": "Rustroff",
-    "region": null,
-    "description": "Vous pensiez avoir été sages cette année ? On a quelques doutes…\n\nLe CDJ (Club des Jeunes Trois Frontières) vous donne rendez-vous pour une Christmas Party complètement déjantée ! Au programme, de quoi terminer l’année en beauté : DJ Chauffe Marcel et Martin Iau aux platines pour retourner la salle progressivement, du mainstream a la techno; des succulents cheeseburgers maison pour reprendre des forces; la délicieuse bière rouge de l'association, des cocktails et bien d’autres surprises.\nUn verre sera offert à chaque entrée, et un petit cocktail offert pour ceux déguisés en Père Noël !\n\nSortez vos bonnets, vos pulls moches de Noël, vos plus beaux déguisements… et préparez-vous à faire chauffer la piste !\n\nCette année, Noël ne sera pas de tout repos… et le CDJ compte bien y être pour quelque chose !",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 49.4416322,
-    "lng": 6.3722707,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/27a32f1c-c022-3247-99b9-48ac16b2d653"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-floating",
     "name": "Concert - Floating",
     "city": "Metz",
@@ -266,25 +228,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "soiree-techno-mikrokosmos-3",
-    "name": "Soirée Techno Mikrokosmos #3",
-    "city": "Épinal",
-    "region": null,
-    "description": "Mikrokosmos revient à La Souris Verte pour une troisième édition entre techno hypnotique, hard techno, live modulaire et sonorités house.\n\nAu programme :\nAngel Karel — hard techno puissante et rave post-apocalyptique\nNCFB — kicks massifs, basses lourdes et énergie brute\nDfø — live techno modulaire, hypnotique et improvisée\nEdalma — techno progressive, mélodique et immersive\nARZT — exceptionnellement en mode low BPM, house & afro house\nMadou Visual viendra compléter l’expérience avec un vidéo mapping psychédélique et immersif.\nEt si vous avez besoin de covoiturer, ça se passe ici :\nhttps://www.covievent.org/covoiturage/mikrokosmos-3/85df9525d98f06bf74c1b1e693af06ee",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 48.1759,
-    "lng": 6.443666,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/e1cb93c7-be7c-3367-8fbb-f81450c757dd"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-libere-par-fergessen",
     "name": "concert  - Libère par Fergessen",
     "city": "Épinal",
@@ -354,82 +297,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/10/fc1012ad-7d79-3206-9d17-868433415895"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "dica-live-trance-telecom-jearz",
-    "name": "Dica Live & Trance Telecom & Jearz",
-    "city": "Bourg-lès-Valence",
-    "region": null,
-    "description": "Pour cette dernière soirée avant la fermeture hivernale on a de nouveau laissé les manettes à nos désormais incontournables techniciens du haut débit : Trance Telecom.",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 44.938348,
-    "lng": 4.888331,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/70eebb48-8e11-3b1b-afb6-39b8fbf9158b"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "soirees-a-theme-au-cabaret-domaine-de-la-laigne",
-    "name": "Soirées à thème au Cabaret Domaine de la Laigne",
-    "city": "Sainte-Lheurine",
-    "region": null,
-    "description": "Programme riche en évènements au Domaine de la Laigne à Ste Lheurine : avec déjeuners spectacle, dîners spectacle, soirées disco et déjeuners musette dansants.",
-    "startDate": "2026-11-06",
-    "endDate": "2027-01-01",
-    "lat": 45.533366,
-    "lng": -0.342097,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/d19c49c8-6b8c-3886-8f81-a6e46bf393a5"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "french-touch-made-in-germany-par-immo",
-    "name": "French touch, made in Germany par IMMO",
-    "city": "Saujon",
-    "region": null,
-    "description": "Spectacle \"French touch, made in germany\" par l'artiste IMMO, Spectacle tout public, humour et arts du cirque avec un artiste allemand mettant en scène les clichés de la culture franco-allemande avec beaucoup de dérision.",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-08",
-    "lat": 45.681827,
-    "lng": -0.932313,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/d75a4029-76a8-3392-9846-1ae23e37ab99"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "complet-danse-prelude-saison-romans-scenes-26-27",
-    "name": "COMPLET / Danse : Prélude - Saison Romans Scènes 26-27",
-    "city": "Romans-sur-Isère",
-    "region": null,
-    "description": "Dans le cadre de Danse au Fil d'avril !\r\n\r\nKader Attou I Cie Accrorap\r\nPièce chorégraphique pour 9 danseur.seuses\r\n\r\nAprès Danser Casa, Kader Attou revient aux Cordeliers avec Prélude : une rencontre entre la musique électro et l'énergie brute de 9 danseurs.",
-    "startDate": "2027-04-30",
-    "endDate": "2027-04-30",
-    "lat": 45.044276,
-    "lng": 5.053122,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/fd4c7365-b832-3993-b955-f1cf7f9ff259"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -544,7 +411,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/23/3831cf34-e081-3a31-8421-6b0dcc950a2c",
-      "https://data.datatourisme.fr/23/a00dbbbe-4c46-3615-9d60-d39a0ac5e8ee",
       "https://data.datatourisme.fr/23/e48e764c-8961-3edd-9724-5c463ee68dc8"
     ],
     "genreVerified": false,
@@ -706,6 +572,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "etranges-creatures-cie-julie-dossavi-julie-dossavi-yvan-talbot",
+    "name": "ÉTRANGES CRÉATURES - Cie Julie Dossavi   Julie Dossavi & Yvan Talbot",
+    "city": "Thouars",
+    "region": null,
+    "description": "Julie Dossavi et Yvan Talbot proposent un duo mêlant danse contemporaine et musique électro. Une rencontre artistique autour de l’amour, des différences culturelles et du regard des autres. 8 avril à 20 h 30. Théâtre de Thouars. Durée : 1 h.",
+    "startDate": "2027-04-08",
+    "endDate": "2027-04-08",
+    "lat": 46.9798256,
+    "lng": -0.2166438,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/b45684bc-fd40-33d7-aa93-9a7ae23d2239"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "born-to-be-disco-soiree-reveillon",
     "name": "Born to be Disco - Soirée Réveillon",
     "city": "Pau",
@@ -744,8 +629,8 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "reveillon-electro-a-villeneuve-de-duras",
-    "name": "Réveillon électro à Villeneuve de Duras",
+    "slug": "annulation-reveillon-electro-a-villeneuve-de-duras-annulation",
+    "name": "ANNULATION Réveillon électro à Villeneuve de Duras ANNULATION",
     "city": "Villeneuve-de-Duras",
     "region": null,
     "description": "Pour la cinquième année consécutive, Duras Animations Aka Anamorphose festival vous prépare un passage à la nouvelle année inoubliable !\nNouveau lieu, nouvelle expérience !\nRendez-vous au Pays de Duras dans un grand espace événementiel chauffé et climatisé, pensé pour faire la fête jusqu’au bout de",
@@ -760,26 +645,7 @@
     "genreVerified": false,
     "status": "announced",
     "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "the-dansant-repas-soiree-disco",
-    "name": "Thé Dansant / Repas / Soirée Disco",
-    "city": "Montrol-Sénard",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 46.032088,
-    "lng": 0.959582,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/ea529f7c-0a89-376c-bb98-440a8385fe8d"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "gravity-other-myths",
@@ -901,25 +767,6 @@
     "_reason": "doublon (déjà en base)"
   },
   {
-    "slug": "soiree-bass-impakt-a-la-manufacture",
-    "name": "Soirée Bass Impakt à La Manufacture",
-    "city": "Saint-Quentin",
-    "region": null,
-    "description": "Bass Impakt revient à la Manufacture pour la 5eme Édition de « Hard Is coming ». \nUn univers électro vibrant et percutant.",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 49.8544659,
-    "lng": 3.2701279,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/28/47baeb13-b1d0-3ddd-8049-7d8c6318c3c1"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "electro-folk-a-la-maison-de-la-culture-fatoumata-diawara",
     "name": "Electro-folk à la Maison de la Culture : FATOUMATA DIAWARA",
     "city": "Amiens",
@@ -958,27 +805,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "fetez-noel-lors-du-jingle-bal-de-l-embarcadere",
-    "name": "Fêtez noël lors du jingle bal de l’embarcadère !",
-    "city": "Boulogne-sur-Mer",
-    "region": null,
-    "description": "Venez fêter Noël et la fin d’année en musique à l’Embarcadère ! Après le succès rencontré l’année dernière, le Jingle bal est de retour !\nA partir de 20H.\nCélébrez les vacances dans la joie et la bonne humeur avec un karaoké qui proposera aux artistes en herbe de monter sur scène pour pousser la chansonnette entouré de vrais musiciens. Il sera suivi du Fonky Bal avec musiciens et danseurs qui interprèteront les plus grands titres disco et funk pour ambiancer le public.",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 50.725319,
-    "lng": 1.597362,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/28/56ab0ade-83a0-3a77-a337-ad85202e096a",
-      "https://data.datatourisme.fr/28/7412e5c0-26f0-3b60-a40b-8d2ff4769bf8"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "isFestival": false,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "mentissa",
     "name": "Mentissa",
     "city": "Abbeville",
@@ -996,25 +822,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "promenade-en-catamaran-solaire-croisiere-repas-au-fil-de-l-eau",
-    "name": "Promenade en catamaran solaire | Croisière repas au fil de l'eau",
-    "city": "Compiègne",
-    "region": null,
-    "description": "Le rendez-vous est fixé Cours Guynemer, près du restaurant Le Daisuki, à Compiègne.\n\nÀ bord d’un catamaran électro-solaire, embarquez pour une croisière gourmande sur l’Oise et l’Aisne. Le temps d’un déjeuner ou d’une sortie en fin de journée, profitez d’un apéritif dînatoire tout en admirant les paysages fluviaux qui défilent au fil de l’eau.\n\nEntre plaisirs gustatifs, navigation paisible et découverte des paysages, vivez un moment convivial à partager en couple, en famille ou entre amis.\n\nLe nombre de places étant limité à 12 passagers, chaque sortie se déroule dans un cadre privilégié et chaleureux.\n\nBon à savoir : pour connaître la thématique et le menu de la prochaine croisière, contactez directement le capitaine.\n\nInformations pratiques :\n- À partir de 18 ans\n- Arrivée 15 minutes avant le départ \n- Les animaux ne sont pas acceptés à bord \n\nRéservations obligatoires 72h avant.\n\nAttention ! :  L'activité peut être adaptée ou reportée selon les conditions météorologiques.",
-    "startDate": "2026-11-18",
-    "endDate": "2027-01-01",
-    "lat": 49.4222229,
-    "lng": 2.828364,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/28/75ceef59-3d77-3100-8632-dedb2bcaae6d"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "winter-groove-electro-deluxe-vaudou-game",
@@ -1264,25 +1071,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "parade-dansante-be-hop",
-    "name": "Parade dansante « Be-Hop »",
-    "city": "Ouistreham",
-    "region": null,
-    "description": "Une déambulation urbaine lumineuse et immersive mêlant danse, électro et marionnettes géantes de robots, pour 1h30 de spectacle gratuit et festif. Par la compagnie Remue-Ménage. Départ et final sur l’esplanade A. Lofi",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 49.2884725,
-    "lng": -0.258043,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/30/0ac233f7-a32d-31ea-8445-2378fd868bcc"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-boulevard-des-airs",
     "name": "Concert : Boulevard des Airs",
     "city": "Deauville",
@@ -1473,25 +1261,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
-  },
-  {
-    "slug": "soiree-mix",
-    "name": "Soirée Mix",
-    "city": "Saint-Affrique",
-    "region": null,
-    "description": "Soirée Mix avec NoBadTrip psytrance et Djet Fontaine psygroove.",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 43.9588313,
-    "lng": 2.8857622,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/31/f9fbad74-6040-3028-9ccd-e406e3317c3c"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "reveillon-du-nouvel-an-au-bikini",
@@ -2373,25 +2142,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "concert-x-mas-party",
-    "name": "Concert : X-MAS PARTY",
-    "city": "Sélestat",
-    "region": null,
-    "description": "Pendant deux nuits, Zone51 rassemble les passionnés de dub, d’électro, de reggae et de bass music autour d’une même envie : danser, partager et célébrer ensemble la fin d’année",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-19",
-    "lat": 48.2552356175416,
-    "lng": 7.46283435980229,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/5/a8da0379-e21f-3489-9dce-85de2c33f562"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "bra-v-electro-sessions-decembre-dj-set-electro-house-groove",
     "name": "Bra'V Electro Sessions décembre : DJ set Electro House / Groove",
     "city": "Ribeauvillé",
@@ -2409,25 +2159,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "brewery-dub-session-apero-craft-beer",
-    "name": "BREWERY DUB SESSION : APERO CRAFT BEER",
-    "city": "Colmar",
-    "region": null,
-    "description": "Root Reggae & Dub 100% Vinyls : apéro, craft beers, handmade sound system",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 48.0752725476971,
-    "lng": 7.37065136432648,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/5/e93f3288-3a66-3d3b-a08c-ea1243d2f52d"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "hofesh-schechter",
@@ -2506,6 +2237,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "cargo-in-dub-4",
+    "name": "Cargo In Dub #4",
+    "city": "Arles",
+    "region": null,
+    "description": "Le Cargo In Dub revient pour sa 4ᵉ édition ! L'association Ecovibes installe ses sound systems au Cargo de Nuit pour une nuit roots, reggae et dub, avec HFD Soundsystem ft. Jahsian et Lodeva Sound",
+    "startDate": "2027-03-20",
+    "endDate": "2027-03-20",
+    "lat": 43.673988,
+    "lng": 4.623636,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/58/a82eb5da-1920-3fc9-a899-28b64fd11b96"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "la-responsabilite-des-reves",
     "name": "La responsabilité des rêves",
     "city": "Aix-en-Provence",
@@ -2563,25 +2313,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "dub-christmas",
-    "name": "Dub Christmas",
-    "city": "Champagnole",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "lat": 46.74757,
-    "lng": 5.90753,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/6/b388eb60-f8ad-3372-a1ec-683b66f97c97"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "electro-pop-du-japon-maia-barouh-dj-mask-dans-le-cadre-du-festival-tanabata-hana-matsuri",
     "name": "Électro-pop du Japon : Maïa Barouh + DJ Mask, dans le cadre du festival Tanabata Hana Matsuri",
     "city": "Nevers",
@@ -2618,26 +2349,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "l-entourloop-sound-system-sinai-soundsystem-omega-nebula",
-    "name": "L'ENTOURLOOP SOUND SYSTEM + SINAI SOUNDSYSTEM + OMEGA NEBULA",
-    "city": "VILLEURBANNE",
-    "region": "Auvergne-Rhône-Alpes",
-    "description": "L'ENTOURLOOP SOUNDSYSTEM feat EEASAH & BLABBERMOUF FR - Dub Né à Saint-Étienne en 2013, L'Entourloop s'est imposée comme l'un des projets les plus originaux et fédérateurs de la scène indépendante…",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "lat": 43.3,
-    "lng": 5.36,
-    "officialUrl": "https://openagenda.com/seeticket/events/lentourloop-sound-system-sinai-soundsystem-omega-nebula",
-    "sources": [
-      "https://openagenda.com/seeticket/events/lentourloop-sound-system-sinai-soundsystem-omega-nebula"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "isFestival": false,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "disconnect-festival-val-thorens-9-to-14-january",
@@ -2722,7 +2433,7 @@
     "name": "MARTA + BOTHLANE + PHOTONS",
     "city": "Saint-Avé",
     "region": "Bretagne",
-    "description": "❤️Si vous aimez : IIrène Dresel, la techno en live et l’énergie des clubs 🍻Bar et restauration sur place 👉Placement libre et debout 👉Soirée interdite aux mineurs MARTA Né en 2022 de la rencontre…",
+    "description": "❤️Si vous aimez : IIrène Dresel, la techno en live et l’énergie des clubs 🍻Bar et restauration sur place 👉Placement libre et debout 👉Soirée interdite aux mineurs Soirée proposée en collab' avec…",
     "startDate": "2027-02-05",
     "endDate": "2027-02-06",
     "lat": 47.674535,
@@ -2876,44 +2587,6 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
-    "slug": "raw-tech-x-antx-cervoiserie-dinan",
-    "name": "RAW TECH x ANTX . CERVOISERIE DINAN",
-    "city": "Quévert",
-    "region": "Bretagne",
-    "description": "❄️ RAW ENERGY – FOLIE DOUCE TECHNO🔥 Pour notre week-end NEIGE XXL, la Folie Douce MADE IN CERVOISERIE DINAN passe en mode TECHNO! Ce samedi 19 décembre, ANTX prend le contrôle des platines de 19h à…",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "lat": 48.447222,
-    "lng": -2.076899,
-    "officialUrl": "https://openagenda.com/shotgun/events/raw-tech-x-antx-cervoiserie-dinan",
-    "sources": [
-      "https://openagenda.com/shotgun/events/raw-tech-x-antx-cervoiserie-dinan"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "protokseed-invite-py-rave-skone-so-juice-jbrt-la-louve",
-    "name": "Protokseed Invite × Py'Rave | Sköne So Juice JBRT La Louve",
-    "city": "Tarbes",
-    "region": "Occitanie",
-    "description": "🕒 Horaires De 23h30 à 5h30 du matin 🎧 Line-up (A-Z) JBRT La Louve Protokseed Sköne So Juice Protokseed pose ses valises à Audentia Tarbes et invite plusieurs artistes pour une nuit qui ne…",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "lat": 43.221364,
-    "lng": 0.041737,
-    "officialUrl": "https://openagenda.com/shotgun/events/protokseed-invite-pyrave-or-skone-so-juice-jbrt-la-louve",
-    "sources": [
-      "https://openagenda.com/shotgun/events/protokseed-invite-pyrave-or-skone-so-juice-jbrt-la-louve"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "belle-pente-open-air-gratuit",
     "name": "BELLE PENTE # Open Air GRATUIT",
     "city": "Fougères",
@@ -3007,6 +2680,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "rave-gate-hardmusic-event-bash-club",
+    "name": "Rave Gate - Hardmusic Event - Bash Club",
+    "city": "Vannes",
+    "region": "Bretagne",
+    "description": "RAVE GATE — HARD MUSIC EVENT Le vendredi 22 janvier 2027, le Bash Club passe en mode Hard Music. LINE-UP ▪️ Damien RK ▪️ Reedik ▪️ AcidKick ▪️ Vaymin ▪️ Terry MUSIC Techno • Hard Techno • Hardstyle…",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-23",
+    "lat": 47.697055,
+    "lng": -3.250949,
+    "officialUrl": "https://openagenda.com/shotgun/events/rave-gate-hardmusic-event-bash-club",
+    "sources": [
+      "https://openagenda.com/shotgun/events/rave-gate-hardmusic-event-bash-club"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "fightclub-invite-vortek-s",
@@ -3414,36 +3106,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "le-jardin-d-automne-2026",
-    "name": "Le Jardin d'Automne 2026",
-    "city": "LILLE",
-    "address": "Le Grand Sud, 50 rue de l'Europe, 59000 LILLE",
-    "region": null,
-    "startDate": "2026-12-18",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2561319",
-    "lineup": [
-      "Trym",
-      "LESSSS",
-      "OMAKS",
-      "Abr.",
-      "Britney Speed (FR)",
-      "Dezart",
-      "Evil Grimace",
-      "Gabber Eleganza",
-      "Paul Seul",
-      "Lady Dammage"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2561319"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "bel-amour",
     "name": "BEL AMOUR",
     "city": "Lyon",
@@ -3721,88 +3383,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "imagine-family-x-resolute",
-    "name": "Imagine Family x ReSolute",
-    "city": "Paris",
-    "address": "Wanderlust, 32 quai d'Austerlitz, 75013 Paris",
-    "region": null,
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-19",
-    "officialUrl": "https://ra.co/events/2594089",
-    "lineup": [
-      "Aline Brooklyn",
-      "Krol",
-      "Aman Umber",
-      "Chez Damier",
-      "David Triana",
-      "Gabriel Belabbas",
-      "Mayell",
-      "Ricardo Villalobos",
-      "Rodrigue Darbon",
-      "Sibil (1)"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2594089"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "organik-xxl-2026-indoor",
-    "name": "Organïk XXL 2026 - INDOOR",
-    "city": "Paris",
-    "address": "Parc Des Expositions, 1 place de la Porte de Versailles, Paris",
-    "region": null,
-    "startDate": "2026-12-19",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2521013",
-    "lineup": [
-      "6EJOU",
-      "AISHA",
-      "ANXHELA",
-      "ECZODIA",
-      "Krowdexx",
-      "LESSSS",
-      "DJ Mad Dog",
-      "OMAKS",
-      "Todiefor",
-      "Emma Ollivary",
-      "IOSIO",
-      "PEAKSOU",
-      "Varya Karpova"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2521013"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "saturday-night-rooftop-party",
-    "name": "Saturday Night Rooftop Party",
-    "city": "Paris",
-    "address": "Skybar Paris Rooftop, 19 Rue du Commandant René Mouchotte",
-    "region": null,
-    "startDate": "2026-12-19",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2609210",
-    "lineup": [],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2609210"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "we-are-rave-nivk-mez-ennemi-nyx",
     "name": "We Are Rave: Nivk, Mez, Ennemi, Nyx",
     "city": "Paris",
@@ -4060,6 +3640,35 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "useless-seconds-at-magasins-generaux",
+    "name": "useless seconds at Magasins Généraux",
+    "city": "Pantin",
+    "address": "Magasins Généraux, 1 Rue de l'Ancien Canal, 93500 Pantin",
+    "region": null,
+    "startDate": "2027-01-23",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2547262",
+    "lineup": [
+      "Carrier",
+      "Forest Drive West",
+      "DJ Fart in the Club",
+      "Forest",
+      "basic chanel",
+      "Konduku",
+      "OLGA B.",
+      "Souzo",
+      "Vladimir Ivkovic"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2547262"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "jingle-rave-moontrip-x-interference",
     "name": "Jingle RAVE: Moontrip x Interference",
     "city": "BALMA",
@@ -4116,28 +3725,6 @@
     "_reason": "localisation manquante"
   },
   {
-    "slug": "superb-at-your-local-house-club",
-    "name": "SUPERB AT YOUR LOCAL HOUSE CLUB",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6ae86bf3858b0e000111f1db",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6ae86bf3858b0e000111f1db"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "your-local-house-club",
     "name": "YOUR LOCAL HOUSE CLUB",
     "city": "Paris",
@@ -4158,7 +3745,8 @@
       "https://dice.fm/event/6b16ca8745e8810001e936e7",
       "https://dice.fm/event/6b16c9017d5b1a0001a25786",
       "https://dice.fm/event/6b16ca875b0b0e00014c725e",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25787"
+      "https://dice.fm/event/6b16c9017d5b1a0001a25787",
+      "https://dice.fm/event/6b16ca875b0b0e00014c725f"
     ],
     "status": "announced",
     "needsReview": true,
@@ -4188,25 +3776,25 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "la-grande-fete-du-bingo-disco-unt-tout-doit-disparaitre",
-    "name": "LA GRANDE FÊTE DU BINGO DISCO(UNT) : tout doit disparaitre",
+    "slug": "xmas-rave-seoul-vs-tokyo",
+    "name": "XMAS RAVE | Seoul vs Tokyo",
     "city": "Paris",
     "region": "Île-de-France",
     "description": "",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-27",
     "lat": null,
     "lng": null,
-    "officialUrl": "https://dice.fm/event/6afdd0360c31f70001f7a822",
+    "officialUrl": "https://dice.fm/event/6b0b1610ab2708000172924e",
     "lineup": [],
     "source": "dice",
     "eventType": null,
     "genreVerified": true,
     "sources": [
-      "https://dice.fm/event/6afdd0360c31f70001f7a822"
+      "https://dice.fm/event/6b0b1610ab2708000172924e"
     ],
     "status": "announced",
     "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   }
 ]
