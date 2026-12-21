@@ -361,6 +361,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "les-jeudis-sonnants-disco-night-fever",
+    "name": "Les Jeudis Sonnants - Disco Night fever",
+    "city": "Nogent-le-Rotrou",
+    "region": null,
+    "description": "CONCERT - Disco Night Fever (disco, funk, rock)\nA 19h, quizz sur la saison précédente. \nA 20h, échauffez vos voix avec un blind test 90's\nA 21h : Disco Night Fever entre en scène ! 4 musiciens, 4 instruments… mais pas de chanteur ! C'est VOUS, public qui prenez le micro.",
+    "startDate": "2027-01-21",
+    "endDate": "2027-01-21",
+    "lat": 48.319951,
+    "lng": 0.82397,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/15/7a15764b-14e8-3525-a00d-2e75d6d2dd72"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "moscow-death-brigade-veuves",
     "name": "Moscow Death Brigade + Veuves",
     "city": "Tours",
@@ -373,6 +392,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/15/a1a5e1d6-ac57-3da9-b5cd-0f366601cfb8"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "reveillon-de-la-saint-sylvestre-au-rouge-cigale-cafe",
+    "name": "Réveillon de la Saint-Sylvestre au Rouge Cigale Café",
+    "city": "Puy-l'Évêque",
+    "region": null,
+    "description": "<p>Le Rouge Cigale Café vous invite à célébrer le passage à la nouvelle année sous le signe du disco",
+    "startDate": "2026-12-31",
+    "endDate": "2026-12-31",
+    "lat": 44.5037248,
+    "lng": 1.1380283,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/22/b57c556e-b073-38bd-85eb-bcdb5c7a32de"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -470,25 +508,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/23/6dd74603-57ab-3de2-8876-9522a6240d8a"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "concert-amsha-chants-du-monde",
-    "name": "Concert Amsha: chants du monde",
-    "city": "Vergt",
-    "region": null,
-    "description": "AMSHA propose un voyage musical immersif où les chants du monde rencontrent les percussions tribales et les sonorités électro. Entre traditions, mélodies nomades et créations contemporaines, voix, guitares et rythmes entraînants se mêlent pour offrir un concert vibrant et festif, invitant au partage",
-    "startDate": "2026-12-20",
-    "endDate": "2026-12-20",
-    "lat": 45.027834,
-    "lng": 0.7233775,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/7201cc03-9a66-386d-9f46-b1a97faf9ad9"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -646,6 +665,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "repair-cafe-electro",
+    "name": "Repair café électro",
+    "city": "Thiviers",
+    "region": null,
+    "description": "La Récréathiv vous propose Repair café électro. Venez avec vos appareils électroménagers endommagés et Rémi vous apprendra à réparer les petites pannes du quotidien!\nL'idée est d'apprendre à réparer ensemble afin de devenir plus autonome !",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "lat": 45.4194642,
+    "lng": 0.9227182,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/eb53c5d1-6042-356e-8cad-bd8f35561c6c"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "gravity-other-myths",
@@ -817,6 +855,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/28/5f7e4f5f-4a16-3011-b95d-ee5af7f7c0f5"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "effet-mer-winter",
+    "name": "EFFET.MER Winter",
+    "city": "Mers-les-Bains",
+    "region": null,
+    "description": "De la house à la techno, de la trace aux sonorités les plus puissantes de la hard dance et du hardstyle, tous les univers électroniques seront représentés pour faire vibrer le Pavillon des Bains jusqu'au bout de la nuit. \nPour cette première édition hivernale, les organisateurs ont décidé de frapper fort avec l'annonce d'une tête d'affiche internationale : RAN-D ! A ses côtés : Etienne Deejay, Valentin, Eddie Nitro et The Store Chopper.\nUne soirée pensée pour les amateurs de musiques électroniques, les passionnés de festivals et tous ceux qui souhaitent simplement venir faire la fête !",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-06",
+    "lat": 50.0668376,
+    "lng": 1.3843937,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/60c25a6e-139a-3700-8170-ba231f3e18ed"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2142,25 +2199,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "bra-v-electro-sessions-decembre-dj-set-electro-house-groove",
-    "name": "Bra'V Electro Sessions décembre : DJ set Electro House / Groove",
-    "city": "Ribeauvillé",
-    "region": null,
-    "description": "Une soirée électro placée sous le signe du groove avec Ben Brown, Cam et Aftrpltz aux platines pour des sets House, Techno et Funk !",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "lat": 48.1891234,
-    "lng": 7.3391764,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/5/c805c4d4-da84-393f-a995-096d3845c1a4"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "hofesh-schechter",
     "name": "HOFESH SCHECHTER",
     "city": "Perpignan",
@@ -2587,25 +2625,6 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
-    "slug": "belle-pente-open-air-gratuit",
-    "name": "BELLE PENTE # Open Air GRATUIT",
-    "city": "Fougères",
-    "region": "Bretagne",
-    "description": "BELLE PENTE, n'est-ce pas ?! Alors, on fonce en direction de l'event du dimanche 20 décembre qu'on attend impatiemment pour descendre tout schuss sur la House, la Tech House et le Hard Groove !!…",
-    "startDate": "2026-12-20",
-    "endDate": "2026-12-20",
-    "lat": 48.354115,
-    "lng": -1.202045,
-    "officialUrl": "https://openagenda.com/shotgun/events/belle-pente-open-air-gratuit",
-    "sources": [
-      "https://openagenda.com/shotgun/events/belle-pente-open-air-gratuit"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
-  },
-  {
     "slug": "new-year-brest-cuften-klara-pti-lu-luna",
     "name": "NEW YEAR BREST | Cuften, Klåra, Pti Lü, Lunå",
     "city": "Brest",
@@ -3009,6 +3028,39 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
+    "slug": "brunch-electronik-bordeaux-2027",
+    "name": "Brunch Electronik Bordeaux 2027",
+    "city": "Bordeaux",
+    "address": "Place des Quinconces, 33000 Bordeaux",
+    "region": null,
+    "startDate": "2027-06-05",
+    "endDate": "2027-06-06",
+    "officialUrl": "https://ra.co/events/2613947",
+    "lineup": [
+      "Armin van Buuren",
+      "Artbat",
+      "Miss Monique",
+      "YOUNA",
+      "Leblanc",
+      "Nicolas Cuer",
+      "Mosimann",
+      "Bob Sinclar",
+      "Alex Wann",
+      "Notre Dame",
+      "Cassius",
+      "Emma B",
+      "Alice Youngling"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2613947"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
     "slug": "krom-matrakk-ktk-fenrick",
     "name": "KROM:  MATRAKK, KTK, Fenrick ",
     "city": "Strasbourg",
@@ -3046,6 +3098,8 @@
     "officialUrl": "https://ra.co/events/2563046",
     "lineup": [
       "angelboy",
+      "François X",
+      "Elise Massoni",
       "Jelena",
       "Katatonic Silentio",
       "Maemm",
@@ -3053,6 +3107,7 @@
       "Sepehr",
       "TWIENA",
       "1client",
+      "33Soleil",
       "EUROMAX DJ",
       "Itaho",
       "itako",
@@ -3256,32 +3311,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "gloria-jane-fitz-theo-muller-aasana-gti-b2b-combe-youl-lamoureux-taytay-b2b-l-i",
-    "name": "Gloria • Jane Fitz ~ Théo Muller ~ Aasana ~ GTI B2B Combe ~ Youl ~ Lamoureux ~ Taytay B2B L.I",
-    "city": "Nantes",
-    "address": "Macadam, 17 rue Jules Launey 44100 Nantes",
-    "region": null,
-    "startDate": "2026-12-20",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2553201",
-    "lineup": [
-      "Jane Fitz",
-      "Théo Muller",
-      "GTI",
-      "Combe",
-      "Youl",
-      "L.I (1)"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2553201"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "cheeseporn-de-l-an-neuf-nantes",
     "name": "Cheeseporn De L'an Neuf - Nantes",
     "city": "Haute-Goulaine",
@@ -3405,6 +3434,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "christmas-eve-rooftop-party",
+    "name": "Christmas Eve Rooftop Party",
+    "city": "Paris",
+    "address": "Skybar Paris Rooftop, 19 Rue du Commandant René Mouchotte",
+    "region": null,
+    "startDate": "2026-12-24",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2613816",
+    "lineup": [],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2613816"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "thunder-999999999-enfan-flkn",
     "name": "THUNDER: 999999999, ENFAN, FLKN, ",
     "city": "Paris",
@@ -3442,6 +3490,7 @@
     "lineup": [
       "SANTØS",
       "Creeds",
+      "ANXHELA",
       "Vieze Asbak"
     ],
     "genreVerified": true,
@@ -3716,7 +3765,7 @@
       "Zebulon"
     ],
     "genreVerified": true,
-    "isFestival": false,
+    "isFestival": true,
     "sources": [
       "https://ra.co/events/2608345"
     ],
