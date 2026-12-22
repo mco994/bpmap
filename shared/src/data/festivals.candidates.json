@@ -304,6 +304,633 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "soiree-du-14-juillet",
+    "name": "Soirée du 14 juillet",
+    "city": "Langeac",
+    "region": null,
+    "description": "Soirée du 14 juillet avec au programme repas/concert avec le groupe \"Les Insomniaques\", feux d’artifices et bal disco! Buvette et restauration sur place.",
+    "startDate": "2027-07-14",
+    "endDate": "2027-07-14",
+    "lat": 45.099053,
+    "lng": 3.497188,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/0d8caba4-1f32-3da8-bcd4-c6340d1a8c17"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "suzane-festival-europavox-2027",
+    "name": "Suzane | Festival Europavox 2027",
+    "city": "Clermont-Ferrand",
+    "region": null,
+    "description": "Suzane est une conteuse d’histoires vraies qui a choisi l’électro pour faire entendre sa voix.",
+    "startDate": "2027-06-25",
+    "endDate": "2027-06-25",
+    "lat": 45.786266,
+    "lng": 3.099771,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/0f09dbb5-f644-38d3-82c7-39a2b665a607"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
+  },
+  {
+    "slug": "ba-da-bom-festival",
+    "name": "Ba Da Bōm Festival",
+    "city": "Alleyras",
+    "region": null,
+    "description": "Le temps d’un week-end, ce lieu chargé de plus de 700 ans d’histoire vous invite à vivre une expérience unique mêlant OPEN AIR et CLUB TECHNO avec un cadre unique !\r\n\r\n(+ d'infos prochainement)",
+    "startDate": "2027-07-16",
+    "endDate": "2027-07-18",
+    "lat": 44.933235,
+    "lng": 3.674011,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/1a1ccaf8-6064-37fe-8f1d-34ffc3934c9f"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
+  },
+  {
+    "slug": "dub-meeting-48",
+    "name": "Dub Meeting #48",
+    "city": "Valence",
+    "region": null,
+    "description": "En Partenariat avec Dreadlyon Hi-Fi\r\n\r\nGARY CLUNK (Dub Stepper, Bordeaux)\r\n\r\nDUB MACHINIST (Dub Stepper, Bordeaux)\r\n\r\nJOE PILGRIM (Singjay, Valence)\r\n\r\nDREADLYON HI-FI (Roots Reggae Dub Sound System, Romans/Lyon)",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "lat": 44.928898,
+    "lng": 4.891791,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/2b83ce2f-f8c7-3e0b-b91a-35db7c0460af"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-nto-1ere-partie-after-club",
+    "name": "Concert - NTO + 1ère Partie + After Club",
+    "city": "La Rochelle",
+    "region": null,
+    "description": "De nombreux adjectifs ont été utilisés pour décrire la musique de NTO : techno progressive et electronica, mélodies émotionnelles. Une texture unique.",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "lat": 46.160208,
+    "lng": -1.215558,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/41c6afe1-c966-347f-91e2-c7640bf05d0e"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "fete-patronale-chavaniac-lafayette",
+    "name": "Fête patronale | Chavaniac-Lafayette",
+    "city": "Chavaniac-Lafayette",
+    "region": null,
+    "description": "Fête patronale à Chavaniac-Lafayette organisé par BALOCA 43 avec bal animé par disco Sandy, animations pour les enfants, concert de Laidback, buvette, concours de pétanque, repas et feux d'artifice.\r\nRéservation repas au 06 30 74 93 83.",
+    "startDate": "2027-08-22",
+    "endDate": "2027-08-22",
+    "lat": 45.15868,
+    "lng": 3.580308,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/42a118c1-bad5-3a12-8d47-f62255fb9362"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "exposition-frank-stella-minimal-maximal",
+    "name": "Exposition - Frank Stella. Minimal / Maximal",
+    "city": "Saint-Priest-en-Jarez",
+    "region": null,
+    "description": "“Frank Stella. Minimal / Maximal” est une rétrospective complète et inédite consacrée à l’artiste américain Frank Stella, réunissant des œuvres monumentales emblématiques de son parcours.",
+    "startDate": "2026-06-27",
+    "endDate": "2027-01-03",
+    "lat": 45.469491,
+    "lng": 4.373674,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/4309e2d8-8d84-3404-b34e-61eb259a2fa4"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "concert-kaaris",
+    "name": "Concert - Kaaris",
+    "city": "Saint-Denis",
+    "region": null,
+    "description": "Depuis plus de dix ans, Kaaris s'impose comme l'une des figures les plus marquantes et incontournables du rap français. Après avoir SOLD OUT l'Accor Arena x2 en 2024 et La Défense Arena en 2025, le roi du hardcore voit plus grand que jamais !",
+    "startDate": "2027-05-22",
+    "endDate": "2027-05-22",
+    "lat": 48.924666,
+    "lng": 2.360184,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/483f71f6-4309-3709-8443-c4ee14a1c664"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "inferno-la-derniere-nuit-du-disco",
+    "name": "INFERNO - La dernière nuit du Disco",
+    "city": "Décines-Charpieu",
+    "region": null,
+    "description": "Inferno – La dernière nuit du disco sera en représentation exceptionnelle à la FIDUCIAL Astéria de Lyon Décines le 23 avril 2027.",
+    "startDate": "2027-04-23",
+    "endDate": "2027-04-23",
+    "lat": 45.76843,
+    "lng": 4.979889,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/4b565710-fa3a-351b-af20-04bdbdb25bba"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "fete-de-port-maubert-brocante",
+    "name": "Fête de Port Maubert - Brocante",
+    "city": "Saint-Fort-sur-Gironde",
+    "region": null,
+    "description": "Traditionnelle fête de Port Maubert avec brocante et vide-greniers, balades à dos d'ânes, baptême de voile, visite guidée du port., majorettes et batterie fanfare, bal disco et feu d'artifice.",
+    "startDate": "2027-08-15",
+    "endDate": "2027-08-15",
+    "lat": 45.429055,
+    "lng": -0.756056,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/4d654997-7606-311a-b3d4-2b7392659de3"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-photons-romane-santarelli-electro-organique",
+    "name": "Concert : PHOTONS + Romane Santarelli (électro organique)",
+    "city": "Romans-sur-Isère",
+    "region": null,
+    "description": "Inspiré par les nuits berlinoises, Photons construit un univers où piano, guitare, contrebasse et batterie empruntent les chemins de la house et de la techno.",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "lat": 45.043415,
+    "lng": 5.043912,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/5089541d-7f88-3e59-99e1-e9ec467d8dcf"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "concert-maquina-frenzee-1ere-partie",
+    "name": "Concert - Maquina + Frenzee + 1ère Partie",
+    "city": "La Rochelle",
+    "region": null,
+    "description": "Avec derrière eux une impressionnante réputation de bêtes de live, Maquina. assurent leur place dans la noise en mêlant krautkrock débridé au martèlement de la techno industrielle et ce, sans la présence du moindre synthé.",
+    "startDate": "2027-05-29",
+    "endDate": "2027-05-29",
+    "lat": 46.160208,
+    "lng": -1.215558,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/5155e620-0f72-3a83-a632-3787c3c4a658"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "spectacle-la-chose-epopee-electro-graphyk",
+    "name": "Spectacle \"La chose\" Epopée électro graphyk",
+    "city": "Ruffec",
+    "region": null,
+    "description": "Par une nuit d’orage, dans le laboratoire d’un savant un peu fou, une créature inachevée prend vie. En quête d’identité, « la Chose » part à la découverte du monde, de personnes et apprend peu à peu à se construire.",
+    "startDate": "2027-04-09",
+    "endDate": "2027-04-09",
+    "lat": 46.030033,
+    "lng": 0.199845,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/53388d3d-7f4a-3638-9a69-893b91e3ebbb"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "complet-mosimann-piazza-lizy-o-lac-winter-edition",
+    "name": "- COMPLET - Mosimann, Piazza, Lizy - Ō Lac Winter Edition",
+    "city": "Châteauneuf-sur-Isère",
+    "region": null,
+    "description": "Cette année, Mosimann en tête d’affiche, pour un extended Techno Set exclusif de 3 heures. Un format rare, pensé pour lui laisser le temps de déployer pleinement son univers et offrir au public une véritable expérience immersive.",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-06",
+    "lat": 45.002806,
+    "lng": 4.898399,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/53e24e6e-0218-3f86-81be-3a6e256d9807"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "concert-triton-musiques-actuelles",
+    "name": "Concert Triton / Musiques actuelles",
+    "city": "Chadrac",
+    "region": null,
+    "description": "Les élèves des Musiques Actuelles des Les Ateliers des Arts Conservatoire montent sur scène pour des concerts électro-éclectiques mêlant compositions et reprises. Venez nombreux en profiter et les encourager !",
+    "startDate": "2027-03-23",
+    "endDate": "2027-06-25",
+    "lat": 45.061049,
+    "lng": 3.905256,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/6a1246d6-8915-3352-b8f9-5af5f109121f"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "aupinard",
+    "name": "Aupinard",
+    "city": "Nîmes",
+    "region": null,
+    "description": "Bienvenue dans le spleen social tour (bossa nova / electro / soul)",
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-07",
+    "lat": 43.855801,
+    "lng": 4.405894,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/6c3e0d08-a7f3-38a1-ab30-56a7c84aa7d7"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "french-touch-faure-debussy-ravel-et-improvisations-ensemble-dulci-jubilo",
+    "name": "French Touch : Fauré, Debussy, Ravel… et improvisations – Ensemble Dulci Jubilo",
+    "city": "Montauban",
+    "region": null,
+    "description": "Et si la « French Touch » était née il y a plus d’un siècle ?",
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-05",
+    "lat": 44.016569,
+    "lng": 1.347599,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/6c5098dc-6b4a-3bb2-8f40-4eea424b02a6"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "chistera-cie-les-mauvaises-gens",
+    "name": "Chistera - Cie Les Mauvaises Gens",
+    "city": "Rouillac",
+    "region": null,
+    "description": "Chistera- Cie Les Mauvaises Gens\r\nSam. 13 février à 18h au Club-House du Stade Pierre Bonneau de Rouillac\r\nDim. 14 février à 15h30\r\nAu Club-House du Stade des Rochers de Soyaux",
+    "startDate": "2027-02-13",
+    "endDate": "2027-02-13",
+    "lat": 45.778855,
+    "lng": -0.067495,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/6d70148e-e051-30d9-89cb-f735ab8b7956"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-black-box-club",
+    "name": "Concert : Black Box Club",
+    "city": "Valence",
+    "region": null,
+    "description": "En partenariat avec Bon.Soir\r\n\r\nNEVERMIND (Trance, Paris)\r\n\r\nVADIM KREY (Trance, Bon.Soir/Lyon)\r\n\r\nDJ CONTEST",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-15",
+    "lat": 44.928898,
+    "lng": 4.891791,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/a42c4389-51ff-3c88-b282-5d4b0e837580"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "electro-deluxe-concert",
+    "name": "Electro Deluxe - Concert",
+    "city": "Rouillac",
+    "region": null,
+    "description": "Electro Deluxe\r\nVen. 12 mars 20h30\r\nTout public\r\nTarif plein : 26€\r\nTarif CE : 24€\r\nTarif réduit : 22€\r\nTarif – 16 ans : 15€\r\nApéro spectacle : 37€ sur réservation, rdv à 18h30 au Chai 27",
+    "startDate": "2027-03-12",
+    "endDate": "2027-03-12",
+    "lat": 45.774689,
+    "lng": -0.067829,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/a903d4f0-819e-3416-b830-d95cd33388a2"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-linlin-1ere-partie",
+    "name": "Concert - LinLin + 1ère Partie",
+    "city": "La Rochelle",
+    "region": null,
+    "description": "LinLin est une artiste à l'univers radical. Révélée par Disco Inferno, un premier album acclamé jusque dans les colonnes de Pitchfork, elle s'est imposée comme l'une des figures les plus singulières de la scène française.",
+    "startDate": "2027-11-05",
+    "endDate": "2027-11-05",
+    "lat": 46.160208,
+    "lng": -1.215558,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/b592a62d-330f-30bc-ad3c-e33511c65e2d"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-triangle-des-bermudes",
+    "name": "Concert - Triangle des Bermudes",
+    "city": "Saint-Denis",
+    "region": null,
+    "description": "C’est l’énergie de 3 amis d’enfance qui font danser la France au rythme de l’afro, de la house et des sonorités urbaines. Porté par des hits imparables et une présence scénique explosive, le trio transforme chaque concert en une grande fête collective !",
+    "startDate": "2028-08-26",
+    "endDate": "2028-08-26",
+    "lat": 48.924666,
+    "lng": 2.360184,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/bd1737ba-59cb-3b1c-ab7f-3733ac21a419"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "cirque-fun-n-1",
+    "name": "Cirque : Fun N°1",
+    "city": "Rochefort",
+    "region": null,
+    "description": "Fun n°1 propose un spectacle de cirque alliant acrobaties, musique électro-rock live, costumes fantaisistes et humour, porté par onze artistes.",
+    "startDate": "2027-05-11",
+    "endDate": "2027-05-14",
+    "lat": 45.93145,
+    "lng": -0.965123,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/c1518a02-60db-3445-b400-e59e4fcf4343"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "concert-dark-energy",
+    "name": "Concert : Dark Energy",
+    "city": "Valence",
+    "region": null,
+    "description": "Soirée proposée par Intergalactic.\r\n\r\nLeMO SPARROW (Acid Tribecore/Acidcore/Valence), MISS’MEL (Acid Techno, Intergalactic 07), ACSOFT (Techno, Intergalactic 07)",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-30",
+    "lat": 44.928898,
+    "lng": 4.891791,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/c8c65933-1a38-33b5-999d-78193f3a1b3b"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "josie-dub-session",
+    "name": "Josie - Dub session",
+    "city": "Les Avanchers-Valmorel",
+    "region": null,
+    "description": "Rendez-vous pour une soirée dub simple et conviviale à la salle Rencontres & Musique. ... sera aux platines pour faire vibrer la salle toute la soirée.",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "lat": 45.460437,
+    "lng": 6.443505,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/ce93fcd9-bd7b-3bb0-b47b-60e5623eccf0"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "soirees-a-theme-au-cabaret-domaine-de-la-laigne",
+    "name": "Soirées à thème au Cabaret Domaine de la Laigne",
+    "city": "Sainte-Lheurine",
+    "region": null,
+    "description": "Programme riche en évènements au Domaine de la Laigne à Ste Lheurine : avec déjeuners spectacle, dîners spectacle, soirées disco et déjeuners musette dansants.",
+    "startDate": "2026-11-06",
+    "endDate": "2027-01-01",
+    "lat": 45.533366,
+    "lng": -0.342097,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/d19c49c8-6b8c-3886-8f81-a6e46bf393a5"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "cine-opera-ou-ballet-representation-sur-grand-ecran",
+    "name": "Ciné-Opéra ou Ballet - Représentation sur grand écran",
+    "city": "Jonzac",
+    "region": null,
+    "description": "Retransmission du Royal Opera House de Londres. Le cinéma Le Familia projette, parfois en direct, les plus beaux ballets ou opéras joués en Europe.",
+    "startDate": "2026-11-10",
+    "endDate": "2027-05-25",
+    "lat": 45.44529,
+    "lng": -0.434858,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/d5d2c5d0-0c27-3537-afba-7009fad31908"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "genre électro non confirmé"
+  },
+  {
+    "slug": "french-touch-made-in-germany-par-immo",
+    "name": "French touch, made in Germany par IMMO",
+    "city": "Saujon",
+    "region": null,
+    "description": "Spectacle \"French touch, made in germany\" par l'artiste IMMO, Spectacle tout public, humour et arts du cirque avec un artiste allemand mettant en scène les clichés de la culture franco-allemande avec beaucoup de dérision.",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "lat": 45.681827,
+    "lng": -0.932313,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/d75a4029-76a8-3392-9846-1ae23e37ab99"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "spectacle-french-touch-made-in-germany",
+    "name": "Spectacle \"French touch made in Germany\"",
+    "city": "Yzeure",
+    "region": null,
+    "description": "Lorsqu’un Allemand en sandales-chaussettes s’amuse des clichés français, c’est toute une salle qui rit de bon cœur.",
+    "startDate": "2027-05-21",
+    "endDate": "2027-05-21",
+    "lat": 46.552165,
+    "lng": 3.365236,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/da38e543-7026-3895-aff6-0a2929b0c8a4"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-electro-au-chateau-de-fontainebleau",
+    "name": "Concert électro au Château de Fontainebleau",
+    "city": "Fontainebleau",
+    "region": null,
+    "description": "Pour sa troisième année consécutive, la musique électro s’invite au château de Fontainebleau le temps d’une soirée inédite et hors du temps.",
+    "startDate": "2027-09-11",
+    "endDate": "2027-09-11",
+    "lat": 48.401787,
+    "lng": 2.699517,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/f343c8da-e291-3b1f-950f-68a1a85d6042"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "noel-minitel-festival-europavox-2027",
+    "name": "Noël Minitel | Festival Europavox 2027",
+    "city": "Clermont-Ferrand",
+    "region": null,
+    "description": "Noël Minitel, c’est l’art de transformer une rave en kermesse complètement déjantée. DJ set à la croisée de la tekno, du disco et du hardstyle, il navigue entre CD et vinyles pour construire des sets aussi imprévisibles que festifs.",
+    "startDate": "2027-06-27",
+    "endDate": "2027-06-27",
+    "lat": 45.77167,
+    "lng": 3.078363,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/f433257f-6696-3160-90be-305964bb05e9"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
+  },
+  {
+    "slug": "stereoparc-festival",
+    "name": "Stereoparc festival",
+    "city": "Rochefort",
+    "region": null,
+    "description": "Festival électro.",
+    "startDate": "2027-07-23",
+    "endDate": "2027-07-24",
+    "lat": 45.940163,
+    "lng": -0.955939,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/f9dd6f16-6b8b-3ea7-9445-8912ed808b5c"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "doublon (déjà en base)"
+  },
+  {
+    "slug": "complet-danse-prelude-saison-romans-scenes-26-27",
+    "name": "COMPLET / Danse : Prélude - Saison Romans Scènes 26-27",
+    "city": "Romans-sur-Isère",
+    "region": null,
+    "description": "Dans le cadre de Danse au Fil d'avril !\r\n\r\nKader Attou I Cie Accrorap\r\nPièce chorégraphique pour 9 danseur.seuses\r\n\r\nAprès Danser Casa, Kader Attou revient aux Cordeliers avec Prélude : une rencontre entre la musique électro et l'énergie brute de 9 danseurs.",
+    "startDate": "2027-04-30",
+    "endDate": "2027-04-30",
+    "lat": 45.044276,
+    "lng": 5.053122,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/fd4c7365-b832-3993-b955-f1cf7f9ff259"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "animations-enfants-magic-momes-fun-house",
     "name": "Animations Enfants - Magic Mômes - Fun House",
     "city": "Neufchâtel-Hardelot",
@@ -1261,6 +1888,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "bal-monstre",
+    "name": "Bal monstre",
+    "city": "Colombelles",
+    "region": null,
+    "description": "Entrez dans l’univers déjanté des monstres sud-américains ! Au programme : musiques électro, danses, rires et créatures fantastiques. Enfilez votre plus beau déguisement et venez faire la fête !\n\nÀ partir de 6 ans, sur réservation.",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "lat": 49.2055944,
+    "lng": -0.2979433,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/30/c0ecf70e-4027-3471-bf88-08f4a7f264f3"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "danse-rave-lucid",
@@ -3098,8 +3744,6 @@
     "officialUrl": "https://ra.co/events/2563046",
     "lineup": [
       "angelboy",
-      "François X",
-      "Elise Massoni",
       "Jelena",
       "Katatonic Silentio",
       "Maemm",
@@ -3479,6 +4123,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "sunday-rooftop-experience",
+    "name": "Sunday Rooftop Experience",
+    "city": "Paris",
+    "address": "Skybar Paris Rooftop, 19 Rue du Commandant René Mouchotte",
+    "region": null,
+    "startDate": "2026-12-27",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2614595",
+    "lineup": [],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2614595"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "illusion-nye-xxl-rave-creeds-vieze-asbak-rooler-sant-s-dikke-baap",
     "name": "Illusion Nye XXL Rave: Creeds Vieze Asbak  Rooler SANTØS Dikke Baap",
     "city": "Villebon-sur-Yvette",
@@ -3531,30 +4194,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "illusion-nye-xxl-rave-vieze-asbak-creeds-rooler-schlasherz",
-    "name": "Illusion Nye Xxl Rave: Vieze Asbak Creeds Rooler Schlasherz",
-    "city": "Paris",
-    "address": null,
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2600311",
-    "lineup": [
-      "Vieze Asbak",
-      "Creeds",
-      "SANTØS",
-      "Geerson"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2600311"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "ma-soeur-j-ai-rate-les-douze-bisous-de-minuit",
     "name": "Ma Soeur, J'ai Raté Les Douze Bisous De Minuit !",
     "city": "Paris",
@@ -3584,6 +4223,30 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
+    "slug": "illusion-nye-xxl-rave-vieze-asbak-creeds-rooler-schlasherz",
+    "name": "Illusion Nye Xxl Rave: Vieze Asbak Creeds Rooler Schlasherz",
+    "city": "Paris",
+    "address": null,
+    "region": null,
+    "startDate": "2026-12-31",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2600311",
+    "lineup": [
+      "Vieze Asbak",
+      "Creeds",
+      "SANTØS",
+      "Geerson"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2600311"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "virage-winter-rave-x-galop-galop",
     "name": "Virage Winter Rave x Galop Galop",
     "city": "Paris",
@@ -3611,6 +4274,32 @@
     "lng": null,
     "source": "dice",
     "eventType": null,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "es-mi-momento-audrey-danza-belaria-b2b-zimmer-clinique-lacuna-live-rivka-b2b-fantasia",
+    "name": "Es Mi Momento: Audrey Danza, Belaria B2B Zimmer, Clinique Lacuna (live), Rivka B2B Fantasia",
+    "city": "Paris",
+    "address": "La Station - Gare des Mines, 29 avenue de la Porte d’Aubervilliers Paris",
+    "region": null,
+    "startDate": "2027-01-08",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2608958",
+    "lineup": [
+      "Audrey Danza",
+      "Belaria",
+      "Zimmer",
+      "Clinique Lacuna",
+      "Rivka",
+      "Fantasia"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2608958"
+    ],
+    "status": "announced",
+    "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
@@ -3656,6 +4345,33 @@
     "isFestival": false,
     "sources": [
       "https://ra.co/events/2608674"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "satabass-x-scheissmukke",
+    "name": "SATABASS X SCHEISSMUKKE",
+    "city": "Paris",
+    "address": "La Péniche Cinéma, Metro Porte de la Villette 59 bd Mc Donald 75019",
+    "region": null,
+    "startDate": "2027-01-09",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2610583",
+    "lineup": [
+      "Casimir (2)",
+      "degen",
+      "Dreimal T",
+      "Schönfeld (2)",
+      "SIWAL",
+      "TATSUYA",
+      "Zarling"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2610583"
     ],
     "status": "announced",
     "needsReview": true,
@@ -3794,8 +4510,7 @@
       "https://dice.fm/event/6b16ca8745e8810001e936e7",
       "https://dice.fm/event/6b16c9017d5b1a0001a25786",
       "https://dice.fm/event/6b16ca875b0b0e00014c725e",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25787",
-      "https://dice.fm/event/6b16ca875b0b0e00014c725f"
+      "https://dice.fm/event/6b16c9017d5b1a0001a25787"
     ],
     "status": "announced",
     "needsReview": true,
