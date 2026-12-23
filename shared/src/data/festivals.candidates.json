@@ -152,6 +152,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "concert-mania-the-abba-tribute",
+    "name": "Concert MANIA, THE ABBA TRIBUTE",
+    "city": "Amnéville",
+    "region": null,
+    "description": "RICHARD WALTER PRODUCTIONS est fier d’accueillir à nouveau ABBA MANIA, le Tribute Band d’ABBA le plus reconnu dans le monde, dans sa série de spectacles LE CONCERT EXTRAORDINAIRE.\n\n« MANIA » est l’incarnation saisissante et plus vraie que nature d’un des groupes les plus Mythiques des « Années 80 » et symbolise à lui seul une époque que nous n’avons jamais cessé de vénérer.\n« MANIA » reste en effet fidèle aux moindres détails : instruments, éclairages, chorégraphies,\nsemelles compensées, paillettes et boules disco… jusqu’à l’accent suédois pour mieux vous emporter dans l’univers d’ABBA !\n\nDurant deux heures d’un spectacle à couper le souffle, venez revivre, chanter et danser au son de leurs tubes éternels : Money Money Money – Waterloo, Gimme, Gimme, Gimme – Dancing Queen – SOS, et bien d’autres encore… Venez faire la fête et vous installer à bord d’une formidable machine à remonter le temps !\nAmbiance Garantie !",
+    "startDate": "2027-12-17",
+    "endDate": "2027-12-17",
+    "lat": 49.2455344158097,
+    "lng": 6.12807248941041,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/c3b4872b-5a1b-3f2d-889b-63a4bae3d664"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "grand-show-cocktail-de-nuit",
     "name": "Grand Show Cocktail de nuit",
     "city": "Hagondange",
@@ -359,6 +378,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
+  },
+  {
+    "slug": "electro-lab-7",
+    "name": "Electro Lab#7",
+    "city": "Rochefort",
+    "region": null,
+    "description": "ELECTRO LAB’ # 7\r\nConcerts dans le cadre de la saison du LABO - Communauté d'Agglomération Rochefort Océan",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-03",
+    "lat": 45.943564,
+    "lng": -0.954905,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/1f0fa09c-b305-3ec5-b215-744326eefcc2"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "dub-meeting-48",
@@ -2598,8 +2636,8 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "body-horror",
-    "name": "Body Horror",
+    "slug": "body-horror-nerves",
+    "name": "Body Horror + Nerves",
     "city": "Le Mans",
     "region": null,
     "description": "Body Horror, formé à Tottenham en 2016, mêle post-punk et influences rave londoniennes. Leur son novateur associe beats industriels et guitares incisives, salué par Steve Lamacq de BBC Radio 6.",
@@ -3744,6 +3782,8 @@
     "officialUrl": "https://ra.co/events/2563046",
     "lineup": [
       "angelboy",
+      "François X",
+      "Elise Massoni",
       "Jelena",
       "Katatonic Silentio",
       "Maemm",
