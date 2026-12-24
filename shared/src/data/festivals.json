@@ -1185,14 +1185,41 @@
     ]
   },
   {
+    "id": "chaos-nocturne-festival",
+    "slug": "chaos-nocturne-festival",
+    "name": "Chaos Nocturne Festival",
+    "description": "",
+    "startDate": "2027-02-06",
+    "endDate": null,
+    "lat": 43.282,
+    "lng": 5.405,
+    "city": "Marseille",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2615856",
+    "status": "announced",
+    "eventType": "festival",
+    "sources": [
+      "https://ra.co/events/2615856"
+    ]
+  },
+  {
     "id": "the-unlimited-festival-10-years",
     "slug": "the-unlimited-festival-10-years",
     "name": "The Unlimited Festival — 10 Years",
     "description": "",
     "startDate": "2027-03-25",
     "endDate": "2027-03-29",
-    "lat": 45.92404,
-    "lng": 6.86924,
+    "lat": 45.94448,
+    "lng": 6.8951,
     "city": "Chamonix",
     "region": "Auvergne-Rhône-Alpes",
     "organizer": null,

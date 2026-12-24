@@ -418,8 +418,8 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "concert-nto-1ere-partie-after-club",
-    "name": "Concert - NTO + 1ère Partie + After Club",
+    "slug": "concert-nto-valentine-groove-mld-hyperbaudet-dj-set",
+    "name": "Concert - NTO + Valentine Groove + MLD + Hyperbaudet DJ Set",
     "city": "La Rochelle",
     "region": null,
     "description": "De nombreux adjectifs ont été utilisés pour décrire la musique de NTO : techno progressive et electronica, mélodies émotionnelles. Une texture unique.",
@@ -434,7 +434,7 @@
     "genreVerified": false,
     "status": "announced",
     "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "fete-patronale-chavaniac-lafayette",
@@ -677,6 +677,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/13/6d70148e-e051-30d9-89cb-f735ab8b7956"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "jorja-smith",
+    "name": "Jorja Smith",
+    "city": "Décines-Charpieu",
+    "region": null,
+    "description": "La chanteuse britannique se produira sur la scène de la LDLC Arena. Elle y présentera son univers musical teinté de R&B, UK garage et afro-house, dans le cadre de son projet autour de l'album What Are The Odds.",
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-24",
+    "lat": 45.76843,
+    "lng": 4.979889,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/7e305aee-4fd3-3a7e-b377-b255fe40864a"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1755,25 +1774,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "mix-dj-disco-doudoune",
-    "name": "Mix DJ Disco Doudoune",
-    "city": "Troyes",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-23",
-    "lat": 48.297264,
-    "lng": 4.074398,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/3/207858fd-b750-32f1-9cf2-8ef28ba853f7"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "nuits-de-champagne-soiree-electro-avec-mosimann-upsilone-et-dove-mleh",
     "name": "Nuits de Champagne // Soirée Electro avec Mosimann, Upsilone et Dove MLEH",
     "city": "Troyes",
@@ -1890,8 +1890,8 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "musique-jazz-et-electro",
-    "name": "Musique Jazz et Electro",
+    "slug": "musique-jazz-et-electro-yom-et-ceccaldi",
+    "name": "Musique Jazz et Electro \"Yom et Ceccaldi\"",
     "city": "Saint-Valery-en-Caux",
     "region": null,
     "description": "",
@@ -2270,25 +2270,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "nouvel-an-soul-nation-soul-francky-2000-soiree-disco",
-    "name": "Nouvel An : Soul Nation (Soul) - Francky 2000 (Soirée disco)",
-    "city": "Quimperlé",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 47.8706345,
-    "lng": -3.5528165,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/38/01d8f502-f973-3b49-a3c3-1e0b55eaa02b"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "concert-baast-musique-pop-electro",
     "name": "Concert - Baäst (Musique pop électro)",
     "city": "Clohars-Carnoët",
@@ -2327,23 +2308,23 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "soiree-disco-electro-vincho",
-    "name": "Soirée disco-électro-vincho !",
-    "city": "Tréguier",
+    "slug": "concert-dub-ar-puns-kren-douar-sound-system-sub-ground-connexion",
+    "name": "Concert DUB AR PUNS : Kren Douar Sound System / Sub Ground Connexion",
+    "city": "Châteaulin",
     "region": null,
     "description": "",
-    "startDate": "2026-12-23",
-    "endDate": "2026-12-23",
-    "lat": 48.78708,
-    "lng": -3.22667,
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-30",
+    "lat": 48.20724,
+    "lng": -4.06439,
     "officialUrl": null,
     "sources": [
-      "https://data.datatourisme.fr/38/c52416e8-a723-3c62-b3a6-ef7c7df884cb"
+      "https://data.datatourisme.fr/38/9e6e7a08-5386-323a-b0aa-3f17d3088cb4"
     ],
     "genreVerified": false,
     "status": "announced",
     "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "nuit-electro-du-mezo-yuksek",
@@ -2358,6 +2339,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/38/e1903087-7f5b-3939-ac0e-6faf2ec818c4"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "nouvel-an-soiree-disco-boule-a-facettes-geante",
+    "name": "Nouvel an : Soirée Disco - boule à facettes géante",
+    "city": "Quimperlé",
+    "region": null,
+    "description": "",
+    "startDate": "2026-12-31",
+    "endDate": "2026-12-31",
+    "lat": 47.8706346,
+    "lng": -3.5528503,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/38/fdf857bb-7b54-34a7-a920-762a8436b0fe"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -3208,6 +3208,25 @@
     "status": "announced",
     "needsReview": true,
     "isFestival": false,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "pulse-100-live-3",
+    "name": "PULSE 100% LIVE #3",
+    "city": "Quimper",
+    "region": "Bretagne",
+    "description": "PULSE 100 % LIVE #3 · 26 et 27 février 2027 · Quimper La dernière nuit de PULSE se joue au Novomax. Trois lives électroniques, trois approches de la machine : les séquences de Nomenklatür, la techno…",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-28",
+    "lat": 47.994732,
+    "lng": -4.097196,
+    "officialUrl": "https://openagenda.com/shotgun/events/pulse-100percent-live-3",
+    "sources": [
+      "https://openagenda.com/shotgun/events/pulse-100percent-live-3"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
@@ -4096,28 +4115,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "we-are-rave-nivk-mez-ennemi-nyx",
-    "name": "We Are Rave: Nivk, Mez, Ennemi, Nyx",
-    "city": "Paris",
-    "address": "Rex Club, 5 boulevard Poissonnière; 75002; Paris; France",
-    "region": null,
-    "startDate": "2026-12-23",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2584872",
-    "lineup": [
-      "Mez (US)",
-      "Nyx"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2584872"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "christmas-eve-rooftop-party",
     "name": "Christmas Eve Rooftop Party",
     "city": "Paris",
@@ -4314,6 +4311,32 @@
     "lng": null,
     "source": "dice",
     "eventType": null,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "pisica-trancy-institute-w-trancemaster-krause-more",
+    "name": "Pisica: Trancy Institute W/ Trancemaster Krause & More",
+    "city": "Paris",
+    "address": "Dojo de Paris, 21 Av. de la Prte de Châtillon",
+    "region": null,
+    "startDate": "2027-01-08",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2616339",
+    "lineup": [
+      "3LEEZA",
+      "Nyco (FR)",
+      "Hurts",
+      "Nyra",
+      "SATYS FYRE",
+      "Saar (FR)"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2616339"
+    ],
+    "status": "announced",
+    "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
@@ -4550,7 +4573,8 @@
       "https://dice.fm/event/6b16ca8745e8810001e936e7",
       "https://dice.fm/event/6b16c9017d5b1a0001a25786",
       "https://dice.fm/event/6b16ca875b0b0e00014c725e",
-      "https://dice.fm/event/6b16c9017d5b1a0001a25787"
+      "https://dice.fm/event/6b16c9017d5b1a0001a25787",
+      "https://dice.fm/event/6b16ca875b0b0e00014c725f"
     ],
     "status": "announced",
     "needsReview": true,
