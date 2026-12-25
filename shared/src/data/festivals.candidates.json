@@ -988,25 +988,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "animations-enfants-magic-momes-fun-house",
-    "name": "Animations Enfants - Magic Mômes - Fun House",
-    "city": "Neufchâtel-Hardelot",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-21",
-    "endDate": "2026-12-24",
-    "lat": 50.619072,
-    "lng": 1.642977,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/14/f6384e9a-5146-3102-9560-9bf9caa9088a"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "cocorico-electro-2027",
     "name": "Cocorico Electro 2027",
     "city": "La Ferté-Saint-Aubin",
@@ -1119,6 +1100,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "soiree-electro-protokseed-a5km-julian-wild-guests",
+    "name": "{Soirée électro} Protokseed + A5KM + Julian Wild + guests",
+    "city": "Périgueux",
+    "region": null,
+    "description": "",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-03",
+    "lat": 45.1999849,
+    "lng": 0.6980771,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/23/19aa03a3-4902-35d9-a5f3-e5fdc2a23dc0"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "soiree-techno-euphonic-boulevard",
@@ -1508,13 +1508,13 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "nocturne-1000-morceaux",
-    "name": "Nocturne « 1000 Morceaux »",
+    "slug": "nocturne-1-000-morceaux",
+    "name": "Nocturne « 1 000 morceaux »",
     "city": "Villeneuve-d'Ascq",
     "region": null,
-    "description": "\"1000 Morceaux\" est le nouveau rendez-vous nocturne du LaM.  \n  \nPensé comme un format vivant et participatif entièrement gratuit, de 19h à 23h, \"1000 Morceaux\" invite à découvrir le LaM autrement. \n\nChaque soirée compose un nouvel assemblage : une scène ouverte, une performance contemporaine et un DJ set se succèdent pour faire du musée un lieu d’expériences, de rencontres et de création, en résonance avec sa collection.  \nUn format artistique et festif qui mêle participation du public, découverte des collections autrement et moment convivial, avec bar et petite restauration sur place. Les trois premières éditions sont organisées en partenariat avec l’Aéronef, qui en assure la programmation musicale.\n\n**Programmation** \n\n**02.12.26**\n\n*   Scène ouverte par les étudiant.es du **Centre de Formation des Musiciens Intervenants de l'Université de Lille**, avec des créations collectives inédites en dialogue avec les œuvres (19h10, 20h et 21h10)\n*   Performances _Flags Parade_ et _100 looks_ de **Darius Dolatyari-Doladoust**, conçue lors de sa résidence au LaM et mêlant arts visuels, textile et chorégraphie (19h30 et 20h20)\n*   Set de la DJ et productrice iranienne **Nesa Azadikhah**, entre house, techno et trance (21h45)\n\nDes visites \"flash\" du musée sont proposées entre 19h15 et 21h30\n\nFood & drinks sont proposés par _Pigments Café_\n\n_En partenariat avec L'Aéronef_  \n \n\n**03.02.27** \n\n*   Scène ouverte par le collectif de danse hip-hop lillois **La Bâtisse** \n*   Performances de :\n    *   **Nogass**, duo de danse contemporaine,\n    *   **Rojej** mêlant danse et gestuelle martiale,\n    *   **Kanti** qui transforme la danse hip-hop en acte pictural,\n    *   **Vogue in Lille** \n    *   **Sacha Bandidas**\n*   DJ set de **DJ T-Sia**\n\n_En partenariat avec le Flow, Centre Eurorégional des Cultures Urbaines de Lille dans le cadre du festival Hip Open Dance et de l'exposition \"Signatures\"._  \n \n\nLes étudiant.es du master Management des Institutions Culturelles de Sciences Po Lille investissent les salles du musée pour faire découvrir aux visiteurs une sélection d'œuvres de la collection.  \n\nPhoto : F.Iovino",
+    "description": "_1 000 morceaux_, ce sont les nocturnes du LaM où se croisent art, musique et performance.  \n  \nPensé comme un format vivant et participatif entièrement gratuit, de 19h à 23h, _1 000 morceaux_ invite à découvrir le LaM autrement. \n\nChaque soirée compose un nouvel assemblage : une scène ouverte, une performance contemporaine et un DJ set se succèdent pour faire du musée un lieu d’expériences, de rencontres et de création, en résonance avec sa collection. \n\nUn format artistique et festif qui mêle participation du public, découverte des collections autrement et moment convivial, avec bar et petite restauration sur place.\n\n**Programmation** \n\n**→ Mercredi 3 février 2027**  \n**19h → 23h**  \n_En partenariat avec le Flow, Centre Eurorégional des Cultures Urbaines de Lille dans le cadre du festival Hip Open Dance et de l'exposition \"Signatures\"._\n\n*   Scène ouverte par le collectif de danse hip-hop lillois **Le Bâtisse**  \n     \n*   Performances de :\n    *   **Nogass**, duo de danse contemporaine,\n    *   **Rokej** mêlant danse et gestuelle martiale,\n    *   **Kanti** qui transforme la danse hip-hop en acte pictural,\n    *   **Vogue in Lille** \n    *   **Sacha Bandidas**  \n         \n*   DJ set de **DJ T-Sia** : DJ et danseuse, T-Sia enflamme les clubs et festivals du monde entier avec des sets entre hip-hop, afro, dancehall, house et bail funk.\n\nPendant toute la soirée, les étudiant·es du Master Management des Institutions Culturelles de Sciences Po Lille investissent les salles du musée pour vous faire découvrir une sélection d'œuvres de la collection et vous accompagner dans votre exploration du LaM.  \n\nPhoto : F. Iovino",
     "startDate": "2026-12-02",
-    "endDate": "2027-06-02",
+    "endDate": "2027-12-01",
     "lat": 50.637583,
     "lng": 3.148595,
     "officialUrl": null,
@@ -1615,6 +1615,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/28/9bb51086-0dfc-3cb4-a7e3-f6388c280bc8"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "concert-multiphonie-comedies-musicales-par-l-ensemble-vocal-manque-pas-d-air",
+    "name": "Concert « multiphonie – comédies musicales » par l'ensemble vocal  \"manque pas d'air\"",
+    "city": "Berck",
+    "region": null,
+    "description": "Absent du paysage culturel berckois pendant de nombreuses années, l’association Multiphonie,  union de chorales du Nord-Pas-de-Calais est de retour, invitée par l’ensemble vocal « Manque pas d’airs » de Berck-sur-Mer.\nEn guise d’accueil, les choristes locaux dirigés par Marc Schneider offriront  un aperçu  de leur répertoire. Sur scène, sous la houlette de Thomas Fuchez, pas moins de 90 choristes uniront ensuite leur énergie pour offrir un spectacle électrique et haut en couleurs.\nLe programme promet un véritable voyage à travers les époques et les styles : de l’euphorie disco de Mama Mia à l’énergie rock’n’roll de Grease, en passant par l’intensité dramatique de Notre Dame de Paris, l’audace de Starmania et la fougue de l’opéra rock de Mozart.\nCette rencontre entre un chœur local et un grand ensemble invité s’annonce comme un moment agréable pour commencer l’année, à partager en famille ou entre amis.\nA15h au Kursaal (Avenue Général de Gaulle) \nTarif : 12€ (gratuit pour les moins de 16 ans)\nOrganisé par l’Ensemble Vocal « Manque pas d’Airs »",
+    "startDate": "2027-01-31",
+    "endDate": "2027-01-31",
+    "lat": 50.404406,
+    "lng": 1.565132,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/28/baf6f8b0-10bd-33b1-ab76-59dc39a91925"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1978,6 +1997,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/30/c36cb88f-e8f1-38e7-b501-135dd5b47e37"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "la-soiree-du-chateau",
+    "name": "La soirée du château",
+    "city": "Sévérac d'Aveyron",
+    "region": null,
+    "description": "Au pied du château de Sévérac, le 10 km du château se poursuit en musique, avec un festival mettant à l'honneur trois artistes, entre rap, hip-hop et musiques électro !",
+    "startDate": "2027-07-03",
+    "endDate": "2027-07-03",
+    "lat": 44.3246962,
+    "lng": 3.05733386,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/31/33db9e17-bf0c-3828-8826-a679e07cd8d1"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2447,7 +2485,7 @@
     "name": "Les Plaines Sonores",
     "city": "Sault-Saint-Remy",
     "region": null,
-    "description": "Artistes annoncés - Synapson (le samedi) Programmation complète à venir Un festival écolo, rap et électro - 1ère édition Une grande scène et une plus petite seront installées sur 10 hectares en pleine campagne pour accueillir jusqu'à 1500 festivaliers / jour. Le site de Sault-Saint-Rémy va se métamorphoser en Champ Enchanté (portail monumental en forme d'épis, scènes organiques en bois et osier, lumières scintillant dans les herbes, sculptures végétales géantes...). Ce n’est pas un décor planté pour l’occasion, mais un écosystème agricole vivant qui pulse au rythme de la musique. Ici le territoire n’accueille pas le festival, il en devient le cœur battant. Zéro déchet, restauration 100% locale, énergies renouvelables, toilettes sèches : la durabilité s’intègre dans chaque aspect de l’événement. Ateliers de sensibilisation et espaces pédagogiques prolongent l'engagement au-delà de la fête, transformant le festival en espace de transmission sur l’agriculture durable et la transition écologique . Cohésion sociale, créativité et fierté territoriale nourrissent chaque aspect de la programmation. Tous les bénéfices du stand de restauration seront reversés à l’association de préservation du patrimoine de Sault-Saint-Rémy pour financer la restauration du clocher de l’église du village. Camping sur place Org. Art’Dennesculture",
+    "description": "Artistes annoncés - Synapson (le samedi) - Juliane Piermay (le samedi) - M.Ö.S (le samedi) Programmation complète à venir Un festival écolo, rap et électro - 1ère édition Une grande scène et une plus petite seront installées sur 10 hectares en pleine campagne pour accueillir jusqu'à 1500 festivaliers / jour. Le site de Sault-Saint-Rémy va se métamorphoser en Champ Enchanté (portail monumental en forme d'épis, scènes organiques en bois et osier, lumières scintillant dans les herbes, sculptures végétales géantes...). Ce n’est pas un décor planté pour l’occasion, mais un écosystème agricole vivant qui pulse au rythme de la musique. Ici le territoire n’accueille pas le festival, il en devient le cœur battant. Zéro déchet, restauration 100% locale, énergies renouvelables, toilettes sèches : la durabilité s’intègre dans chaque aspect de l’événement. Ateliers de sensibilisation et espaces pédagogiques prolongent l'engagement au-delà de la fête, transformant le festival en espace de transmission sur l’agriculture durable et la transition écologique . Cohésion sociale, créativité et fierté territoriale nourrissent chaque aspect de la programmation. Tous les bénéfices du stand de restauration seront reversés à l’association de préservation du patrimoine de Sault-Saint-Rémy pour financer la restauration du clocher de l’église du village. Camping sur place Org. Art’Dennesculture",
     "startDate": "2027-06-04",
     "endDate": "2027-06-05",
     "lat": 49.43574,
@@ -2636,6 +2674,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "la-jungle-shitty-shed",
+    "name": "La Jungle + Shitty Shed",
+    "city": "Allonnes",
+    "region": null,
+    "description": "Le groupe La Jungle présente son septième album, An Order Of Things, avec une formation à trois. Shitty Shed propose une techno jouée à la machine.",
+    "startDate": "2027-03-10",
+    "endDate": "2027-03-10",
+    "lat": 47.9668383,
+    "lng": 0.1609522,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/49/366ea210-0166-37e1-b8ba-12beaef9143b"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "body-horror-nerves",
     "name": "Body Horror + Nerves",
     "city": "Le Mans",
@@ -2748,6 +2805,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "tramhaus-nova-materia-ile-de-garde",
+    "name": "TRAMHAUS + Nova Materia + Ile de Garde",
+    "city": "Allonnes",
+    "region": null,
+    "description": "Un quintette de Rotterdam mêle post-hardcore, shoegaze et punk rock. Un duo franco-chilien croise musique électronique, post-punk et rythmes industriels ; un trio breton associe coldwave, électro-gothique et dark spoken word.",
+    "startDate": "2027-03-11",
+    "endDate": "2027-03-11",
+    "lat": 47.9668383,
+    "lng": 0.1609522,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/49/76efcad2-5f8f-3241-9542-da7be04aa7e7"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "royal-ballet-opera-au-cinema-le-crepuscule-des-dieux",
@@ -2881,6 +2957,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-anniversaire-50-ans-chorale-cantarelle",
+    "name": "CONCERT ANNIVERSAIRE 50 ans CHORALE CANTARELLE",
+    "city": "Bischoffsheim",
+    "region": null,
+    "description": "Du Rock à la Pop, en passant par la disco et la chanson française, l’ensemble Cantarelle, invité par la chorale des Bengalis, vous propose un concert plein d’énergie ! Queen, Supertramp, Michael Jackson, Cabrel, Zazie, Michel Berger… choristes, solistes et musiciens vous réchaufferont au cœur de l’hiver.",
+    "startDate": "2027-02-13",
+    "endDate": "2027-02-14",
+    "lat": 48.4842958988664,
+    "lng": 7.50191363558197,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/5/e2ab4885-2d86-36b1-9b21-b5c7910f0dad"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "hofesh-schechter",
@@ -4115,23 +4210,30 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "christmas-eve-rooftop-party",
-    "name": "Christmas Eve Rooftop Party",
-    "city": "Paris",
-    "address": "Skybar Paris Rooftop, 19 Rue du Commandant René Mouchotte",
+    "slug": "plein-air-festival-2027",
+    "name": "Plein Air Festival 2027",
+    "city": null,
+    "address": "Lac Jacques Vernier à Douai, Route de Tournai, 59500, Douai",
     "region": null,
-    "startDate": "2026-12-24",
+    "startDate": "2027-06-25",
     "endDate": null,
-    "officialUrl": "https://ra.co/events/2613816",
-    "lineup": [],
+    "officialUrl": "https://ra.co/events/2586339",
+    "lineup": [
+      "Bob Sinclar",
+      "Kungs",
+      "Mathame",
+      "Kevin de Vries",
+      "Oxia",
+      "Teho"
+    ],
     "genreVerified": true,
     "isFestival": false,
     "sources": [
-      "https://ra.co/events/2613816"
+      "https://ra.co/events/2586339"
     ],
     "status": "announced",
     "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+    "_reason": "localisation manquante"
   },
   {
     "slug": "thunder-999999999-enfan-flkn",
