@@ -2960,7 +2960,7 @@
   },
   {
     "slug": "concert-anniversaire-50-ans-chorale-cantarelle",
-    "name": "CONCERT ANNIVERSAIRE 50 ans CHORALE CANTARELLE",
+    "name": "Concert Anniversaire 50 ans Chorale Cantarelle",
     "city": "Bischoffsheim",
     "region": null,
     "description": "Du Rock à la Pop, en passant par la disco et la chanson française, l’ensemble Cantarelle, invité par la chorale des Bengalis, vous propose un concert plein d’énergie ! Queen, Supertramp, Michael Jackson, Cabrel, Zazie, Michel Berger… choristes, solistes et musiciens vous réchaufferont au cœur de l’hiver.",
@@ -3066,6 +3066,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/58/a82eb5da-1920-3fc9-a899-28b64fd11b96"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-celebrating-minimal-music",
+    "name": "Concert - Celebrating Minimal Music",
+    "city": "Aix-en-Provence",
+    "region": null,
+    "description": "Après les cuivres en 2026, un quatuor à cordes et l’ensemble des percussions des Münchner Philharmoniker sont à l’honneur dans un programme consacré aux deux pionniers de la musique minimaliste américaine, Philip Glass et Steve Reich.",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-03",
+    "lat": 43.526125,
+    "lng": 5.440677,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/58/d23b0fcf-2979-3fef-8f02-c476c1e88bec"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -4386,6 +4405,25 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "leopardstown-christmas-festival-live-streaming-tv-channel",
+    "name": "LEOPARDSTOWN CHRISTMAS FESTIVAL LIVE STREAMING TV CHANNEL",
+    "city": "Aubervilliers",
+    "address": "Carbone 17, 17 RUE DES POSTES, 93300 Aubervilliers",
+    "region": null,
+    "startDate": "2027-01-02",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2617431",
+    "lineup": [],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2617431"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "virage-winter-rave-x-galop-galop",
     "name": "Virage Winter Rave x Galop Galop",
     "city": "Paris",
@@ -4722,6 +4760,28 @@
     "genreVerified": true,
     "sources": [
       "https://dice.fm/event/6b0b1610ab2708000172924e"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "illusion-rave-nye-xxl-rave",
+    "name": "Illusion Rave - NYE XXL RAVE",
+    "city": "Villebon-sur-Yvette",
+    "region": "Île-de-France",
+    "description": "",
+    "startDate": "2026-12-31",
+    "endDate": "2027-01-01",
+    "lat": null,
+    "lng": null,
+    "officialUrl": "https://dice.fm/event/6ab2506bbbcb52000107e46a",
+    "lineup": [],
+    "source": "dice",
+    "eventType": null,
+    "genreVerified": true,
+    "sources": [
+      "https://dice.fm/event/6ab2506bbbcb52000107e46a"
     ],
     "status": "announced",
     "needsReview": true,
