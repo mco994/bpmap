@@ -2232,25 +2232,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "pot-d-accueil-et-concert",
-    "name": "Pot d'accueil et concert",
-    "city": "Barèges",
-    "region": null,
-    "description": "Pot d'accueil, Zézé en concert (Electro/Folk/Psyché) et rencontre avec les professionnels de la station de ski.",
-    "startDate": "2026-12-26",
-    "endDate": "2026-12-26",
-    "lat": 42.8963798,
-    "lng": 0.06288082,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/36/a8ac3f65-e038-3b00-9c2e-595780da9086"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "winter-is-clubbing-techno-moonboots",
     "name": "Winter is Clubbing : Techno Moonboots",
     "city": "Campan",
@@ -2282,25 +2263,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/36/d979c3b8-a096-3ed7-99a8-90253f23c359"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "les-concerts-du-celtic-pub",
-    "name": "Les concerts du Celtic Pub",
-    "city": "Tarbes",
-    "region": null,
-    "description": "Celtic PuB Is Not a PuB, what else then ? Il sera ce que vous voudrez qu'il soit.\nÊtre à Tarbes et rater le CeltiCPuB, c'est comme aller à Jericho et rater le mur, au Vatican et rater le Pape, ou encore à Dallas et rater J.F.K : c'est complètement aberrant !\nPas moins de 200 concerts par an, des musiques de tous styles, des groupes émergeants ou bien confirmés, des stars locales aussi bien que des crooners new-yorkais, vous trouverez forcément ce qu'il vous faut au Celtic Pub, which is not just a pub.\n\nOuvert du mardi au samedi de 17h à 2h\n\nCONCERTS DU MOIS DE DÉCEMBRE\n\nJEU 3 : Heavenphetamine\nVEN 4 : Disco Zero\nSAM 5 : 20h Be Gore : Crucifucked + Upper\nMAR 8 : Jam Session\nJEU 10 : Palipnol\nVEND 11 : Patator\nSAM 12 : 20h Nester donuts + Jeremy\nVEN 18 : Frenetic Dancing\n﻿SAM  19 : Astaffort mods !\nSAM 26  : Spouts 2.0",
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-26",
-    "lat": 43.2318247,
-    "lng": 0.07249981,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/36/e6498487-7fe9-30ca-889f-ad4753b81545"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -4255,32 +4217,6 @@
     "_reason": "localisation manquante"
   },
   {
-    "slug": "thunder-999999999-enfan-flkn",
-    "name": "THUNDER: 999999999, ENFAN, FLKN, ",
-    "city": "Paris",
-    "address": "Mia Mao, 12a rue Ella Fitzgerald, 75019, Paris, FRANCE",
-    "region": null,
-    "startDate": "2026-12-26",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2580343",
-    "lineup": [
-      "999999999",
-      "ENFAN",
-      "FLKN",
-      "Miza",
-      "Avenir",
-      "Westfall"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2580343"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "sunday-rooftop-experience",
     "name": "Sunday Rooftop Experience",
     "city": "Paris",
@@ -4637,25 +4573,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "jingle-rave-moontrip-x-interference",
-    "name": "Jingle RAVE: Moontrip x Interference",
-    "city": "BALMA",
-    "address": "Interference, 56 route de Lavaur 31130 BALMA",
-    "region": null,
-    "startDate": "2026-12-26",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2571498",
-    "lineup": [],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2571498"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
     "slug": "astropolis-l-hiver-2027",
     "name": "Astropolis l'Hiver 2027",
     "city": null,
@@ -4698,17 +4615,16 @@
     "city": "Paris",
     "region": "Île-de-France",
     "description": "",
-    "startDate": "2026-12-26",
-    "endDate": "2026-12-27",
+    "startDate": "2027-01-02",
+    "endDate": "2027-01-03",
     "lat": null,
     "lng": null,
-    "officialUrl": "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
+    "officialUrl": "https://dice.fm/event/6b16c9017d5b1a0001a25785",
     "lineup": [],
     "source": "dice",
     "eventType": null,
     "genreVerified": true,
     "sources": [
-      "https://dice.fm/event/6ae86c17858b0e0001ad9c2e",
       "https://dice.fm/event/6b16c9017d5b1a0001a25785",
       "https://dice.fm/event/6b16ca8745e8810001e936e7",
       "https://dice.fm/event/6b16c9017d5b1a0001a25786",
@@ -4742,28 +4658,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "xmas-rave-seoul-vs-tokyo",
-    "name": "XMAS RAVE | Seoul vs Tokyo",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2026-12-26",
-    "endDate": "2026-12-27",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6b0b1610ab2708000172924e",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6b0b1610ab2708000172924e"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "illusion-rave-nye-xxl-rave",
