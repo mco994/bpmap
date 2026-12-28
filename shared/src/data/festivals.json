@@ -1212,6 +1212,33 @@
     ]
   },
   {
+    "id": "resonance-one-festival-2027",
+    "slug": "resonance-one-festival-2027",
+    "name": "RESONANCE ONE FESTIVAL 2027",
+    "description": "",
+    "startDate": "2027-03-20",
+    "endDate": null,
+    "lat": 48.58828,
+    "lng": 6.09272,
+    "city": "Bainville-sur-Madon",
+    "region": "Grand Est",
+    "organizer": null,
+    "capacity": null,
+    "genres": [
+      "electro"
+    ],
+    "priceDay": null,
+    "priceFull": null,
+    "currency": "EUR",
+    "ticketUrl": null,
+    "officialUrl": "https://ra.co/events/2618400",
+    "status": "announced",
+    "eventType": "festival",
+    "sources": [
+      "https://ra.co/events/2618400"
+    ]
+  },
+  {
     "id": "the-unlimited-festival-10-years",
     "slug": "the-unlimited-festival-10-years",
     "name": "The Unlimited Festival — 10 Years",
