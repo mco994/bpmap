@@ -722,6 +722,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "ofenbach-en-concert-au-theatre-antique",
+    "name": "Ofenbach en concert au Théâtre  Antique",
+    "city": "Vaison-la-Romaine",
+    "region": null,
+    "description": "Après le succès de Yann Muller et ses 3 700 spectateurs, le Théâtre Antique accueille OFENBACH pour une soirée électro exceptionnelle ! Le célèbre duo français fera vibrer ce lieu mythique au rythme de ses plus grands tubes. Warm-up assuré par DJ IPKISS.",
+    "startDate": "2027-08-05",
+    "endDate": "2027-08-05",
+    "lat": 44.243027,
+    "lng": 5.07368,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/a8006ee2-0b87-3b9f-abd2-eddd578ffc57"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "electro-deluxe-concert",
     "name": "Electro Deluxe - Concert",
     "city": "Rouillac",
@@ -4217,25 +4236,6 @@
     "_reason": "localisation manquante"
   },
   {
-    "slug": "sunday-rooftop-experience",
-    "name": "Sunday Rooftop Experience",
-    "city": "Paris",
-    "address": "Skybar Paris Rooftop, 19 Rue du Commandant René Mouchotte",
-    "region": null,
-    "startDate": "2026-12-27",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2614595",
-    "lineup": [],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2614595"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "illusion-nye-xxl-rave-creeds-vieze-asbak-rooler-sant-s-dikke-baap",
     "name": "Illusion Nye XXL Rave: Creeds Vieze Asbak  Rooler SANTØS Dikke Baap",
     "city": "Villebon-sur-Yvette",
@@ -4542,35 +4542,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "useless-seconds-at-magasins-generaux",
-    "name": "useless seconds at Magasins Généraux",
-    "city": "Pantin",
-    "address": "Magasins Généraux, 1 Rue de l'Ancien Canal, 93500 Pantin",
-    "region": null,
-    "startDate": "2027-01-23",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2547262",
-    "lineup": [
-      "Carrier",
-      "Forest Drive West",
-      "DJ Fart in the Club",
-      "Forest",
-      "basic chanel",
-      "Konduku",
-      "OLGA B.",
-      "Souzo",
-      "Vladimir Ivkovic"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2547262"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "astropolis-l-hiver-2027",
