@@ -4468,9 +4468,9 @@
     "name": "Virage Winter Rave x Halfpipe Records",
     "city": "Paris",
     "address": "Virage, 26 rue Hélène-et-François Missoffe",
-    "region": null,
+    "region": "Île-de-France",
     "startDate": "2027-01-09",
-    "endDate": null,
+    "endDate": "2027-01-10",
     "officialUrl": "https://ra.co/events/2608674",
     "lineup": [
       "G33 (UK)",
@@ -4483,10 +4483,16 @@
     "genreVerified": true,
     "isFestival": false,
     "sources": [
-      "https://ra.co/events/2608674"
+      "https://ra.co/events/2608674",
+      "https://dice.fm/event/6b2009554a50510001f81967"
     ],
     "status": "announced",
     "needsReview": true,
+    "description": "",
+    "lat": null,
+    "lng": null,
+    "source": "dice",
+    "eventType": null,
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
@@ -4607,28 +4613,6 @@
     "needsReview": true,
     "isFestival": false,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "winter-rave-x-halfpipe-records",
-    "name": "Winter Rave x Halfpipe Records",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2027-01-09",
-    "endDate": "2027-01-10",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6b2009554a50510001f81967",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6b2009554a50510001f81967"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "illusion-rave-nye-xxl-rave",
