@@ -76,6 +76,82 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "concert-st-graal",
+    "name": "Concert - ST GRAAL",
+    "city": "Metz",
+    "region": null,
+    "description": "Après son 1er EP, des concerts complets, des premières parties de J. Papaconstantino, Hervé et Miel de Montagne et le phénomène \"Je t'emmènerai\" (6 millions de vues sur les réseaux sociaux, 1,7M de streams), St Graal était de retour en janvier 2026 avec une réédition de l'EP \"Les extraordinaires histoires d'amour de St Graal\" qui portent sa marque : une énergie skate pop avec guitares incisives, pulse électro et voix auto-tunées, un rythme dansant et des textes imagés et romantiques (mais pas que).",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-05",
+    "lat": 49.1161954796959,
+    "lng": 6.22729498274236,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/4fa00985-9f8d-33a1-bafe-60c4dbfff459"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-surprise-et-jane-et-les-autres",
+    "name": "Concert - Surprise et Jane et les autres",
+    "city": "Nilvange",
+    "region": null,
+    "description": "Surprise \nRap · Pop\nSurprise, c’est la réalité face à un miroir déformant.\nSa musique remanie la vérité, lui donnant des allures tantôt risibles, tantôt détestables. Autant marquée par la fantaisie de Kali Uchis que par la versatilité de Mac Miller, Surprise développe une identité singulière. Celle-ci tient sa profondeur de la diversité des genres explorés, du rap au jazz en passant par la house. Refusant les codes, et notamment ceux qu’on prescrit aux femmes, Surprise compose, rappe et chante avec la même insubordination.\n\nJANE ET LES AUTRES \nNouvelle Pop\nDans la city life de Jane et Les Autres, l’ennui et l’errance se transforment en histoires à raconter. \nAvec des lignes mélodiques entêtantes et des textes personnels, Jane ne se plie à aucune règle et propose un univers musical hybride, entre la pop, le rock et le rap. \nRelations complexes, ambitions et galères, voilà ce que Jane aborde dans ses chansons, tout en dépeignant à sa manière un monde chaotique dans lequel elle se bat tant bien que mal pour trouver sa place, et y laisser une trace.",
+    "startDate": "2027-01-21",
+    "endDate": "2027-01-21",
+    "lat": 49.3407119588825,
+    "lng": 6.05103640000001,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/5afc41fb-5600-351a-9c79-b6ada7136f4a"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-tempers",
+    "name": "Concert Tempers",
+    "city": "Nilvange",
+    "region": null,
+    "description": "Fondé en 2013 par la chanteuse et autrice-compositrice Jasmine Golestaneh, Tempers est un projet musical new-yorkais mêlant synth-pop poétique et tamisée, techno, shoegaze et post-punk. Ses chansons explorent les thèmes de l'intériorité sous pression : les mécanismes d'adaptation, le processus désorientant de la guérison et la quête de sens dans un monde construit pour nous distraire.",
+    "startDate": "2027-03-18",
+    "endDate": "2027-03-18",
+    "lat": 49.3407119588825,
+    "lng": 6.05103640000001,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/5b5eb93e-97dc-3bcd-83f3-51036f1a25db"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-mini-maxi-et-les-petites-musiques-de-pluie",
+    "name": "Concert « MINI-MAXI » et les petites musiques de pluie",
+    "city": "Nilvange",
+    "region": null,
+    "description": "Concert de toy music électro-pop de 0 à 5 ans\nLe collectif Chapi Chapo & les petites musiques de pluie nous embarque à nouveau pour une expérience sonore étonnante grâce à leur collection de jouets musicaux anciens glanés aux quatre coins de la planète.",
+    "startDate": "2027-03-09",
+    "endDate": "2027-03-09",
+    "lat": 49.3407119588825,
+    "lng": 6.05103640000001,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/628837c8-881f-37c9-b7d7-017bd20b74d5"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "spectacle-de-danse-lullaby-shot",
     "name": "Spectacle de danse : Lullaby Shot",
     "city": "Forbach",
@@ -316,6 +392,25 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/10/fc1012ad-7d79-3206-9d17-868433415895"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "concert-nto",
+    "name": "Concert - NTO",
+    "city": "Metz",
+    "region": null,
+    "description": "Fer de lance français de la techno mélodique, NTO se produit dans le monde entier depuis bientôt 10 ans. Son son si reconnaissable lui permet de collaborer avec la terre entière tout en gardant l'essence de sa musique dans chacune de ses productions. \n\nDe Paul Kalkbrenner à Meute en passant par Tricky et Monolink, les synergies sont à chaque fois pertinentes et enrichissent l'oeuvre d'NTO d'une diversité harmonieuse. En 2024, NTO signe sur le très prometteur label de musique électronique français All Night Long et dévoile un projet qu'il murit depuis près d'un an : un album, Forever Friends en collaboration avec le pianiste Sofiane Pamart. Les deux mondes se croisent alors sous une même narration : celle de la fête qui rassemble et dans laquelle se forgent les amitiés. \n\nÀ l'été 2024 alors qu'il foule les plus grandes scènes européennes, NTO signe un nouveau single nommé “Aura”, en collaboration avec l'excellent producteur Gordo, sur le prestigieux album Diamante de ce dernier.",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "lat": 49.116919,
+    "lng": 6.184784,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/10/fde3f91b-23c7-3b6c-9a83-76798ed4f2d1"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1225,8 +1320,8 @@
     "description": "",
     "startDate": "2027-01-30",
     "endDate": "2027-01-30",
-    "lat": 45.705574,
-    "lng": 0.851961,
+    "lat": 45.7055018,
+    "lng": 0.85177629,
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/23/7a3189e3-3f90-39e4-b3ca-d68648f7a645"
@@ -2826,25 +2921,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "concert-de-chansons-pop-le-disco-des-oiseaux",
-    "name": "Concert de chansons pop : \"Le disco des oiseaux\"",
-    "city": "Sainte-Suzanne-et-Chammes",
-    "region": null,
-    "description": "Laissez-vous entraîner au son des mélodies du duo Mosaï & Vincent .",
-    "startDate": "2026-12-29",
-    "endDate": "2026-12-29",
-    "lat": 48.0969053,
-    "lng": -0.3487921,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/49/97ec4f62-5617-32a4-a5be-2a7da178ef1a"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "la-saison-culturelle-le-disco-des-oiseaux-mosai-et-vincent",
     "name": "LA! Saison culturelle : Le disco des oiseaux, Mosai et Vincent",
     "city": "Loireauxence",
@@ -4335,25 +4411,6 @@
     "isFestival": false,
     "sources": [
       "https://ra.co/events/2600311"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "leopardstown-christmas-festival-live-streaming-tv-channel",
-    "name": "LEOPARDSTOWN CHRISTMAS FESTIVAL LIVE STREAMING TV CHANNEL",
-    "city": "Aubervilliers",
-    "address": "Carbone 17, 17 RUE DES POSTES, 93300 Aubervilliers",
-    "region": null,
-    "startDate": "2027-01-02",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2617431",
-    "lineup": [],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2617431"
     ],
     "status": "announced",
     "needsReview": true,
