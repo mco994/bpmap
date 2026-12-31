@@ -798,6 +798,25 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "electro-rock-a-la-bigaille",
+    "name": "Electro rock à La Bigaille",
+    "city": "Marennes-Hiers-Brouage",
+    "region": null,
+    "description": "Rock garage avec Mase à La Bigaille",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-20",
+    "lat": 45.824454,
+    "lng": -1.10623,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/13/821c9d4b-3c4d-3bbe-b2ee-219969679d71"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "concert-black-box-club",
     "name": "Concert : Black Box Club",
     "city": "Valence",
@@ -2561,7 +2580,7 @@
     "name": "Les Plaines Sonores",
     "city": "Sault-Saint-Remy",
     "region": null,
-    "description": "Artistes annoncés - Synapson (le samedi) - Juliane Piermay (le samedi) - M.Ö.S (le samedi) Programmation complète à venir Un festival écolo, rap et électro - 1ère édition Une grande scène et une plus petite seront installées sur 10 hectares en pleine campagne pour accueillir jusqu'à 1500 festivaliers / jour. Le site de Sault-Saint-Rémy va se métamorphoser en Champ Enchanté (portail monumental en forme d'épis, scènes organiques en bois et osier, lumières scintillant dans les herbes, sculptures végétales géantes...). Ce n’est pas un décor planté pour l’occasion, mais un écosystème agricole vivant qui pulse au rythme de la musique. Ici le territoire n’accueille pas le festival, il en devient le cœur battant. Zéro déchet, restauration 100% locale, énergies renouvelables, toilettes sèches : la durabilité s’intègre dans chaque aspect de l’événement. Ateliers de sensibilisation et espaces pédagogiques prolongent l'engagement au-delà de la fête, transformant le festival en espace de transmission sur l’agriculture durable et la transition écologique . Cohésion sociale, créativité et fierté territoriale nourrissent chaque aspect de la programmation. Tous les bénéfices du stand de restauration seront reversés à l’association de préservation du patrimoine de Sault-Saint-Rémy pour financer la restauration du clocher de l’église du village. Camping sur place Org. Art’Dennesculture",
+    "description": "Artistes annoncés le vendredi : - Bardix le Gaulois - Todiefor - Macby X Persona Artistes annoncés le samedi : - Synapson - Juliane Piermay - M.Ö.S Programmation complète à venir Un festival écolo, rap et électro - 2e édition Une grande scène couverte , une scène extérieure et une scène secrète seront installées sur 10 hectares en pleine campagne pour accueillir jusqu'à 1500 festivaliers / jour. Le site de Sault-Saint-Rémy va se métamorphoser en Champ Enchanté (portail monumental en forme d'épis, scènes organiques en bois et osier, lumières scintillant dans les herbes, sculptures végétales géantes...). Ce n’est pas un décor planté pour l’occasion, mais un écosystème agricole vivant qui pulse au rythme de la musique. Ici le territoire n’accueille pas le festival, il en devient le cœur battant. Zéro déchet, restauration 100% locale, énergies renouvelables, toilettes sèches : la durabilité s’intègre dans chaque aspect de l’événement. Ateliers de sensibilisation et espaces pédagogiques prolongent l'engagement au-delà de la fête, transformant le festival en espace de transmission sur l’agriculture durable et la transition écologique . Cohésion sociale, créativité et fierté territoriale nourrissent chaque aspect de la programmation. Tous les bénéfices du stand de restauration seront reversés à l’association de préservation du patrimoine de Sault-Saint-Rémy pour financer la restauration du clocher de l’église du village. Camping sur place Org. Art’Dennesculture",
     "startDate": "2027-06-04",
     "endDate": "2027-06-05",
     "lat": 49.43574,
@@ -3499,25 +3518,6 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
-    "slug": "new-year-brest-cuften-klara-pti-lu-luna",
-    "name": "NEW YEAR BREST | Cuften, Klåra, Pti Lü, Lunå",
-    "city": "Brest",
-    "region": "Bretagne",
-    "description": "Cette année, le réveillon ne se fête pas, il se vit. Le 31 décembre, on vous propose un passage vers 2027 taillé pour les esprits libres : une nuit rave, intense, cathartique avec un line-up 100%…",
-    "startDate": "2026-12-30",
-    "endDate": "2027-01-01",
-    "lat": 48.383182,
-    "lng": -4.484589,
-    "officialUrl": "https://openagenda.com/shotgun/events/new-year-brest-or-cuften-klara-pti-lu-luna",
-    "sources": [
-      "https://openagenda.com/shotgun/events/new-year-brest-or-cuften-klara-pti-lu-luna"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "illusion-nye-xxl-rave-rooler-santos-dikke-baap",
     "name": "Illusion NYE XXL Rave : Rooler Santos Dikke Baap....",
     "city": "Paris",
@@ -4061,6 +4061,27 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
+    "slug": "canopus-festival-presente-l-blln-co-ko-live-vanroose",
+    "name": "CANOPUS FESTIVAL PRÉSENTE: L.BLLN, CO.KO(LIVE) , VANROOSE",
+    "city": "Lyon",
+    "address": "Super7, 40 rue Saint-Jérôme 69007 Lyon",
+    "region": null,
+    "startDate": "2027-01-07",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2613861",
+    "lineup": [
+      "VANROOSE"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2613861"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
     "slug": "23-59-paracek-the-jakob-sister-isalys-jeff-bisous-r2-rave-records",
     "name": "23:59 - PARACEK, The Jakob Sister, ISALYS, JEFF BISOUS - R2: RAVE RECORDS",
     "city": "Lyon France",
@@ -4156,6 +4177,35 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
+  },
+  {
+    "slug": "ph4-records-presente-no-escape-nye-the-grand-final",
+    "name": "PH4 Records présente NO ESCAPE NYE THE GRAND FINAL",
+    "city": "Marseille",
+    "address": "La Plateforme, 12 rue Urbain V, Marseille, France 13002",
+    "region": null,
+    "startDate": "2026-12-31",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2536845",
+    "lineup": [
+      "Wolk",
+      "BenzØ",
+      "6EJOU",
+      "Clara Cuvé",
+      "Afem Syko",
+      "Cera Khin",
+      "NYCO (NL)",
+      "Rebekah",
+      "Isa Tchesnokova"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2536845"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "p2z-hame-live-tibi-dabo-laura-brk-saiph-live-metshka-live",
@@ -4605,6 +4655,30 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
+  },
+  {
+    "slug": "canopus-festival-2027-5th",
+    "name": "CANOPUS FESTIVAL 2027: 5th",
+    "city": null,
+    "address": null,
+    "region": null,
+    "startDate": "2027-07-01",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2583920",
+    "lineup": [
+      "Camion Bazar",
+      "Drawbridge",
+      "Master c-fu",
+      "Pureblast"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2583920"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "localisation manquante"
   },
   {
     "slug": "astropolis-l-hiver-2027",
