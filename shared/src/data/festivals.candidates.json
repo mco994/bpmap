@@ -190,25 +190,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "reveillon-saint-sylvestre-diner-spectacle-et-dansant",
-    "name": "Réveillon Saint-Sylvestre : dîner spectacle et dansant",
-    "city": "Plombières-les-Bains",
-    "region": null,
-    "description": "Dîner Spectacle et Dansant au Salon Impérial. \n\nSpectacle avec la revue Cabaret \"Paradisco\". Plumes, strass et années 80. Les plus grands succès Disco 80. Suivi d'une soirée dansante avec DJ.\n\n149 €/pers dont 5 € de jetons offerts(1), boissons comprises : 1 verre de vin par plat et par personne, 1/2 bouteille d'eau plate ou gazeuse par personne, un café ou thé.\n\nMenu disponible sur notre site : https://casino-plombieres.partouche.com/agenda/8913/nouvel-an-2027\n\nRéservation et règlement par téléphone.\nPour confirmer votre réservation, nous vous demanderons la totalité du règlement avant le vendredi 18 décembre au plus tard.\n\n\nLE REGISTRE DES ALLERGÈNES À DÉCLARATION OBLIGATOIRE CONTENUS DANS NOS PLATS EST DISPONIBLE SUR DEMANDE.\nPour votre santé, évitez de grignoter entre les repas. L'abus d'alcool est dangereux pour la santé, à consommer avec modération.\n*Jetons immatériels non échangeables, non négociables, valable sur les machines à sous compatibles et 21 jours à compter de leur remise.\nEntrée en salle des machines à sous réservée aux personnes majeures et non interdites de jeu sur présentation d'une pièce d'identité en cours de validité ou de votre carte Players Plus. \nLes jeux d'argent et de hasard peuvent être dangereux : pertes d'argent, conflits familiaux, addiction...retrouvez nos conseils sur joueurs-info-service.fr (09 74 75 13 13 - appel non surtaxé)",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 47.960109,
-    "lng": 6.451731,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/10/6722c7cd-2632-39ff-b580-ec94d01ba9ef"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "danse-hit-hip-pop-classic-parade-danse-participative",
     "name": "Danse - Hit Hip Pop Classic Parade, danse participative",
     "city": "Metz",
@@ -1197,25 +1178,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "reveillon-de-la-saint-sylvestre-au-rouge-cigale-cafe",
-    "name": "Réveillon de la Saint-Sylvestre au Rouge Cigale Café",
-    "city": "Puy-l'Évêque",
-    "region": null,
-    "description": "<p>Le Rouge Cigale Café vous invite à célébrer le passage à la nouvelle année sous le signe du disco",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 44.5037248,
-    "lng": 1.1380283,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/22/b57c556e-b073-38bd-85eb-bcdb5c7a32de"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-avec-lescop-et-angine",
     "name": "Concert avec Lescop et Angine",
     "city": "Saubrigues",
@@ -1389,25 +1351,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "saint-sylvestre-2026-soiree-disco-annees-80",
-    "name": "Saint-Sylvestre 2026 - Soirée disco / années 80",
-    "city": "Marions",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 44.3837708,
-    "lng": -0.089517,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/a08bf168-efaf-3b3b-8f2d-f06876e49bf3"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "etranges-creatures-cie-julie-dossavi-julie-dossavi-yvan-talbot",
     "name": "ÉTRANGES CRÉATURES - Cie Julie Dossavi   Julie Dossavi & Yvan Talbot",
     "city": "Thouars",
@@ -1427,25 +1370,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "born-to-be-disco-soiree-reveillon",
-    "name": "Born to be Disco - Soirée Réveillon",
-    "city": "Pau",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 43.2944818,
-    "lng": -0.3626725,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/c285b1ac-0c2c-36d3-816a-b101839aef51"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "electro-symphony-orchestra-dance-party-zenith-delimoges",
     "name": "Electro symphony : orchestra dance party - Zénith deLimoges",
     "city": "Limoges",
@@ -1458,25 +1382,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/23/ca68b729-7a79-39c3-847a-1da87e3692e0"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "annulation-reveillon-electro-a-villeneuve-de-duras-annulation",
-    "name": "ANNULATION Réveillon électro à Villeneuve de Duras ANNULATION",
-    "city": "Villeneuve-de-Duras",
-    "region": null,
-    "description": "Pour la cinquième année consécutive, Duras Animations Aka Anamorphose festival vous prépare un passage à la nouvelle année inoubliable !\nNouveau lieu, nouvelle expérience !\nRendez-vous au Pays de Duras dans un grand espace événementiel chauffé et climatisé, pensé pour faire la fête jusqu’au bout de",
-    "startDate": "2026-12-31",
-    "endDate": "2027-01-01",
-    "lat": 44.7358972,
-    "lng": 0.2361058,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/23/e414821f-4679-3b8b-941d-cb06c2506a0f"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -1994,13 +1899,11 @@
     "lng": -0.3566667,
     "officialUrl": null,
     "sources": [
-      "https://data.datatourisme.fr/30/4b908c2f-63bc-3769-aa80-f17d08fb08db",
-      "https://data.datatourisme.fr/30/9e0308cd-21e0-34be-8a6e-563cf57323ce"
+      "https://data.datatourisme.fr/30/4b908c2f-63bc-3769-aa80-f17d08fb08db"
     ],
     "genreVerified": false,
     "status": "announced",
     "needsReview": true,
-    "isFestival": false,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
@@ -2175,25 +2078,6 @@
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
   },
   {
-    "slug": "reveillon-du-nouvel-an-au-bikini",
-    "name": "RÉVEILLON DU NOUVEL AN AU BIKINI",
-    "city": "Toulouse",
-    "region": null,
-    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 43.5482529,
-    "lng": 1.48537968,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/33/1777098d-428f-31ad-817e-c1d04545df92"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "concert-hybrid-techno-happy-new-year-party-obolocal",
     "name": "CONCERT HYBRID TECHNO HAPPY NEW YEAR PARTY - OBOLOCAL",
     "city": "Carbonne",
@@ -2346,25 +2230,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "exposition-photographique-97-26-par-mattieu-lamotte",
-    "name": "Exposition photographique \"97/26\" par Mattieu Lamotte",
-    "city": "Tarbes",
-    "region": null,
-    "description": "Avec 97/26, Mattieu Lamotte réunit deux séries photographiques réalisées à près de trente années d'intervalle.\n\nTranscodage (1997) trouve son origine dans une interrogation sur le devenir de l'humanité face aux mutations technologiques annoncées à l'aube du XXIe siècle. Inspirée notamment par une couverture de presse de l'époque titrant « 2000-2100 : Techno sapiens prend le pouvoir », la série confronte le corps humain aux structures des circuits imprimés, questionnant les frontières entre organisme et technologie.\n\nKuruoakami (2026) propose une plongée macrophotographique dans les architectures invisibles de l'eau et du gel. Inspirée par la figure mythologique du dragon des glaces, cette recherche révèle des formes organiques et minérales insoupçonnées.\n\nDeux temporalités, deux échelles d'observation, une même interrogation sur notre rapport au réel et les limites de notre perception.\n\nEntre vision prospective, univers organique et exploration de l'imperceptible, 97/26 invite à reconsidérer ce qui nous entoure autant que ce qui nous transforme.\n\nEntrée libre du lundi au vendredi de 9h30 à 17h\nPrésence de l'artiste : lundis matin et jeudis après-midi",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-31",
-    "lat": 43.2318852,
-    "lng": 0.0736927,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/36/1de7c220-d261-3532-a0e0-a51b8a3564c4"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "winter-is-clubbing-techno-moonboots",
     "name": "Winter is Clubbing : Techno Moonboots",
     "city": "Campan",
@@ -2441,6 +2306,25 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
+    "slug": "soiree-disco-70-80-s",
+    "name": "Soirée disco 70&80's",
+    "city": "Saint-Cast-le-Guildo",
+    "region": null,
+    "description": "",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "lat": 48.6287469,
+    "lng": -2.2525796,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/38/9a933f40-e3a8-3b7a-9210-1532b4673c71"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "concert-dub-ar-puns-kren-douar-sound-system-sub-ground-connexion",
     "name": "Concert DUB AR PUNS : Kren Douar Sound System / Sub Ground Connexion",
     "city": "Châteaulin",
@@ -2472,25 +2356,6 @@
     "officialUrl": null,
     "sources": [
       "https://data.datatourisme.fr/38/e1903087-7f5b-3939-ac0e-6faf2ec818c4"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
-    "slug": "nouvel-an-soiree-disco-boule-a-facettes-geante",
-    "name": "Nouvel an : Soirée Disco - boule à facettes géante",
-    "city": "Quimperlé",
-    "region": null,
-    "description": "",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 47.8706346,
-    "lng": -3.5528503,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/38/fdf857bb-7b54-34a7-a920-762a8436b0fe"
     ],
     "genreVerified": false,
     "status": "announced",
@@ -2959,25 +2824,6 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
-    "slug": "spectacle-jeune-public-que-vois-tu-olor",
-    "name": "Spectacle jeune public : Que vois-tu ? Olor",
-    "city": "Pornic",
-    "region": null,
-    "description": "Spectacle olor : conte musical electro pop, dans le cadre de Ma P’tite Saison en pays de Retz.",
-    "startDate": "2027-02-25",
-    "endDate": "2027-02-25",
-    "lat": 47.11725,
-    "lng": -2.09286,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/49/f0c69473-70e5-3893-a2ea-6015f890a2c6"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "royal-ballet-opera-au-cinema-cosi-fan-tutte",
     "name": "Royal Ballet & Opera au cinéma - COSÌ FAN TUTTE",
     "city": "Pouzauges",
@@ -3109,25 +2955,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "nouvel-an-au-palais-de-la-bourse",
-    "name": "Nouvel An au Palais de la Bourse",
-    "city": "Marseille 1er Arrondissement",
-    "region": null,
-    "description": "Nouvel An au Palais de la Bourse avec le Cabaret-Théâtre L’étoile bleue !\r\n\r\nL'évènement le plus disco de Marseille !",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "lat": 43.29577,
-    "lng": 5.37565,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/58/8d3d2af4-601b-31ae-9d4d-d8a4af282177"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "cargo-in-dub-4",
@@ -3516,25 +3343,6 @@
     "needsReview": true,
     "isFestival": false,
     "_reason": "non vérifié (pas ≥2 sources, ni festival RA, ni site officiel indépendant confirmé)"
-  },
-  {
-    "slug": "illusion-nye-xxl-rave-rooler-santos-dikke-baap",
-    "name": "Illusion NYE XXL Rave : Rooler Santos Dikke Baap....",
-    "city": "Paris",
-    "region": "Île-de-France",
-    "description": "ILLUSION NYE XXL RAVE, débarque à Paris pour le Nouvel An 2026-2027 ! 11H DE RAVE NON STOP Une nuit entière pour faire basculer 2026 dans 2027, portée par ce qui définit ILLUSION depuis le début :…",
-    "startDate": "2026-12-31",
-    "endDate": "2027-01-01",
-    "lat": 48.857548,
-    "lng": 2.351377,
-    "officialUrl": "https://openagenda.com/shotgun/events/illusion-nye-xxl-rave-rooler-santos-dikke-baap",
-    "sources": [
-      "https://openagenda.com/shotgun/events/illusion-nye-xxl-rave-rooler-santos-dikke-baap"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
     "slug": "",
@@ -3935,33 +3743,6 @@
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   },
   {
-    "slug": "krom-matrakk-ktk-fenrick",
-    "name": "KROM:  MATRAKK, KTK, Fenrick ",
-    "city": "Strasbourg",
-    "address": "KALT, 1 Rue la Fayette, Strasbourg, France",
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2518454",
-    "lineup": [
-      "MATRAKK",
-      "Fenrick",
-      "KTK (DE)",
-      "Perruche",
-      "STU (FR)",
-      "Dima Roas",
-      "Satprem"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2518454"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
-  },
-  {
     "slug": "new-year-weekender-matisa-sepehr-katatonic-silentio-twiena-angelboy-maemm",
     "name": "NEW YEAR WEEKENDER [MATISA • Sepehr • Katatonic Silentio • TWIENA • angelboy • Maemm &+]",
     "city": "Strasbourg",
@@ -4033,32 +3814,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "bel-amour",
-    "name": "BEL AMOUR",
-    "city": "Lyon",
-    "address": "Hippodrome Parilly, 4 Avenue Pierre Mendes France",
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2589059",
-    "lineup": [
-      "Joachim Pastor",
-      "Zaatar",
-      "Christie",
-      "Lea Occhi",
-      "THEOS (1)",
-      "OBEL"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2589059"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "canopus-festival-presente-l-blln-co-ko-live-vanroose",
@@ -4177,35 +3932,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "ph4-records-presente-no-escape-nye-the-grand-final",
-    "name": "PH4 Records présente NO ESCAPE NYE THE GRAND FINAL",
-    "city": "Marseille",
-    "address": "La Plateforme, 12 rue Urbain V, Marseille, France 13002",
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2536845",
-    "lineup": [
-      "Wolk",
-      "BenzØ",
-      "6EJOU",
-      "Clara Cuvé",
-      "Afem Syko",
-      "Cera Khin",
-      "NYCO (NL)",
-      "Rebekah",
-      "Isa Tchesnokova"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2536845"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "p2z-hame-live-tibi-dabo-laura-brk-saiph-live-metshka-live",
@@ -4360,111 +4086,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "localisation manquante"
-  },
-  {
-    "slug": "illusion-nye-xxl-rave-creeds-vieze-asbak-rooler-sant-s-dikke-baap",
-    "name": "Illusion Nye XXL Rave: Creeds Vieze Asbak  Rooler SANTØS Dikke Baap",
-    "city": "Villebon-sur-Yvette",
-    "address": "Le Grand Dome, 91140 Villebon-sur-Yvette",
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2526015",
-    "lineup": [
-      "SANTØS",
-      "Creeds",
-      "ANXHELA",
-      "Vieze Asbak"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2526015"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "10-years-of-sauvage-pre-opening",
-    "name": "¡10 Years of Sauvage: Pré-Opening",
-    "city": "Paris",
-    "address": "Cabaret Sauvage, 211 Avenue Jean Jaurès; 75019; Paris; France",
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": "2027-01-01",
-    "officialUrl": "https://ra.co/events/2605721",
-    "lineup": [
-      "Hilit Kolet",
-      "Nicol",
-      "PEPIITA",
-      "Antoine Calvino",
-      "Galawak",
-      "megasame",
-      "MODGEIST",
-      "Remote"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2605721"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "ma-soeur-j-ai-rate-les-douze-bisous-de-minuit",
-    "name": "Ma Soeur, J'ai Raté Les Douze Bisous De Minuit !",
-    "city": "Paris",
-    "address": "à la Folie Paris, 26 Avenue Corentin Cariou, 75019 Paris",
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": "2027-01-01",
-    "officialUrl": "https://ra.co/events/2610241",
-    "lineup": [
-      "Aubry",
-      "Akey",
-      "Diane",
-      "Want One ?",
-      "angel flesh",
-      "Ixpé",
-      "A-440",
-      "Paulina",
-      "Mars O10C"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2610241"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "illusion-nye-xxl-rave-vieze-asbak-creeds-rooler-schlasherz",
-    "name": "Illusion Nye Xxl Rave: Vieze Asbak Creeds Rooler Schlasherz",
-    "city": "Paris",
-    "address": null,
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2600311",
-    "lineup": [
-      "Vieze Asbak",
-      "Creeds",
-      "SANTØS",
-      "Geerson"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2600311"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "virage-winter-rave-x-galop-galop",
@@ -4657,6 +4278,35 @@
     "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
+    "slug": "useless-seconds-at-magasins-generaux",
+    "name": "useless seconds at Magasins Généraux",
+    "city": "Pantin",
+    "address": "Magasins Généraux, 1 Rue de l'Ancien Canal, 93500 Pantin",
+    "region": null,
+    "startDate": "2027-01-23",
+    "endDate": null,
+    "officialUrl": "https://ra.co/events/2547262",
+    "lineup": [
+      "Carrier",
+      "Forest Drive West",
+      "DJ Fart in the Club",
+      "Forest",
+      "basic chanel",
+      "Konduku",
+      "OLGA B.",
+      "Souzo",
+      "Vladimir Ivkovic"
+    ],
+    "genreVerified": true,
+    "isFestival": false,
+    "sources": [
+      "https://ra.co/events/2547262"
+    ],
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
     "slug": "canopus-festival-2027-5th",
     "name": "CANOPUS FESTIVAL 2027: 5th",
     "city": null,
@@ -4738,33 +4388,12 @@
       "https://dice.fm/event/6b16c9017d5b1a0001a25786",
       "https://dice.fm/event/6b16ca875b0b0e00014c725e",
       "https://dice.fm/event/6b16c9017d5b1a0001a25787",
-      "https://dice.fm/event/6b16ca875b0b0e00014c725f"
+      "https://dice.fm/event/6b16ca875b0b0e00014c725f",
+      "https://dice.fm/event/6b16c9017d5b1a0001a2578a"
     ],
     "status": "announced",
     "needsReview": true,
     "isFestival": false,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
-    "slug": "illusion-rave-nye-xxl-rave",
-    "name": "Illusion Rave - NYE XXL RAVE",
-    "city": "Villebon-sur-Yvette",
-    "region": "Île-de-France",
-    "description": "",
-    "startDate": "2026-12-31",
-    "endDate": "2027-01-01",
-    "lat": null,
-    "lng": null,
-    "officialUrl": "https://dice.fm/event/6ab2506bbbcb52000107e46a",
-    "lineup": [],
-    "source": "dice",
-    "eventType": null,
-    "genreVerified": true,
-    "sources": [
-      "https://dice.fm/event/6ab2506bbbcb52000107e46a"
-    ],
-    "status": "announced",
-    "needsReview": true,
     "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
   }
 ]
