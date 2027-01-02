@@ -950,25 +950,6 @@
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
-    "slug": "soirees-a-theme-au-cabaret-domaine-de-la-laigne",
-    "name": "Soirées à thème au Cabaret Domaine de la Laigne",
-    "city": "Sainte-Lheurine",
-    "region": null,
-    "description": "Programme riche en évènements au Domaine de la Laigne à Ste Lheurine : avec déjeuners spectacle, dîners spectacle, soirées disco et déjeuners musette dansants.",
-    "startDate": "2026-11-06",
-    "endDate": "2027-01-01",
-    "lat": 45.533366,
-    "lng": -0.342097,
-    "officialUrl": null,
-    "sources": [
-      "https://data.datatourisme.fr/13/d19c49c8-6b8c-3886-8f81-a6e46bf393a5"
-    ],
-    "genreVerified": false,
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "sans 'festival' au nom → exige ≥2 sources + multi-jours"
-  },
-  {
     "slug": "cine-opera-ou-ballet-representation-sur-grand-ecran",
     "name": "Ciné-Opéra ou Ballet - Représentation sur grand écran",
     "city": "Jonzac",
@@ -1905,6 +1886,25 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
+  },
+  {
+    "slug": "festival-la-semaine-acadienne-conference-de-david-devigne-msm-sur-le-corps-forestier-canadien-durant-la-prleiere-guerre-mondiale",
+    "name": "Festival La Semaine Acadienne : Conférence de David Devigne (MSM) sur le corps forestier Canadien durant la prleière guerre mondiale",
+    "city": "Saint-Aubin-sur-Mer",
+    "region": null,
+    "description": "Festival La Semaine Acadienne : Concert avec Adrian House et Port aux Poutines",
+    "startDate": "2027-08-12",
+    "endDate": "2027-08-12",
+    "lat": 49.3215234,
+    "lng": -0.3895875,
+    "officialUrl": null,
+    "sources": [
+      "https://data.datatourisme.fr/30/797049d6-9ccb-3c57-b767-d5da3e150815"
+    ],
+    "genreVerified": false,
+    "status": "announced",
+    "needsReview": true,
+    "_reason": "ressemble à une soirée/club, pas un festival"
   },
   {
     "slug": "after-show-concert-de-rougir",
@@ -3959,34 +3959,6 @@
     "status": "announced",
     "needsReview": true,
     "_reason": "ressemble à une soirée/club, pas un festival"
-  },
-  {
-    "slug": "cheeseporn-de-l-an-neuf-nantes",
-    "name": "Cheeseporn De L'an Neuf - Nantes",
-    "city": "Haute-Goulaine",
-    "address": "Château de Goulaine, All. du Château, 44115 Haute-Goulaine, France",
-    "region": null,
-    "startDate": "2026-12-31",
-    "endDate": null,
-    "officialUrl": "https://ra.co/events/2580377",
-    "lineup": [
-      "Kim (FR)",
-      "matilda (2)",
-      "Propolys",
-      "carrà",
-      "Combe",
-      "Ottäkam",
-      "Somoine",
-      "Théo Muller"
-    ],
-    "genreVerified": true,
-    "isFestival": false,
-    "sources": [
-      "https://ra.co/events/2580377"
-    ],
-    "status": "announced",
-    "needsReview": true,
-    "_reason": "pas festival-like (ni 'festival' ni multi-jours)"
   },
   {
     "slug": "gloria-moksha-b2b-club-devotion-youl-b2b-scott-p-clisco-b2b-niol-redluved-b2b-kasar",
